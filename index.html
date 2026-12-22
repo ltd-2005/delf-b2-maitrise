@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Maîtrise DELF B2</title>
+    <meta name="claude:search" content="Interactive study app for the DELF B2 French exam: a day-by-day plan up to the exam date, listening and reading exercises with explanations in English and French, a timed writing studio, a speaking studio, spaced-repetition cards and two full mock exams. One long page with a sidebar, in light or dark." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("daybook.theme"); } catch (e) {}
+        var r = document.documentElement;
+        r.dataset.theme = t || r.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/app.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime.js">
+    <link rel="stylesheet" crossorigin href="./assets/index.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
