@@ -1,0 +1,6 @@
+node_modules
+dist
+public/content
+public/audio
+*.log
+.DS_Store
