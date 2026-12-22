@@ -1,5 +1,7 @@
 node_modules
 dist
+dist-site
+*.course
 public/content
 public/audio
 *.log

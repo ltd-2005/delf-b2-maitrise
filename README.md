@@ -27,6 +27,16 @@ Put these next to the sample, in folders Git ignores:
 
 `public/sample/pack.json` is a complete small example. Anything in `public/` ends up in `dist/`, so don't deploy a build with copyrighted content to a public site.
 
+## The public site
+
+`npm run build:site` makes `dist-site/`: the engine and the sample, never the course. Push that folder to the `gh-pages` branch to update the site.
+
+There, each reader adds the course from their own device. The app opens one file, a plain tar with `content/pack.json`, `content/en.json` and `audio/*.mp3` inside, and keeps it in that browser. Make it with:
+
+```sh
+tar --format=ustar -cf delf-b2.course -C public content audio
+```
+
 ## How it fits together
 
 - `src/lib/plan.ts` puts every exercise in one order and spreads what is left over the days that are left. Nothing is ever overdue.

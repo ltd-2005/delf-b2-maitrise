@@ -1,7 +1,9 @@
 import { Download, Upload } from "lucide-react";
 import { useRef, useState } from "react";
-import { Bar, COLOR, Dot, Ledger, Page, PageHeader, Roll, Section, Segmented, toast } from "../components/ui";
+import { Confirm, Bar, COLOR, Dot, Ledger, Page, PageHeader, Roll, Section, Segmented, toast } from "../components/ui";
 import { claudeDownloads } from "../lib/claude";
+import { packSource } from "../lib/content";
+import { removeCourse } from "../lib/course";
 import { addDays, daysBetween, hours, longDate, parse } from "../lib/dates";
 import { cx } from "../lib/motion";
 import { SKILLS, SKILL_NAME, streak } from "../lib/plan";
@@ -74,6 +76,7 @@ export function Progress() {
             <p className="mb-2 text-[13px] text-ink-2">{{ device: "Kept on this device.", saving: "Saving to your account…", account: "Kept with your Claude account, on every device.", error: "Kept on this device. Your account copy will catch up later." }[sync]}</p>
             <div className="flex flex-wrap gap-2"><button type="button" className="btn btn-line" onClick={() => void save()}><Download size={15} />Save a copy</button><button type="button" className="btn btn-ghost" onClick={() => file.current?.click()}><Upload size={15} />Add from a copy</button></div>
             <input ref={file} type="file" accept=".json,application/json" className="hidden" onChange={(e) => { void load(e.target.files?.[0]); e.target.value = ""; }} />
+            {packSource() === "device" && <div className="mt-5"><div className="label mb-1.5">Course file</div><p className="mb-1 text-[13px] text-ink-2">Kept in this browser only. Removing it doesn’t touch your progress.</p><Confirm className="-ml-2" onConfirm={() => void removeCourse().then(() => location.reload())}>Remove it from this browser</Confirm></div>}
             {err && <p className="mt-2 rounded-md bg-pen-soft px-2.5 py-1.5 text-[13px] text-pen">{err}</p>}
           </Section>
         </div>

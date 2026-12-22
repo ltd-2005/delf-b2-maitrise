@@ -1,11 +1,12 @@
 import { MotionConfig } from "motion/react";
 import { useCallback, useEffect, useLayoutEffect, useState } from "react";
+import { AddCourse } from "./components/AddCourse";
 import { Palette } from "./components/Palette";
 import { Shell } from "./components/Shell";
 import { Toasts } from "./components/ui";
 import { Workspace } from "./components/Workspace";
 import { hot } from "./lib/claude";
-import { PackContext } from "./lib/content";
+import { PackContext, packSource } from "./lib/content";
 import { EASE, sec } from "./lib/motion";
 import { NAV, sectionOf } from "./lib/nav";
 import { scrollToSection, useScrollSpy } from "./lib/scroll-spy";
@@ -32,7 +33,7 @@ const VIEWS: Record<string, () => React.ReactNode> = {
 const OPEN_KEY = "delf-b2.open";
 const recall = (): Open | null => { try { return JSON.parse(sessionStorage.getItem(OPEN_KEY) ?? "null"); } catch { return null; } };
 
-export function App({ pack, sample, kept }: { pack: Pack; sample: boolean; kept?: { open?: Open | null } }) {
+export function App({ pack, kept }: { pack: Pack; kept?: { open?: Open | null } }) {
   const [open, setOpen] = useState<Open | null>(() => kept?.open ?? recall());
   const [palette, setPalette] = useState(false);
   const target = sectionOf(location.hash);
@@ -73,7 +74,7 @@ export function App({ pack, sample, kept }: { pack: Pack; sample: boolean; kept?
       <PackContext.Provider value={pack}>
         <OpenContext.Provider value={show}>
           <Shell onPalette={() => setPalette(true)}>
-            {sample && <p className="mx-5 mt-4 rounded-lg border border-accent/40 bg-accent-soft px-3 py-2 text-[13px] md:mx-10">This is the small sample that ships with the code. Add your own content pack to see the full course; the README says how.</p>}
+            {packSource() === "sample" && <AddCourse />}
             {NAV.map((n, i) => <section key={n.id} id={n.id} aria-label={n.label}>{i < mounted ? VIEWS[n.id]() : <div className="min-h-[70vh]" />}</section>)}
           </Shell>
           <Workspace open={open} onClose={close} />

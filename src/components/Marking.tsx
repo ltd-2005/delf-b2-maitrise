@@ -1,4 +1,4 @@
-import { Minus, Plus, Sparkles, Square } from "lucide-react";
+import { Copy, Minus, Plus, Sparkles, Square } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { sampleError, claudeSample, type Sample } from "../lib/claude";
 import { fmt, gridTotal } from "../lib/score";
@@ -36,21 +36,16 @@ export function Grid({ rows, value, onChange, note }: { rows: GridRow[]; value: 
 
 interface Marks { scores: number[]; en: string; fr: string; fixes: { from: string; to: string; en: string; fr: string }[]; next: { en: string; fr: string }[] }
 
-/** Asks Claude to mark a text on the grid. Only shown where the page can reach Claude. */
+/** Asks Claude to mark a text on the grid. Where the page can’t reach Claude, it offers the same request to paste into a chat. */
 export function AskClaude({ rows, kind, subject, text, onScores }: { rows: GridRow[]; kind: "letter" | "talk"; subject: string; text: string; onScores: (v: number[]) => void }) {
   const [sample, setSample] = useState<Sample | null>(null);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
+  const [copied, setCopied] = useState(false);
   const [out, setOut] = useState<Marks | null>(null);
   const ctl = useRef<AbortController | null>(null);
   useEffect(() => { let on = true; void getSample().then((s) => on && setSample(() => s)); return () => { on = false; ctl.current?.abort(); }; }, []);
-  if (!sample) return null;
-  const run = async () => {
-    setBusy(true); setErr(""); setOut(null);
-    ctl.current = new AbortController();
-    try {
-      const r = await sample.json<Marks>(
-        `You are an experienced, fair DELF B2 examiner. Mark this candidate's ${kind === "letter" ? "written production" : "oral presentation (an automatic transcript: ignore punctuation and likely transcription errors, and judge pronunciation from nothing, giving it a middle mark)"}.
+  const brief = `You are an experienced, fair DELF B2 examiner. Mark this candidate's ${kind === "letter" ? "written production" : "oral presentation (an automatic transcript: ignore punctuation and likely transcription errors, and judge pronunciation from nothing, giving it a middle mark)"}.
 The candidate is moving from A2 to B2. Be exact and encouraging, never flattering.
 
 TASK:
@@ -62,7 +57,31 @@ ${text.slice(0, 9000)}
 """
 
 GRID (name, maximum, descriptor):
-${rows.map((r, i) => `${i + 1}. ${r[0]} | max ${r[1]} | ${r[2]}`).join("\n")}
+${rows.map((r, i) => `${i + 1}. ${r[0]} | max ${r[1]} | ${r[2]}`).join("\n")}`;
+  const copy = async () => {
+    setErr("");
+    try {
+      await navigator.clipboard.writeText(`${brief}\n\nGive a mark for each line of the grid in steps of 0.5 and the total out of 25. Then list my most useful corrections (my words, the corrected French, why) and 2 or 3 things to work on next. Explain everything in simple English and in simple French.`);
+      setCopied(true); setTimeout(() => setCopied(false), 3000);
+    } catch { setErr("The browser wouldn’t copy it. Select your text and copy it by hand."); }
+  };
+  if (!sample)
+    return (
+      <div className="mb-5">
+        <div className="flex flex-wrap items-center gap-2">
+          <button type="button" className="btn btn-line" disabled={!text.trim()} onClick={() => void copy()}><Copy size={15} />{copied ? "Copied" : "Copy it for Claude to mark"}</button>
+          <a href="https://claude.ai/new" target="_blank" rel="noreferrer" className="btn btn-ghost">Open Claude</a>
+        </div>
+        <p className="mt-1.5 text-[12px] text-muted">Copies your text with the task and the grid. Paste it into a chat, then fill in the marks below.</p>
+        {err && <p className="mt-2 rounded-md bg-pen-soft px-2.5 py-1.5 text-[13px] text-pen">{err}</p>}
+      </div>
+    );
+  const run = async () => {
+    setBusy(true); setErr(""); setOut(null);
+    ctl.current = new AbortController();
+    try {
+      const r = await sample.json<Marks>(
+        `${brief}
 
 Answer with JSON only, in this shape:
 {"scores":[${rows.length} numbers in steps of 0.5, in grid order, none above its maximum],

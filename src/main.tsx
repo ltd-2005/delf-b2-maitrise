@@ -12,8 +12,8 @@ const Note = ({ children }: { children: React.ReactNode }) => <div className="fl
 async function start(data: unknown) {
   root.render(<Note>Opening your course…</Note>);
   try {
-    const { pack, sample } = await loadPack();
-    root.render(<App pack={pack} sample={sample} kept={data as { open?: Open | null }} />);
+    const pack = await loadPack();
+    root.render(<App pack={pack} kept={data as { open?: Open | null }} />);
     void connect();
   } catch {
     root.render(<Note><p>The course didn’t load. Check your connection.</p><button type="button" className="btn btn-line mt-4" onClick={() => void start(data)}>Try again</button></Note>);

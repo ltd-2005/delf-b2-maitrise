@@ -4,6 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   base: "./",
+  // The public site is built without public/, so no course file can slip into it (see scripts/site.mjs).
+  publicDir: process.env.VITE_NO_COURSE ? false : "public",
   plugins: [react(), tailwindcss()],
   build: {
     chunkSizeWarningLimit: 900,

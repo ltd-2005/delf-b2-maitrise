@@ -1,16 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { audioUrl } from "./content";
+import { getAudio } from "./content";
 
 const cache = new Map<string, Promise<string>>();
 /** The whole file is fetched first and played from memory, so jumping to a sentence is instant and always works. */
 function blobUrl(track: string): Promise<string> {
   let p = cache.get(track);
   if (!p) {
-    p = fetch(audioUrl(track)).then(async (r) => {
-      if (!r.ok) throw new Error(String(r.status));
-      const b = await r.blob();
-      return URL.createObjectURL(b.type.startsWith("audio") ? b : new Blob([b], { type: "audio/mpeg" }));
-    });
+    p = getAudio(track).then((b) => URL.createObjectURL(b));
     p.catch(() => cache.delete(track));
     cache.set(track, p);
     if (cache.size > 8) {
