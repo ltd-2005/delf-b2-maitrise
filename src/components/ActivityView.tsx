@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type KeyboardEvent, type ReactNode } from "react";
 import { useAudio } from "../lib/audio";
 import { usePack } from "../lib/content";
 import { cx } from "../lib/motion";
@@ -7,6 +7,7 @@ import { useOpen } from "../lib/session";
 import { put, today, getState } from "../lib/store";
 import { compare, norm, parseCloze, shuffled } from "../lib/text";
 import type { Activity, Step } from "../lib/types";
+import { useUndo } from "../lib/use-undo";
 import { FrenchText } from "./FrenchText";
 import { PlayerBar } from "./PlayerBar";
 import { LETTERS, num, questionId } from "./Questions";
@@ -17,10 +18,26 @@ import { Check as Mark, Cross, Explain, Fold, Reveal, Segmented } from "./ui";
 /** Every kind of step answers with how much was right, out of how much. */
 type Done = (ok: number, of: number) => void;
 
-function Check({ ready, shown, onCheck, onRetry, wrong }: { ready: boolean; shown: boolean; onCheck: () => void; onRetry: () => void; wrong?: boolean }) {
-  return shown ? (wrong ? <button type="button" className="btn-small mt-3" onClick={onRetry}>Try again</button> : null)
-    : <button type="button" className="btn mt-4" disabled={!ready} onClick={onCheck}>Check</button>;
+interface Steps { canUndo: boolean; canClear: boolean; undo: () => void; clear: () => void }
+
+function Check({ ready, shown, onCheck, onRetry, wrong, steps }: { ready: boolean; shown: boolean; onCheck: () => void; onRetry: () => void; wrong?: boolean; steps?: Steps }) {
+  if (shown) return wrong ? <button type="button" className="btn-small mt-3" onClick={onRetry}>Try again</button> : null;
+  // aria-disabled, not disabled: the last undo must not throw keyboard focus off the page.
+  const step = (label: string, on: boolean, f: () => void) => <button type="button" className="btn btn-soft" aria-disabled={!on} onClick={() => on && f()}>{label}</button>;
+  return (
+    <div className="mt-4 flex flex-wrap gap-2.5">
+      <button type="button" className="btn" disabled={!ready} onClick={onCheck}>Check</button>
+      {steps && <>{step("Undo", steps.canUndo, steps.undo)}{step("Clear", steps.canClear, steps.clear)}</>}
+    </div>
+  );
 }
+
+/** Ctrl+Z or Cmd+Z anywhere in the exercise. */
+const undoKey = (steps: Steps, off: boolean) => (e: KeyboardEvent) => {
+  if (off || !(e.ctrlKey || e.metaKey) || e.shiftKey || e.altKey || e.key.toLowerCase() !== "z") return;
+  e.preventDefault();
+  steps.undo();
+};
 
 function Choice({ s, onDone }: { s: Extract<Step, { t: "one" | "many" }>; onDone: Done }) {
   const many = s.t === "many";
@@ -50,14 +67,15 @@ function Choice({ s, onDone }: { s: Extract<Step, { t: "one" | "many" }>; onDone
 
 function Match({ s, seed, onDone }: { s: Extract<Step, { t: "match" }>; seed: string; onDone: Done }) {
   const order = useMemo(() => shuffled(s.r.length, seed), [s, seed]);
-  const [v, setV] = useState<(number | null)[]>(s.l.map(() => null));
+  const h = useUndo<number | null>(useMemo(() => s.l.map(() => null), [s]));
+  const v = h.v;
   const [shown, setShown] = useState(false);
   const small = s.r.length <= 4 && s.r.every((r) => r.length < 22);
   const same = (i: number) => v[i] !== null && (v[i] === s.a[i] || s.r[v[i]!] === s.r[s.a[i]]);
   const ok = s.l.filter((_, i) => same(i)).length;
-  const set = (i: number, x: number | null) => setV((w) => w.map((y, j) => (j === i ? x : y)));
+  const set = (i: number, x: number | null) => h.set(v.map((y, j) => (j === i ? x : y)));
   return (
-    <div>
+    <div tabIndex={-1} className="outline-none" onKeyDown={undoKey(h, shown)}>
       <ol className="divide-y divide-line">
         {s.l.map((l, i) => (
           <li key={i} className="py-4">
@@ -80,24 +98,25 @@ function Match({ s, seed, onDone }: { s: Extract<Step, { t: "match" }>; seed: st
         ))}
       </ol>
       {!shown && !small && s.r.some((r) => r.length > 48) && <Fold title="Read the choices in full" open className="mt-2"><ul lang="fr" className="list-disc space-y-1.5 pl-5">{order.map((k) => <li key={k}>{s.r[k]}</li>)}</ul></Fold>}
-      <Check ready={v.every((x) => x !== null)} shown={shown} onCheck={() => { setShown(true); onDone(ok, s.l.length); }} onRetry={() => { setShown(false); setV(v.map((x, i) => (same(i) ? x : null))); }} wrong={ok < s.l.length} />
+      <Check ready={v.every((x) => x !== null)} shown={shown} onCheck={() => { setShown(true); onDone(ok, s.l.length); }} onRetry={() => { setShown(false); h.reset(v.map((x, i) => (same(i) ? x : null))); }} wrong={ok < s.l.length} steps={h} />
     </div>
   );
 }
 
 function Order({ s, seed, onDone }: { s: Extract<Step, { t: "order" }>; seed: string; onDone: Done }) {
   const pool = useMemo(() => shuffled(s.items.length, seed), [s, seed]);
-  const [v, setV] = useState<number[]>([]);
+  const h = useUndo<number>(useMemo(() => [], []));
+  const v = h.v;
   const [shown, setShown] = useState(false);
   const ok = v.filter((x, i) => x === i || s.items[x] === s.items[i]).length;
   return (
-    <div>
+    <div tabIndex={-1} className="outline-none" onKeyDown={undoKey(h, shown)}>
       <p className="meta mb-3">Tap them in the right order. Tap again to take one back.</p>
       <div className="space-y-1.5">
         {(shown ? s.items.map((_, i) => i) : pool).map((k) => {
           const at = v.indexOf(k), good = shown && at === k;
           return (
-            <button key={k} type="button" disabled={shown} aria-pressed={at >= 0} onClick={() => setV(at >= 0 ? v.filter((x) => x !== k) : [...v, k])} className="opt" data-s={shown ? (good ? "ok" : "bad") : at >= 0 ? "on" : undefined}>
+            <button key={k} type="button" disabled={shown} aria-pressed={at >= 0} onClick={() => h.set(at >= 0 ? v.filter((x) => x !== k) : [...v, k])} className="opt" data-s={shown ? (good ? "ok" : "bad") : at >= 0 ? "on" : undefined}>
               <span className="l tnum">{shown ? k + 1 : at >= 0 ? at + 1 : ""}</span>
               <span lang="fr" className="min-w-0 flex-1 pt-[1px]">{s.items[k]}</span>
               {shown && !good && <span className="meta shrink-0 pt-[1px]">you put {at + 1}</span>}
@@ -105,41 +124,56 @@ function Order({ s, seed, onDone }: { s: Extract<Step, { t: "order" }>; seed: st
           );
         })}
       </div>
-      <Check ready={v.length === s.items.length} shown={shown} onCheck={() => { setShown(true); onDone(ok, s.items.length); }} onRetry={() => { setShown(false); setV([]); }} wrong={ok < s.items.length} />
+      <Check ready={v.length === s.items.length} shown={shown} onCheck={() => { setShown(true); onDone(ok, s.items.length); }} onRetry={() => { setShown(false); h.reset([]); }} wrong={ok < s.items.length} steps={h} />
     </div>
   );
 }
 
 function Cloze({ s, seed, onDone }: { s: Extract<Step, { t: "cloze" }>; seed: string; onDone: Done }) {
   const parts = useMemo(() => parseCloze(s.text), [s]);
-  const gaps = parts.flatMap((p) => ("gap" in p ? [p] : []));
-  const [v, setV] = useState<string[]>(gaps.map(() => ""));
+  const gaps = useMemo(() => parts.flatMap((p) => ("gap" in p ? [p] : [])), [parts]);
+  const h = useUndo<string>(useMemo(() => gaps.map(() => ""), [gaps]));
+  const v = h.v;
   const [at, setAt] = useState(0);
   const [shown, setShown] = useState(false);
   const bank = useMemo(() => (s.bank ? shuffled(s.bank.length, seed).map((i) => s.bank![i]) : null), [s, seed]);
   const res = gaps.map((g, i) => compare(v[i], g.accepted));
   const ok = res.filter((r) => r !== "no").length;
-  const set = (i: number, x: string) => setV((w) => w.map((y, j) => (j === i ? x : y)));
-  const fill = (w: string) => { const i = v[at] ? Math.max(0, v.indexOf("")) : at; set(i, w); setAt(Math.min(gaps.length - 1, i + 1)); };
+  const put = (i: number, x: string, tag?: string) => h.set(v.map((y, j) => (j === i ? x : y)), tag);
+  // Every gap is as wide as the longest word, so the width gives nothing away.
+  const longest = (bank ?? gaps.map((g) => g.accepted[0])).reduce((a, b) => (b.length > a.length ? b : a), "");
+  // The next word goes to the gap you picked, or to the first empty one after it.
+  const target = v[at] === "" ? at : [...v.keys()].map((k) => (at + k) % v.length).find((k) => v[k] === "") ?? -1;
+  const count = (list: string[], w: string) => list.filter((x) => norm(x) === norm(w)).length;
+  const place = (w: string) => { if (target >= 0) { put(target, w); setAt(target); } };
+  const takeOut = (i: number) => { if (v[i]) put(i, ""); setAt(i); };
   return (
-    <div>
+    <div tabIndex={-1} className="outline-none" onKeyDown={undoKey(h, shown)}>
       {bank && !shown && (
-        <div className="mb-4 flex flex-wrap gap-1.5">
-          {bank.map((w, i) => { const uses = bank.slice(0, i + 1).filter((x) => norm(x) === norm(w)).length; const used = v.filter((x) => norm(x) === norm(w)).length >= uses; return <button key={i} type="button" lang="fr" onClick={() => fill(w)} className={cx("btn-small !min-h-9 !font-semibold", used && "opacity-40")}>{w}</button>; })}
-        </div>
+        <>
+          <p className="meta mb-3">Pick a word to fill the blue gap. Pick a filled gap to take its word back out.</p>
+          <div className="mb-4 flex flex-wrap gap-1.5">
+            {bank.map((w, i) => { const used = count(v, w) >= count(bank.slice(0, i + 1), w); return <button key={i} type="button" lang="fr" aria-disabled={used} onClick={() => !used && place(w)} className="btn-small !font-semibold">{w}</button>; })}
+          </div>
+        </>
       )}
       <p lang="fr" className="fr !leading-[2.3] whitespace-pre-line">
         {parts.map((p, k) => "text" in p ? <span key={k}>{p.text}</span> : shown ? (
           <span key={k} className={cx("rounded px-1.5 py-0.5 font-semibold", res[p.gap] === "no" ? "bg-bad-soft" : "bg-good-soft text-good")}>
             {res[p.gap] === "no" && v[p.gap] && <s className="mr-1.5 font-normal text-bad">{v[p.gap]}</s>}{p.accepted[0]}
           </span>
+        ) : bank ? (
+          <button key={k} type="button" className="gap slot" data-on={target === p.gap || undefined} aria-label={v[p.gap] ? `Gap ${p.gap + 1}: ${v[p.gap]}. Take it out` : `Gap ${p.gap + 1}, empty`}
+            onClick={() => takeOut(p.gap)} onKeyDown={(e) => { if (e.key === "Backspace" || e.key === "Delete") { e.preventDefault(); takeOut(p.gap); } }}>
+            <span className="ghost" aria-hidden="true">{longest}</span><span>{v[p.gap]}</span>{v[p.gap] && <span className="x" aria-hidden="true">×</span>}
+          </button>
         ) : (
-          <input key={k} aria-label={`Gap ${p.gap + 1}`} autoCapitalize="off" autoCorrect="off" spellCheck={false} value={v[p.gap]} onFocus={() => setAt(p.gap)} onChange={(e) => set(p.gap, e.target.value)}
-            style={{ width: `${Math.max(5, Math.min(22, p.accepted[0].length + 2))}ch` }} className="gap" />
+          <input key={k} aria-label={`Gap ${p.gap + 1}`} autoCapitalize="off" autoCorrect="off" spellCheck={false} value={v[p.gap]} onChange={(e) => put(p.gap, e.target.value, `gap ${p.gap}`)}
+            style={{ width: `${Math.max(8, longest.length + 3)}ch` }} className="gap" />
         ))}
       </p>
       {shown && res.includes("accent") && <p className="meta mt-2">Counted as right, but look at the accents: {gaps.filter((_, i) => res[i] === "accent").map((g) => g.accepted[0]).join(", ")}.</p>}
-      <Check ready={v.some((x) => x.trim())} shown={shown} onCheck={() => { setShown(true); onDone(ok, gaps.length); }} onRetry={() => { setShown(false); setV(v.map((x, i) => (res[i] === "no" ? "" : x))); }} wrong={ok < gaps.length} />
+      <Check ready={v.some((x) => x.trim())} shown={shown} onCheck={() => { setShown(true); onDone(ok, gaps.length); }} onRetry={() => { setShown(false); setAt(0); h.reset(v.map((x, i) => (res[i] === "no" ? "" : x))); }} wrong={ok < gaps.length} steps={h} />
     </div>
   );
 }
