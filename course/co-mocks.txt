@@ -1,0 +1,354 @@
+## unit m3co1 | Dormir dans un train | Sleeping on a train | mock=3 n=1
+L Une émission sur les voyages. Une journaliste interroge un homme qui a relancé une ligne de trains de nuit.
+G une couchette | un lit étroit dans un train | berth, bunk
+G un wagon | une voiture de train | carriage
+G rentable | qui fait gagner de l'argent | profitable
+G un retard | le fait d'arriver après l'heure prévue | delay
+V: A=F5 B=M2
+A> Étienne Vasseur, vous étiez ingénieur dans l'aviation, et vous faites aujourd'hui rouler des trains de nuit. C'est un drôle de virage. || Étienne Vasseur, you were an engineer in aviation, and now you run night trains. That's quite a change of direction.
+B 1> Mes anciens collègues me le disent aussi, plus poliment. En réalité, j'ai toujours aimé les machines. C'est la vitesse qui a cessé de m'intéresser. || My former colleagues tell me so too, more politely. In fact, I've always loved machines. It's speed that stopped interesting me.
+A> Vous avez commencé avec de très vieux wagons. || You started with very old carriages.
+B 2> Des wagons de 1978, promis à la casse. On les a rachetés pour presque rien, puis on a découvert pourquoi ils ne coûtaient presque rien ! || Carriages from 1978, destined for the scrapyard. We bought them for next to nothing, then found out why they cost next to nothing!
+B 2> Il a fallu quatorze mois de travaux au lieu de six. || It took fourteen months of work instead of six.
+A> Qui sont vos passagers ? || Who are your passengers?
+B 3> J'imaginais des amoureux et des nostalgiques. J'ai surtout des gens qui ont un rendez-vous à neuf heures et qui ne veulent pas payer l'hôtel. || I imagined couples in love and nostalgic people. I mostly have people with a nine o'clock appointment who don't want to pay for a hotel.
+A> C'est moins poétique. || That's less poetic.
+B 3> Oui, mais ils voyagent aussi en novembre. Un amoureux, c'est fragile, ça ne sort qu'aux beaux jours. || Yes, but they travel in November too. Couples are fragile, they only come out in fine weather.
+A> Le voyage dure onze heures. En avion, une heure et quart. Comment convaincre ? || The journey takes eleven hours. By plane, an hour and a quarter. How do you persuade people?
+B 4> Je ne parle jamais d'écologie dans mes publicités. Les gens savent déjà. Leur faire la leçon, ça ne remplit pas un train. || I never mention ecology in my adverts. People already know. Lecturing them doesn't fill a train.
+B 4> Je leur dis : fermez les yeux, vous êtes arrivé. || I tell them: close your eyes, you've arrived.
+A> Et on dort vraiment bien ? || And do you really sleep well?
+B 5> La première heure, non. Ça bouge, ça grince. J'aime autant prévenir, plutôt que de promettre un palace. || Not for the first hour. It moves, it creaks. I'd rather warn people than promise a luxury hotel.
+B 5> Depuis que nous l'écrivons sur le billet, nous recevons deux fois moins de plaintes. || Since we started writing it on the ticket, we get half as many complaints.
+A> Votre ligne est-elle rentable ? || Is your line profitable?
+B 6> De justesse, et pas chaque mois. Le problème n'est pas de vendre des couchettes, c'est d'obtenir le droit de rouler. || Only just, and not every month. The problem isn't selling berths, it's getting the right to run.
+B 6> La nuit, on répare les voies. Il arrive qu'on nous prévienne trois jours avant que la ligne sera fermée. || At night they repair the tracks. Sometimes we're told three days beforehand that the line will be closed.
+A> Un souvenir qui vous a marqué ? || A memory that stayed with you?
+B> Un matin, avec deux heures de retard, je m'attendais à des cris. J'ai trouvé tout le wagon en train de prendre le petit déjeuner ensemble. || One morning, two hours late, I was expecting shouting. I found the whole carriage having breakfast together.
+B 7> Une dame m'a demandé si l'on ne pouvait pas avoir un peu plus de retard. Ce jour-là, j'ai compris ce que je vendais. || A lady asked me if we couldn't be a little later still. That day I understood what I was selling.
+Q Pourquoi Étienne Vasseur a-t-il quitté l'aviation ?
++ La rapidité ne l'attirait plus.
+- Il avait perdu son emploi.
+- Il n'aimait plus la technique.
+E He still loves machines; "c'est la vitesse qui a cessé de m'intéresser". | Il aime toujours les machines, mais la vitesse « a cessé de [l']intéresser ».
+Q La rénovation des wagons a été…
++ plus longue que prévu.
+- moins chère que prévu.
+- confiée à d'anciens collègues.
+E Fourteen months instead of six. | « Quatorze mois de travaux au lieu de six ».
+Q Les passagers sont principalement…
++ des voyageurs qui ont des raisons pratiques.
+- des couples en vacances.
+- des passionnés de vieux trains.
+E They have a nine o'clock appointment and want to save the hotel. | Ils ont un rendez-vous et « ne veulent pas payer l'hôtel ».
+Q Dans ses publicités, il préfère…
++ éviter les arguments écologiques.
+- comparer les prix du train et de l'avion.
+- montrer les paysages.
+E "Je ne parle jamais d'écologie." | « Je ne parle jamais d'écologie dans mes publicités ».
+Q Les plaintes ont diminué parce que l'entreprise…
++ est honnête sur le confort.
+- a installé de nouveaux lits.
+- rembourse les billets.
+E The ticket warns that the first hour is hard. | Le billet prévient les voyageurs : c'est de la franchise.
+Q Quelle est la plus grande difficulté de la ligne ?
++ Les fermetures de voies pendant la nuit.
+- Le manque de clients.
+- La concurrence des hôtels.
+E Tracks are repaired at night, sometimes with three days' notice. | « La nuit, on répare les voies », et on le prévient tard.
+Q L'histoire du retard montre que les voyageurs…
++ apprécient les moments partagés.
+- demandent toujours à être remboursés.
+- ne remarquent pas l'heure.
+E They were having breakfast together, and one wanted to be even later. | Ils déjeunaient ensemble, et une dame voulait « un peu plus de retard ».
+
+## unit m3co2 | Quand les jeunes forment les anciens | When the young train the old | mock=3 n=2
+L Une émission sur l'entreprise. Une journaliste reçoit un cadre de 58 ans et la jeune salariée qui le forme.
+G le mentorat | l'aide donnée par une personne d'expérience | mentoring
+G un cadre | un responsable dans une entreprise | executive, manager
+G vexant | qui blesse l'amour-propre | hurtful
+G un atout | un avantage | asset
+V: A=F1 B=M5 C=F4
+A> D'habitude, les anciens forment les nouveaux. Chez l'assureur où travaillent Gilles Roussel, 58 ans, et Manon Tellier, 26 ans, c'est aussi l'inverse. Gilles, votre première réaction ? || Usually, the older staff train the newcomers. At the insurance company where Gilles Roussel, 58, and Manon Tellier, 26, work, it's also the other way round. Gilles, what was your first reaction?
+B 1> J'ai cru que l'on préparait mon départ. Franchement, j'ai mal dormi pendant une semaine. || I thought they were preparing my exit. Frankly, I slept badly for a week.
+A> Et vous, Manon ? || And you, Manon?
+C 2> Moi, j'ai cru à une erreur. J'étais arrivée depuis quatre mois, et on me demandait de former un directeur. || I thought it was a mistake. I'd been there four months, and I was being asked to train a director.
+A> Que lui apprenez-vous ? || What do you teach him?
+C 3> Au début, les outils numériques. En trois séances, c'était réglé. Il apprend vite, il n'aime pas qu'on le dise. || At first, digital tools. That was sorted in three sessions. He learns fast; he doesn't like people saying so.
+C 3> Ensuite, on a parlé d'autre chose : pourquoi les jeunes démissionnent, par exemple. C'est devenu bien plus intéressant. || Then we talked about something else: why young people resign, for example. It became much more interesting.
+B 4> J'étais persuadé qu'ils partaient pour l'argent. Manon m'a expliqué que beaucoup ne savaient même pas à quoi servait leur travail. || I was convinced they were leaving for the money. Manon explained to me that many didn't even know what their work was for.
+B 4> Trente ans de carrière, et personne ne me l'avait dit. || Thirty years of career, and nobody had told me.
+A> Cela a-t-il eu des effets ? || Has it had any effects?
+B 5> Chaque nouveau rencontre désormais un client dans son premier mois. Cela ne coûte rien, et je n'y aurais jamais pensé seul. || Every newcomer now meets a client in their first month. It costs nothing, and I'd never have thought of it alone.
+A> Il y a eu des moments difficiles ? || Were there any difficult moments?
+C 6> Oui. Un jour, je lui ai dit que ses messages faisaient peur. Il écrivait « Venez me voir » sans rien d'autre. || Yes. One day I told him his messages were frightening. He used to write "Come and see me" and nothing else.
+B 6> Sur le moment, c'était vexant. Puis j'ai relu mes messages, et je me suis fait peur à moi-même. || At the time, it was hurtful. Then I reread my messages, and I frightened myself.
+A> Manon, est-ce que vous y gagnez aussi ? || Manon, do you gain from it too?
+C> Énormément. J'ai compris pourquoi certaines décisions sont si lentes. Avant, je pensais que c'était de la paresse. || Enormously. I understood why some decisions are so slow. Before, I thought it was laziness.
+A> Faut-il l'imposer à tous les dirigeants ? || Should it be compulsory for all managers?
+B 7> Non, ne l'imposez pas. Un dirigeant forcé d'écouter n'écoute pas. Il faut des volontaires, et il faut que cela reste confidentiel. || No, don't make it compulsory. A manager who is forced to listen doesn't listen. You need volunteers, and it has to stay confidential.
+C> La preuve, je ne vous raconterai pas le reste ! || And to prove it, I won't tell you the rest!
+Q Au début, Gilles a eu peur…
++ de perdre sa place.
+- de ne pas comprendre Manon.
+- de travailler davantage.
+E "J'ai cru que l'on préparait mon départ." | « J'ai cru que l'on préparait mon départ ».
+Q Manon a été surprise parce qu'elle…
++ venait d'être embauchée.
+- ne connaissait pas l'informatique.
+- voulait changer de service.
+E She had been there four months. | Elle « était arrivée depuis quatre mois ».
+Q Les échanges sont devenus plus intéressants quand…
++ ils ont abordé la vie de l'entreprise.
+- Gilles a appris un nouveau logiciel.
+- d'autres collègues les ont rejoints.
+E After the digital tools they talked about why young people resign. | Après les outils, ils ont parlé des démissions des jeunes.
+Q Gilles a découvert que beaucoup de jeunes partent parce que…
++ leur travail manque de sens pour eux.
+- leur salaire est trop bas.
+- leurs horaires sont trop lourds.
+E They did not know "à quoi servait leur travail". Money was his old idea. | Ils ne savaient pas « à quoi servait leur travail ». L'argent, c'était son ancienne idée.
+Q Quel changement concret a été décidé ?
++ Les nouveaux rencontrent rapidement un client.
+- Les nouveaux reçoivent une prime.
+- Les nouveaux choisissent leur directeur.
+E Every newcomer meets a client in the first month. | Chaque nouveau rencontre un client « dans son premier mois ».
+Q Comment Gilles a-t-il réagi à la critique sur ses messages ?
++ Il a été blessé, puis il a reconnu le problème.
+- Il a refusé de changer.
+- Il en a ri immédiatement.
+E Hurtful at first ("vexant"), then he reread them and agreed. | « Vexant » sur le moment, puis « je me suis fait peur à moi-même ».
+Q Selon Gilles, ce système doit être…
++ libre et discret.
+- obligatoire et public.
+- réservé aux jeunes dirigeants.
+E Volunteers only, and confidential. | « Des volontaires », et « confidentiel ».
+
+## unit m3co3 | Trois documents courts | Three short recordings | mock=3 n=3
+G un chantier | un lieu où l'on construit | building site
+G une cantine | un restaurant dans une école | canteen
+G un bénévole | une personne qui aide sans être payée | volunteer
+V: A=M4 B=F2 C=M3 D=F5
+# 1
+A 1> À partir de lundi, la cantine du collège Jean-Vilar servira les repas dans l'ordre choisi par les élèves : ils pourront commencer par le dessert. || From Monday, the canteen at Jean-Vilar school will serve meals in the order the pupils choose: they'll be able to start with dessert.
+A 1> L'idée paraît folle, mais elle vise à réduire le gaspillage. || The idea sounds crazy, but it aims to reduce waste.
+A 2> Lors du test, les élèves ont laissé un tiers de nourriture en moins. Rassurés d'avoir eu leur dessert, ils ne se dépêchent plus et finissent leurs légumes. || During the trial, pupils left a third less food. Reassured that they'd had their dessert, they no longer rush, and finish their vegetables.
+A> Les parents, eux, demandent que l'expérience ne sorte pas de l'école. || Parents, for their part, are asking for the experiment not to leave the school.
+# 2
+B> Allô, monsieur Ferrand ? Je vous appelle au sujet du chantier devant chez moi. || Hello, Mr Ferrand? I'm calling about the building site in front of my house.
+C> Oui, madame. C'est le bruit, je suppose ? || Yes, madam. It's the noise, I suppose?
+B 3> Non, le bruit, je m'y suis faite. Ce sont les camions. Ils bloquent la sortie, et j'ai manqué deux rendez-vous à l'hôpital. || No, I've got used to the noise. It's the lorries. They block the exit, and I've missed two hospital appointments.
+C 4> C'est inacceptable, vous avez raison. Donnez-moi vos horaires de la semaine, et je demanderai aux chauffeurs de laisser le passage libre. || That's unacceptable, you're right. Give me your schedule for the week, and I'll ask the drivers to leave the way clear.
+B 4> Parfait. Mais je préférerais qu'on ne soit pas obligé de vous dire quand on sort de chez soi. || Fine. But I'd rather we didn't have to tell you when we leave our own homes.
+C> Je comprends. Alors, plus aucun camion devant la porte, un point c'est tout. || I understand. In that case, no more lorries outside the door, full stop.
+# 3
+D 5> On croit que l'on devient bénévole par générosité. C'est vrai pour le premier jour. || We think people become volunteers out of generosity. That's true for the first day.
+D 5> Mais si vous demandez à ceux qui restent dix ans, ils vous parlent d'amis, de fous rires, de sandwichs partagés. || But if you ask those who stay for ten years, they talk about friends, fits of laughter, shared sandwiches.
+D 6> Les associations se trompent donc quand elles recrutent avec des images tristes. Elles attirent des gens émus, qui repartent au bout d'un mois. || So associations are wrong to recruit with sad pictures. They attract people who are moved, and who leave after a month.
+D 6> Montrez plutôt une équipe qui rit. Ce n'est pas manquer de sérieux, c'est dire la vérité. || Show a team laughing instead. That isn't a lack of seriousness, it's telling the truth.
+Q La cantine change l'ordre des plats pour…
++ que moins de nourriture soit jetée.
+- faire plaisir aux parents.
+- servir les élèves plus vite.
+E "Elle vise à réduire le gaspillage." | « Elle vise à réduire le gaspillage ».
+Q Pendant le test, les élèves ont…
++ mangé plus tranquillement.
+- refusé les légumes.
+- pris deux desserts.
+E "Ils ne se dépêchent plus et finissent leurs légumes." | « Ils ne se dépêchent plus ».
+Q La dame téléphone parce qu'elle…
++ ne peut pas toujours sortir de chez elle.
+- ne supporte pas le bruit.
+- cherche l'adresse de l'hôpital.
+E Lorries block the exit. She has got used to the noise. | Les camions « bloquent la sortie ». Le bruit, elle « s'y est faite ».
+Q Que pense-t-elle de la première proposition ?
++ Elle la trouve indiscrète.
+- Elle l'accepte avec plaisir.
+- Elle la trouve trop chère.
+E She does not want to report when she leaves home. | Elle ne veut pas dire quand elle sort : c'est sa vie privée.
+Q D'après l'intervenante, les bénévoles restent longtemps grâce…
++ aux relations qu'ils créent.
+- aux formations qu'ils reçoivent.
+- à leur sens du devoir.
+E Friends, laughter, shared sandwiches. | « D'amis, de fous rires, de sandwichs partagés ».
+Q Que conseille-t-elle aux associations ?
++ De montrer la joie de l'équipe.
+- D'utiliser des images émouvantes.
+- De recruter pour un mois.
+E "Montrez plutôt une équipe qui rit." | « Montrez plutôt une équipe qui rit ».
+
+## unit m4co1 | La classe est dans la forêt | The classroom is in the forest | mock=4 n=1
+L Un reportage. Une journaliste suit un instituteur qui fait classe dehors une journée par semaine.
+G un instituteur | un professeur d'école primaire | primary school teacher
+G trempé | très mouillé | soaked
+G une cabane | une petite maison en bois | hut, den
+G un constat | une observation | observation
+V: A=F2 B=M4
+A> Il est neuf heures, il fait quatre degrés, et vingt-deux élèves de huit ans marchent vers la forêt. Leur instituteur, Damien Leroux, fait classe dehors tous les mardis. Damien, pourquoi ? || It's nine o'clock, it's four degrees, and twenty-two eight-year-olds are walking towards the forest. Their teacher, Damien Leroux, holds class outdoors every Tuesday. Damien, why?
+B 1> Au départ, pour moi. J'avais mal au dos, mal à la tête, et je criais beaucoup. Je me suis dit qu'on étouffait tous dans cette salle. || At first, for my own sake. My back hurt, my head hurt, and I shouted a lot. I told myself we were all suffocating in that room.
+A> On imagine une récréation géante. || People imagine one giant playtime.
+B 2> C'est ce que craignaient les parents. Mais nous suivons le programme. Ce matin, on mesure des troncs : c'est de la géométrie. || That's what the parents feared. But we follow the curriculum. This morning we're measuring tree trunks: that's geometry.
+B 2> La différence, c'est que personne ne me demande à quoi ça sert. || The difference is that nobody asks me what it's for.
+A> Et quand il pleut ? || And when it rains?
+B 3> On sort. J'ai annulé une seule fois, à cause du vent. Les enfants ne sont jamais malades, ce sont leurs chaussures qui souffrent. || We go out. I've only cancelled once, because of the wind. The children are never ill; it's their shoes that suffer.
+B 3> D'ailleurs, l'école a acheté des bottes, parce que toutes les familles ne pouvaient pas en payer. || Besides, the school bought boots, because not all the families could afford them.
+A> Qu'avez-vous observé chez les élèves ? || What have you noticed in the pupils?
+B 4> Ils changent de rôle. J'ai un garçon qui ne parle jamais en classe. Ici, il connaît le nom de chaque oiseau, et tout le monde l'écoute. || They change roles. I have a boy who never speaks in class. Here, he knows the name of every bird, and everyone listens to him.
+B 4> À l'inverse, certains très bons élèves sont perdus dès qu'il n'y a plus de ligne à suivre. || Conversely, some very good pupils are lost as soon as there's no line to follow.
+A> Et les résultats scolaires ? || And school results?
+B 5> Ils ne baissent pas, c'est tout ce que je peux affirmer. On me demande sans cesse des chiffres spectaculaires, je n'en ai pas. || They aren't falling, that's all I can say for certain. People keep asking me for spectacular figures; I don't have any.
+A> Vos collègues vous imitent-ils ? || Do your colleagues copy you?
+B 6> Deux sur sept. Les autres sont curieux, mais ils pensent à l'accident possible. Je ne les juge pas : la responsabilité est lourde. || Two out of seven. The others are curious, but they think about a possible accident. I don't judge them: the responsibility is heavy.
+A> Il est quinze heures, on rentre. Une petite fille tire la manche de son maître. || It's three o'clock, time to go back. A little girl tugs at her teacher's sleeve.
+B> Elle vient de me demander si demain, dans la classe, on pourra ouvrir les fenêtres. || She's just asked me if we can open the windows in the classroom tomorrow.
+B 7> Voilà. S'il ne devait rester qu'une chose de ces mardis, ce serait celle-là. || There you are. If only one thing were to remain from these Tuesdays, it would be that.
+Q Au départ, Damien a commencé pour…
++ se sentir mieux lui-même.
+- obéir à une nouvelle loi.
+- répondre à la demande des parents.
+E "Au départ, pour moi": back pain, headaches, shouting. | « Au départ, pour moi » : il avait mal et criait beaucoup.
+Q Que font les élèves dans la forêt ?
++ Ils travaillent les matières du programme.
+- Ils jouent librement toute la journée.
+- Ils préparent une exposition.
+E Measuring trunks is geometry: "nous suivons le programme". | « Nous suivons le programme » : ils mesurent des troncs.
+Q L'école a acheté des bottes pour…
++ aider les familles modestes.
+- remplacer les chaussures volées.
+- obliger tous les élèves à sortir.
+E Not all families could afford them. | « Toutes les familles ne pouvaient pas en payer ».
+Q Que remarque Damien à propos de ses élèves ?
++ Les qualités de chacun apparaissent autrement.
+- Les bons élèves s'adaptent mieux.
+- Les plus timides restent isolés.
+E The silent boy is listened to; some top pupils are lost. | Un élève silencieux est écouté, de très bons élèves « sont perdus ».
+Q À propos des résultats scolaires, Damien…
++ reste modeste.
+- donne des chiffres impressionnants.
+- refuse de répondre.
+E Results are not falling, "c'est tout ce que je peux affirmer". | « C'est tout ce que je peux affirmer ».
+Q La plupart de ses collègues ne font pas comme lui parce qu'ils…
++ craignent un accident.
+- trouvent l'idée ridicule.
+- n'aiment pas la nature.
+E They are curious but think of "l'accident possible". | Ils « pensent à l'accident possible ».
+Q La question de la petite fille montre à Damien que les élèves…
++ ont pris goût à l'air libre.
+- ont froid dans la forêt.
+- préfèrent rester en classe.
+E She wants the windows open: the outdoors has come back with them. | Elle veut ouvrir les fenêtres : l'extérieur lui manque.
+
+## unit m4co2 | Le métier de ceux qui nomment | The people who name things | mock=4 n=2
+L Une émission sur les métiers. Un journaliste interroge une femme qui invente des noms de marques et de lieux.
+G une marque | le nom d'un produit ou d'une entreprise | brand
+G déposer un nom | l'enregistrer officiellement | to register a name
+G une sonorité | la façon dont un mot sonne | sound of a word
+G un cahier des charges | la liste des demandes d'un client | specifications
+V: A=M1 B=F3
+A> Laure Castaing, votre métier consiste à trouver des noms. Comment devient-on inventeuse de mots ? || Laure Castaing, your job is finding names. How do you become an inventor of words?
+B 1> Par accident. J'étais traductrice, et un client cherchait un nom pour ses yaourts. J'en ai proposé un pour rire. Il l'a gardé, et il m'a payée plus que pour toute la traduction. || By accident. I was a translator, and a client was looking for a name for their yoghurts. I suggested one as a joke. They kept it, and paid me more than for the whole translation.
+A> On croit souvent qu'un bon nom arrive d'un coup, sous la douche. || People often think a good name comes all at once, in the shower.
+B 2> Ce serait merveilleux ! Pour un nom choisi, j'en écris environ huit cents. La plupart sont mauvais, et beaucoup sont déjà pris. || That would be wonderful! For one chosen name, I write about eight hundred. Most are bad, and many are already taken.
+A> Qu'est-ce qu'un bon nom ? || What is a good name?
+B 3> Un nom qu'on peut dire au téléphone sans l'épeler. Le reste est une affaire de goût. || A name you can say on the phone without spelling it. The rest is a matter of taste.
+B 3> Mes clients veulent un mot original, moderne, élégant. Moi, je leur demande d'abord d'appeler leur grand-mère et de le lui dire. || My clients want an original, modern, elegant word. I ask them first to ring their grandmother and tell her it.
+A> Il y a eu des échecs ? || Have there been any failures?
+B 4> Un magnifique. J'avais trouvé un nom très doux pour une crème. Dans une langue voisine, il voulait dire « moustache ». || A magnificent one. I'd found a very soft name for a cream. In a neighbouring language, it meant "moustache".
+B 4> Depuis, je fais vérifier chaque proposition par des gens de quinze pays. || Since then, I've had every suggestion checked by people from fifteen countries.
+A> Vous travaillez aussi pour des villes. || You also work for towns.
+B 5> C'est plus délicat. Une marque, on l'oublie. Une rue, on y habite. J'ai refusé un quartier qui voulait s'appeler « Les Jardins » alors qu'on venait d'y couper tous les arbres. || It's more delicate. You forget a brand. You live in a street. I turned down a neighbourhood that wanted to be called "The Gardens" when all its trees had just been cut down.
+A> Les habitants sont-ils consultés ? || Are the residents consulted?
+B 6> Je l'exige maintenant. Dans un village, les gens ont tous choisi le nom d'une ancienne épicière que personne, à la mairie, ne connaissait. || I insist on it now. In one village, people all chose the name of a former grocer whom nobody at the town hall knew.
+B 6> Aucune agence n'aurait trouvé mieux. Mon travail, ce jour-là, a été de me taire. || No agency could have come up with anything better. My job that day was to keep quiet.
+A> Craignez-vous les logiciels qui inventent des noms en une seconde ? || Are you afraid of software that invents names in a second?
+B 7> Je les utilise. Ils me donnent mille idées, dont neuf cent quatre-vingt-dix ressemblent aux autres. Ils ne savent pas encore ce qui nous fait sourire. || I use it. It gives me a thousand ideas, nine hundred and ninety of which resemble the others. It doesn't yet know what makes us smile.
+A> Et votre fille, comment s'appelle-t-elle ? || And your daughter, what's her name?
+B> Marie. Il nous a fallu neuf mois, et nous étions fatigués. || Marie. It took us nine months, and we were tired.
+Q Comment Laure a-t-elle commencé ce métier ?
++ Par hasard, grâce à une plaisanterie.
+- Après des études de publicité.
+- En créant sa propre marque.
+E "Par accident", with a name suggested "pour rire". | « Par accident », avec un nom proposé « pour rire ».
+Q Trouver un nom demande surtout…
++ beaucoup de travail.
+- une inspiration soudaine.
+- un gros budget.
+E Eight hundred names for one that is chosen. | Elle en écrit « environ huit cents » pour un seul choisi.
+Q Pour elle, un bon nom doit d'abord être…
++ facile à prononcer et à comprendre.
+- très original.
+- élégant et moderne.
+E "Dire au téléphone sans l'épeler." Original and elegant is what clients want. | « Sans l'épeler ». Original et élégant, c'est ce que veulent les clients.
+Q Après l'erreur de la crème, elle a décidé…
++ de faire contrôler ses idées à l'étranger.
+- d'arrêter les produits de beauté.
+- d'apprendre une nouvelle langue.
+E People from fifteen countries check every suggestion. | Des gens « de quinze pays » vérifient chaque proposition.
+Q Elle a refusé le nom « Les Jardins » parce qu'il…
++ ne correspondait pas à la réalité.
+- était déjà utilisé.
+- déplaisait aux habitants.
+E The trees had just been cut down. | « On venait d'y couper tous les arbres ».
+Q L'exemple du village montre que…
++ les habitants sont parfois les mieux placés.
+- la mairie connaît bien son histoire.
+- les agences travaillent trop vite.
+E "Aucune agence n'aurait trouvé mieux." | « Aucune agence n'aurait trouvé mieux ».
+Q Que pense-t-elle des logiciels ?
++ Ils sont utiles, mais peu surprenants.
+- Ils vont supprimer son métier.
+- Ils ne donnent aucune idée.
+E She uses them, but most ideas look alike. | Elle les utilise, mais leurs idées « ressemblent aux autres ».
+
+## unit m4co3 | Trois documents courts | Three short recordings | mock=4 n=3
+G un distributeur | une machine qui vend des produits | vending machine
+G un propriétaire | la personne à qui appartient un logement | landlord
+G l'ennui | le fait de ne rien avoir à faire | boredom
+V: A=F3 B=M5 C=F1 D=M2
+# 1
+A 1> À la gare de Tournelle, un distributeur ne vend ni café ni biscuits, mais des histoires. || At Tournelle station, a vending machine sells neither coffee nor biscuits, but stories.
+A 1> On choisit une durée, trois, cinq ou dix minutes, et la machine imprime gratuitement une nouvelle sur un long ticket. || You choose a length, three, five or ten minutes, and the machine prints a short story for free on a long ticket.
+A 2> Les textes sont écrits par des voyageurs eux-mêmes et choisis par les libraires du quartier. || The texts are written by travellers themselves and chosen by local booksellers.
+A 2> En six mois, quarante mille tickets ont été imprimés. On en retrouve très peu par terre : les gens les gardent. || In six months, forty thousand tickets have been printed. Very few are found on the ground: people keep them.
+# 2
+B> Alors, tu as eu ta réponse pour l'appartement ? || So, did you get an answer about the flat?
+C 3> Oui, et tu ne vas pas me croire. La propriétaire m'a choisie parce que ma lettre avait une faute d'orthographe. || Yes, and you won't believe me. The landlady chose me because my letter had a spelling mistake.
+B> Tu plaisantes ? || Are you joking?
+C 3> Pas du tout ! Elle avait reçu soixante dossiers parfaits, tous pareils, écrits par le même logiciel. Le mien, au moins, elle était sûre que quelqu'un l'avait écrit. || Not at all! She'd received sixty perfect applications, all the same, written by the same software. With mine, at least, she was sure someone had written it.
+B 4> C'est mignon, mais c'est injuste pour les autres. || That's sweet, but it's unfair to the others.
+C 4> Peut-être. En attendant, j'emménage samedi, et j'ai besoin de tes bras. || Maybe. In the meantime, I'm moving in on Saturday, and I need your muscles.
+# 3
+D 5> Nous remplissons les vacances de nos enfants comme on remplit une valise : il ne doit rester aucun vide. || We fill our children's holidays the way we fill a suitcase: there mustn't be any gap left.
+D 5> Or l'ennui n'est pas un problème à résoudre. C'est le moment où l'enfant cesse d'attendre qu'on l'occupe et commence à inventer. || Yet boredom isn't a problem to be solved. It's the moment when the child stops waiting to be entertained and starts inventing.
+D 6> Bien sûr, cela ne fonctionne pas avec un écran à portée de main, qui avale le vide avant même qu'on le sente. || Of course, this doesn't work with a screen within reach, which swallows the emptiness before we even feel it.
+D 6> Alors, aux parents, je dis ceci : quand votre enfant vous dira « je m'ennuie », répondez-lui « bravo », et tenez bon vingt minutes. || So to parents, I say this: when your child tells you "I'm bored", answer "well done", and hold out for twenty minutes.
+Q Le distributeur de la gare propose…
++ de courts textes à lire.
+- des livres d'occasion.
+- des boissons gratuites.
+E It prints a short story, "une nouvelle", for free. | Il imprime gratuitement « une nouvelle », c'est-à-dire un récit court.
+Q Qu'est-ce qui montre le succès de la machine ?
++ Les voyageurs conservent les tickets.
+- Les libraires vendent plus de livres.
+- D'autres gares l'ont achetée.
+E Very few on the ground: "les gens les gardent". | « Les gens les gardent ».
+Q La propriétaire a choisi la jeune femme parce que sa lettre…
++ semblait authentique.
+- était très bien écrite.
+- était arrivée la première.
+E The mistake proved that a person had written it. | La faute prouvait que « quelqu'un l'avait écrit ».
+Q Quelle est la réaction de l'ami ?
++ Il trouve ce choix discutable.
+- Il refuse d'aider son amie.
+- Il admire la propriétaire.
+E "C'est mignon, mais c'est injuste pour les autres." | « C'est injuste pour les autres ».
+Q Pour l'intervenant, l'ennui des enfants…
++ favorise leur créativité.
+- prouve que les vacances sont trop longues.
+- doit être évité par les parents.
+E It is when the child "commence à inventer". | C'est le moment où l'enfant « commence à inventer ».
+Q Que doivent faire les parents, d'après lui ?
++ Ne pas intervenir tout de suite.
+- Proposer une activité utile.
+- Donner un écran pendant vingt minutes.
+E Say "bravo" and hold out for twenty minutes, without a screen. | Répondre « bravo » et « tenir bon vingt minutes », sans écran.

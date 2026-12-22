@@ -1,0 +1,208 @@
+## act coa101 | Saisir l'essentiel | Reconnaître le type de document | Recognise the kind of recording
+T coa101
+V: A=M1 B=F2 C=M3 D=F4
+# 1
+A> Fermeture exceptionnelle de la ligne trois ce week-end. Des bus de remplacement partiront toutes les dix minutes de la place du Marché. || Line three is closed this weekend as an exception. Replacement buses will leave every ten minutes from the market square.
+# 2
+B> Vous publiez votre cinquième roman, et cette fois, vous parlez de votre père. C'était le bon moment ? || You're publishing your fifth novel, and this time you write about your father. Was it the right time?
+C> Le bon moment, je l'ai attendu quinze ans. Un jour, j'ai arrêté d'attendre. || I waited fifteen years for the right time. One day I stopped waiting.
+# 3
+D> Dans ce cours, nous verrons d'abord comment naît une rumeur, puis pourquoi elle voyage plus vite qu'une information vérifiée. || In this lecture, we'll first see how a rumour starts, then why it travels faster than verified information.
+# 4
+C> Chaque matin, je lis que le livre est mort. Chaque soir, je n'arrive pas à trouver une place assise dans ma librairie. || Every morning I read that the book is dead. Every evening I can't find a seat in my bookshop.
+?match De quel type de document s'agit-il ?
+Document 1 => Une annonce
+Document 2 => Une interview
+Document 3 => Une introduction de cours
+Document 4 => Une chronique
+E An announcement gives practical facts, an interview has questions, a lecture announces its outline ("d'abord… puis"), and an opinion column plays with ideas. | Une annonce donne des faits pratiques, une interview contient des questions, un cours annonce son plan, une chronique joue avec les idées.
+?one Dans le document 4, l'homme veut montrer que…
++ les gens s'intéressent toujours aux livres.
+- sa librairie va fermer.
+- les journaux ne parlent pas de littérature.
+E The bookshop is full, so the book is not dead. The contrast "chaque matin… chaque soir" carries the message. | La librairie est pleine : le livre n'est pas mort. L'opposition « chaque matin… chaque soir » porte le message.
+
+## act coa102 | Saisir l'essentiel | Trouver le thème et l'angle | Find the topic and the angle
+T coa102
+V: A=F1 B=M4
+A> On parle beaucoup des touristes qui abîment les monuments. On parle moins de ceux qui les réparent. || We hear a lot about tourists who damage monuments. We hear less about those who repair them.
+A> Aujourd'hui, notre reporter a passé la journée avec trente vacanciers qui ont choisi de restaurer un mur du douzième siècle. || Today, our reporter spent the day with thirty holidaymakers who have chosen to restore a twelfth-century wall.
+B> Ils ne sont pas payés, ils paient même leurs repas. Et la liste d'attente est complète jusqu'à l'été prochain. || They aren't paid; they even pay for their meals. And the waiting list is full until next summer.
+?one Quel est le thème général ?
++ Une autre façon de voyager.
+- Le prix des monuments historiques.
+- Les métiers du bâtiment.
+E The topic is tourism, seen from an unusual side: people who repair on holiday. | Le thème est le tourisme, vu d'un côté inhabituel : des vacanciers qui réparent.
+?one Pourquoi la journaliste commence-t-elle par les touristes qui abîment ?
++ Pour créer un contraste.
+- Pour accuser les vacanciers.
+- Pour donner une statistique.
+E "On parle beaucoup de… On parle moins de…" sets up a contrast. The real subject comes second. | « On parle beaucoup de… On parle moins de… » : le vrai sujet arrive en second.
+?one Qu'est-ce qui prouve le succès du projet ?
++ La liste d'attente.
+- Le prix des repas.
+- L'âge du mur.
+E It is full until next summer. | Elle est « complète jusqu'à l'été prochain ».
+
+## act coa103 | Saisir l'essentiel | Qui parle, et dans quel rôle ? | Who is speaking, and in what role?
+T coa103
+V: A=F3 B=M2 C=F5 D=M5
+# 1
+B> Moi, je ne fais que porter les cartons et ouvrir la porte à sept heures. Mais sans moi, pas de petit déjeuner pour personne. || I just carry the boxes and open the door at seven. But without me, nobody gets breakfast.
+# 2
+C> Nous avons interrogé deux mille familles pendant trois ans. Ce que nous observons contredit une idée très répandue. || We surveyed two thousand families over three years. What we observe contradicts a very common belief.
+# 3
+D> Je comprends la colère des habitants. La question sera votée au conseil municipal, et j'y serai favorable. || I understand the residents' anger. The question will be voted on at the town council, and I'll be in favour.
+# 4
+A> Mon fils a une heure et demie de bus par jour. Alors, quand on me dit que la fermeture de l'école ne change rien… || My son spends an hour and a half on the bus each day. So when people tell me that closing the school changes nothing…
+?match Associez chaque personne à son rôle.
+Document 1 => Un bénévole
+Document 2 => Une chercheuse
+Document 3 => Un élu
+Document 4 => Une mère d'élève
+E Listen for the verbs: "nous avons interrogé" is research, "sera votée au conseil municipal" is politics, "mon fils" is a parent. | Écoutez les verbes et les noms : « nous avons interrogé », « conseil municipal », « mon fils ».
+?one Quelle est l'attitude de la dernière personne ?
++ Elle est en colère.
+- Elle est résignée.
+- Elle est amusée.
+E The unfinished sentence says it: she does not accept the argument. | La phrase inachevée le montre : elle n'accepte pas l'argument.
+
+## act coa104 | Entendre le ton et l'opinion | Pour, contre ou nuancé ? | For, against or mixed?
+T coa104
+V: A=F2 B=M1 C=F4 D=M3
+# 1
+A> La semaine de quatre jours ? Chez nous, personne ne voudrait revenir en arrière. || The four-day week? Where I work, nobody would want to go back.
+# 2
+B> Sur le papier, c'est magnifique. En pratique, je fais cinq jours de travail en quatre, et je rentre épuisé. || On paper it's magnificent. In practice, I do five days' work in four and come home exhausted.
+# 3
+C> Tout dépend du métier. Pour un bureau, pourquoi pas. Pour un hôpital, je demande à voir. || It all depends on the job. For an office, why not. For a hospital, I'd like to see it.
+# 4
+D> On nous vend ça comme un cadeau. Un cadeau qu'on paie en soirées, merci bien ! || They sell it to us as a gift. A gift we pay for with our evenings, thanks a lot!
+?match Quelle est la position de chaque personne ?
+Document 1 => Tout à fait favorable
+Document 2 => Déçue après l'avoir essayé
+Document 3 => Partagée, selon la profession
+Document 4 => Hostile et ironique
+E "Sur le papier… en pratique…" always announces a criticism. "Merci bien !" is ironic: the speaker is not thanking anyone. | « Sur le papier… en pratique… » annonce une critique. « Merci bien ! » est ironique.
+?one « Je demande à voir » signifie…
++ « Je ne suis pas encore convaincue. »
+- « Je voudrais visiter l'hôpital. »
+- « Je suis tout à fait d'accord. »
+E It is an idiom for polite doubt. | C'est une expression qui marque un doute poli.
+
+## act coa105 | Entendre le ton et l'opinion | Comprendre un sous-entendu | Understand what is implied
+T coa105
+V: A=F1 B=M5
+A> Alors, ce dîner chez ton nouveau directeur ? || So, that dinner at your new director's?
+B> Très chic. On m'a servi une feuille de salade avec beaucoup de respect. || Very smart. They served me a lettuce leaf with a great deal of respect.
+A> Et la conversation ? || And the conversation?
+B> Passionnante. Surtout quand il est allé chercher le dessert. || Fascinating. Especially when he went to fetch the dessert.
+A> Tu vas y retourner ? || Will you go again?
+B> Avec plaisir. Dès que j'aurai épuisé toutes les excuses possibles. || With pleasure. As soon as I've run out of every possible excuse.
+?one Comment était le repas ?
++ Élégant, mais insuffisant.
+- Copieux et délicieux.
+- Simple et familial.
+E One lettuce leaf served "avec beaucoup de respect": stylish and tiny. | Une feuille de salade servie « avec beaucoup de respect » : chic, mais trop peu.
+?one Quand la conversation était-elle agréable ?
++ Quand le directeur n'était pas là.
+- Quand le directeur parlait de cuisine.
+- Pendant tout le repas.
+E He was out fetching dessert: that was the best moment. | Il était parti chercher le dessert.
+?one L'homme veut-il retourner chez son directeur ?
++ Non, pas du tout.
+- Oui, avec impatience.
+- Oui, mais seulement pour le dessert.
+E "Dès que j'aurai épuisé toutes les excuses" means he will use every excuse first. | Il utilisera d'abord « toutes les excuses possibles ».
+
+## act coa106 | Entendre le ton et l'opinion | Suivre un raisonnement à l'oreille | Follow an argument by ear
+T coa106
+V: A=M4
+A> On répète que les jeunes ne lisent plus. Certes, ils achètent moins de romans que leurs parents au même âge. || People keep saying that the young no longer read. Granted, they buy fewer novels than their parents did at the same age.
+A> Or, lire, ce n'est pas seulement lire des romans. Messages, sous-titres, articles partagés : ils passent en réalité des heures dans l'écrit. || But reading isn't only reading novels. Messages, subtitles, shared articles: they actually spend hours with the written word.
+A> Ce qui change, donc, ce n'est pas la quantité, c'est la durée de l'attention. || So what is changing isn't the quantity but the attention span.
+A> Voilà pourquoi je ne propose pas de supprimer les écrans, mais d'offrir à chaque élève une demi-heure de silence par jour. || That's why I'm not suggesting we get rid of screens, but that we give every pupil half an hour of silence a day.
+?order Remettez les étapes du raisonnement dans l'ordre.
+1. Il cite une idée répandue.
+2. Il admet une part de vérité.
+3. Il élargit la définition du mot « lire ».
+4. Il précise le vrai problème.
+5. Il fait une proposition.
+E "On répète que", "certes", "or", "donc", "voilà pourquoi": five signposts, five steps. | « On répète que », « certes », « or », « donc », « voilà pourquoi » : cinq mots, cinq étapes.
+?one Selon lui, qu'est-ce qui a changé ?
++ Le temps de concentration.
+- Le nombre de textes lus.
+- Le goût des parents.
+E "Ce n'est pas la quantité, c'est la durée de l'attention." The answer follows "c'est". | « Ce n'est pas la quantité, c'est la durée de l'attention ».
+
+## act coa107 | Relever l'information précise | Prendre des notes utiles | Take useful notes
+T coa107
+V: A=F3 B=M2
+A> Combien de personnes travaillent dans votre coopérative ? || How many people work in your co-operative?
+B> Nous étions quatre en 2015, nous sommes dix-sept aujourd'hui, dont onze femmes. || There were four of us in 2015; there are seventeen today, eleven of them women.
+A> Et vous produisez du pain, uniquement ? || And you make bread, only bread?
+B> Du pain, et depuis l'an dernier, des biscuits avec le pain invendu. Cela représente déjà un quart de nos ventes. || Bread, and since last year, biscuits made from unsold bread. That's already a quarter of our sales.
+A> Quel est votre prochain défi ? || What's your next challenge?
+B> Trouver un four plus grand sans changer de quartier. Nos clients viennent à pied, et j'y tiens. || To find a bigger oven without leaving the neighbourhood. Our customers come on foot, and that matters to me.
+?cloze Complétez les notes avec des chiffres ou des mots.
+: 2015 : [[4|quatre]] personnes. Aujourd'hui : [[17|dix-sept]], dont [[11|onze]] femmes. Nouveau produit : des [[biscuits]], soit [[un quart|1/4|25 %|le quart]] des ventes. Besoin : un [[four]] plus grand.
+E Good notes hold figures, nouns and arrows, not sentences. Write "4 → 17 (11 F)" and move on. | De bonnes notes contiennent des chiffres, des noms et des flèches, pas des phrases. Écrivez « 4 → 17 (11 F) ».
+?one Pourquoi veut-il rester dans le quartier ?
++ Ses clients viennent en marchant.
+- Le loyer est bas.
+- Ses employés habitent tout près.
+E "Nos clients viennent à pied, et j'y tiens." "J'y tiens" means it matters to him. | « J'y tiens » = c'est important pour moi.
+
+## act coa108 | Relever l'information précise | Entendre les chiffres et les dates | Hear figures and dates
+T coa108
+V: A=F5
+A> Le festival se tiendra du quatorze au dix-sept juin, et non en juillet comme d'habitude. || The festival will be held from the fourteenth to the seventeenth of June, and not in July as usual.
+A> Soixante-quinze spectacles sont prévus, contre quatre-vingt-dix l'an passé. || Seventy-five shows are planned, compared with ninety last year.
+A> Le billet passe de seize à dix-huit euros, mais les moins de vingt-six ans ne paieront que six euros. || The ticket goes up from sixteen to eighteen euros, but under-twenty-sixes will pay only six euros.
+A> Près des deux tiers des places ont déjà trouvé preneur. || Nearly two thirds of the seats have already been taken.
+?cloze Notez les informations en chiffres.
+: Dates : du [[14|quatorze]] au [[17|dix-sept]] juin. Nombre de spectacles cette année : [[75|soixante-quinze]]. Nouveau prix : [[18|dix-huit]] euros. Tarif jeune : [[6|six]] euros.
+E "Contre quatre-vingt-dix" compares with last year. "Passer de 16 à 18" means the new price is the second one. | « Contre 90 » compare avec l'an passé. « Passer de 16 à 18 » : le nouveau prix est le second.
+?one « Près des deux tiers des places ont trouvé preneur » veut dire que…
++ la plupart des places sont vendues.
+- la moitié des places sont gratuites.
+- un tiers des places sont vendues.
+E "Trouver preneur" means to find a buyer. Two thirds is about 66 %. | « Trouver preneur » = être vendu. Deux tiers, c'est environ 66 %.
+
+## act coa109 | Relever l'information précise | De l'audio à la réponse | From the audio to the answer
+T coa109
+V: A=F2 B=M3
+A> Votre restaurant n'a pas de carte. C'est un choix ? || Your restaurant has no menu. Is that a choice?
+B> Au début, c'était un oubli ! L'imprimeur avait perdu les cartes le jour de l'ouverture. J'ai donc annoncé les plats à voix haute. || At first it was an accident! The printer had lost the menus on opening day. So I announced the dishes out loud.
+B> Les clients ont adoré, parce qu'ils pouvaient me poser des questions. Alors j'ai gardé l'idée. || The customers loved it, because they could ask me questions. So I kept the idea.
+A> Et les malentendants ? || And people who are hard of hearing?
+B> Une cliente me l'a fait remarquer, elle avait raison. Depuis, il y a aussi un grand tableau près de l'entrée. || A customer pointed that out to me, and she was right. Since then, there's been a big board near the entrance as well.
+?match Associez ce que vous entendez à la reformulation.
+« C'était un oubli » => Ce n'était pas prévu.
+« Les clients ont adoré » => L'idée a eu du succès.
+« Elle me l'a fait remarquer » => Elle a signalé un problème.
+« Depuis, il y a un tableau » => Il a trouvé une solution.
+E The exam works exactly like this: the recording says one thing, the answer says the same in other words. | L'examen fonctionne ainsi : l'audio dit une chose, la réponse la dit avec d'autres mots.
+?one Pourquoi le patron a-t-il gardé cette façon de faire ?
++ Elle favorise l'échange avec les clients.
+- Elle coûte moins cher.
+- L'imprimeur a refusé de travailler pour lui.
+E They could ask him questions. The printer explains how it began, not why he kept it. | Les clients pouvaient poser des questions. L'imprimeur explique le début, pas la suite.
+
+## act coa110 | Relever l'information précise | Le français parlé vite | Fast spoken French
+T coa110
+V: A=F4 B=M1
+A> T'as pas vu mes clés, par hasard ? Ça fait une heure que je les cherche. || You haven't seen my keys, by any chance? I've been looking for them for an hour.
+B> J'en sais rien, moi. T'as regardé dans ton manteau ? || No idea. Did you look in your coat?
+A> Évidemment ! Bon, laisse tomber, je file, sinon je vais louper mon train. || Of course! Right, never mind, I'm off, or I'll miss my train.
+B> Y a pas de quoi paniquer, le prochain est dans dix minutes. || There's no need to panic, the next one's in ten minutes.
+?match Associez le français parlé au français soigné.
+J'en sais rien. => Je ne le sais pas.
+Laisse tomber. => N'y pense plus.
+Je file. => Je pars vite.
+Louper son train => Manquer son train
+Y a pas de quoi paniquer. => Il n'est pas nécessaire de s'inquiéter.
+E In speech "ne" often disappears and "tu as" becomes "t'as". Understand these forms, but do not write them in the exam. | À l'oral, « ne » disparaît souvent et « tu as » devient « t'as ». Il faut comprendre ces formes, mais ne pas les écrire à l'examen.
+?open Écrivez cette phrase en français soigné : « T'as pas vu mes clés, par hasard ? »
+M N'aurais-tu pas vu mes clés, par hasard ? (ou : Est-ce que tu n'as pas vu mes clés ?)
+E Put "ne… pas" and "tu" back in full. The inverted form is the most formal. | On rétablit « ne… pas » et « tu ». L'inversion est la forme la plus soignée.

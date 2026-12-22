@@ -86,7 +86,7 @@ export function WritingStudio({ w, exam, onMark }: { w: WritingTask; exam?: bool
   );
   const marks = (
     <>
-      <h2 className="h1 mb-2 !text-[clamp(1.5rem,1.2rem+1.4vw,2.1rem)]">Mark it on the official grid</h2>
+      <h2 className="h1 mb-2 !text-[clamp(1.5rem,1.2rem+1.4vw,2.1rem)]">Mark it on the exam grid</h2>
       <p className="mb-6 text-ink-2">Read the model answer beside your own text, then be strict. Half points exist for a reason.</p>
       <AskClaude rows={pack.grid.pe} kind="letter" subject={w.subject} text={text} onScores={setGrid} />
       <Grid rows={pack.grid.pe} value={grid} onChange={setGrid} />

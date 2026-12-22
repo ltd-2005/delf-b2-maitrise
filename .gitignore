@@ -6,3 +6,4 @@ public/content
 public/audio
 *.log
 .DS_Store
+__pycache__

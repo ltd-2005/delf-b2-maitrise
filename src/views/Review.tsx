@@ -1,6 +1,5 @@
 import { useMemo, useState } from "react";
 import { newToday } from "../components/CardsSession";
-import { dueRedo } from "../components/RedoSession";
 import { Meter, Section, Segmented } from "../components/ui";
 import { usePack } from "../lib/content";
 import { deal, decks } from "../lib/decks";
@@ -11,25 +10,24 @@ import { today, useStore } from "../lib/store";
 export function Review() {
   const pack = usePack();
   const open = useOpen();
-  const cards = useStore((s) => s.cards), units = useStore((s) => s.units), redo = useStore((s) => s.redo);
-  const [tab, setTab] = useState("co");
+  const cards = useStore((s) => s.cards), units = useStore((s) => s.units);
+  const [tab, setTab] = useState(pack.extra.themes.length ? "voc" : "co");
   const list = useMemo(() => decks(pack, units), [pack, units]);
   const all = useMemo(() => deal(list), [list]);
   const t = today();
   const due = queue(all.map((f) => f.id), cards, t, newToday()).length;
-  const again = dueRedo(pack, redo).length;
-  const known = Object.values(cards).filter((c) => c.box >= 4).length;
+  const known = all.filter((f) => (cards[f.id]?.box ?? 0) >= 4).length;
   const shown = list.filter((d) => (tab === "words" ? d.id.startsWith("g:") : d.id.startsWith("p:") && (d.skill === tab || (tab === "co" && d.skill === "abr"))));
   return (
     <>
-      <h1 className="h1">Review</h1>
-      <p className="lede">Ten minutes a day keeps everything you’ve met. Cards and missed questions come back just before you’d forget them.</p>
-      <div className="mt-9 grid gap-5 md:grid-cols-2">
-        <section className="tile"><h2>Cards</h2><p className="tnum mt-3 mb-6 text-ink-2">{due ? `${due} waiting: phrases from the book and words from texts you’ve finished` : "None waiting today"}{known > 0 && `. ${known} known well`}.</p><button type="button" className="btn btn-main mt-auto self-start" disabled={!due} onClick={() => open({ k: "cards" })}>{due ? `Review ${due} cards` : "Nothing due"}</button></section>
-        <section className="tile"><h2>Second chances</h2><p className="tnum mt-3 mb-6 text-ink-2">{again ? `${again} question${again === 1 ? "" : "s"} you missed ${again === 1 ? "is" : "are"} back.` : "No missed questions are due today."}</p><button type="button" className="btn btn-main mt-auto self-start" disabled={!again} onClick={() => open({ k: "redo" })}>{again ? "Try them again" : "Nothing due"}</button></section>
+      <h1 className="h1">Flashcards</h1>
+      <p className="lede">Ten minutes a day keeps everything you’ve met. Each card comes back just before you’d forget it.</p>
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 rounded-[12px] border border-accent bg-accent-soft px-6 py-5">
+        <div className="min-w-0 flex-1 basis-[280px]"><h2 className="h2">{due ? `${due} cards for today` : "Nothing due today"}</h2><p className="tnum mt-1 text-ink-2">{due ? "The ones that are due, and a few new ones from every deck." : "Open any deck below to practise more."}{known > 0 && ` You know ${known} well.`}</p></div>
+        <button type="button" className="btn btn-main" disabled={!due} onClick={() => open({ k: "cards" })}>Review today’s cards</button>
       </div>
-      <Section title="All decks" sub={tab === "words" ? "You can open a deck early. It joins your daily cards once the exercise is done." : "Phrases from the book, by chapter"}
-        action={<Segmented label="Decks" value={tab} onChange={setTab} options={[{ value: "co", label: "Listening" }, { value: "ce", label: "Reading" }, { value: "pe", label: "Writing" }, { value: "po", label: "Speaking" }, { value: "words", label: "Words" }]} />}>
+      <Section title="All decks" sub={tab === "words" ? "Words from the texts and recordings. They join your daily cards once you’ve done the exercise, but you can open them early." : tab === "voc" ? "The topics that come up again and again at B2" : "Phrases to use at the exam"}
+        action={<Segmented label="Decks" value={tab} onChange={setTab} options={[...(pack.extra.themes.length ? [{ value: "voc", label: "Themes" }] : []), { value: "co", label: "Listening" }, { value: "ce", label: "Reading" }, { value: "pe", label: "Writing" }, { value: "po", label: "Speaking" }, { value: "words", label: "From texts" }]} />}>
         <div className="rows small">{shown.map((d, i) => {
           const wait = d.cards.filter((c) => isDue(cards[c.id], t)).length;
           return (

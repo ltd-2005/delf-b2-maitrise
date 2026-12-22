@@ -1,15 +1,16 @@
 import { useRef, useState } from "react";
 import { addCourse } from "../lib/course";
+import { pickCourse } from "../lib/content";
 import { cx } from "../lib/motion";
 
 const SAY = {
-  sample: ["Add your course file", "You’re looking at a small sample. Choose your course file once and the full course opens, recordings included. It stays in this browser and is never uploaded."],
+  add: ["Add your course file", "Choose it once and it opens as a second course, recordings included. It stays in this browser and is never uploaded."],
   old: ["Your course file has an update", "The new file adds the opening and closing pages of every chapter. Choose it once; your progress stays as it is."],
   swap: ["Replace your course file", "Choose the new file. It takes the place of the one in this browser, and your progress stays as it is."],
 };
 
 /** Choose or drop the course file, once per browser. */
-export function AddCourse({ why = "sample" }: { why?: keyof typeof SAY }) {
+export function AddCourse({ why = "add" }: { why?: keyof typeof SAY }) {
   const input = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const [over, setOver] = useState(false);
@@ -17,7 +18,7 @@ export function AddCourse({ why = "sample" }: { why?: keyof typeof SAY }) {
   const take = async (f?: File) => {
     if (!f || busy) return;
     setErr(""); setBusy(true);
-    try { await addCourse(f); location.reload(); } catch (e) { setErr((e as Error).message); setBusy(false); }
+    try { await addCourse(f); pickCourse("book"); location.reload(); } catch (e) { setErr((e as Error).message); setBusy(false); }
   };
   return (
     <div onDragOver={(e) => { e.preventDefault(); setOver(true); }} onDragLeave={() => setOver(false)} onDrop={(e) => { e.preventDefault(); setOver(false); void take(e.dataTransfer.files[0]); }}

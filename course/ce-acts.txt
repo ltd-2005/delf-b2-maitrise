@@ -1,0 +1,193 @@
+## act cea101 | Lire vite et bien | Repérer l'angle d'un article | Find the angle of an article
+D Quand le village éteint la lumière | Titre et introduction d'un article
+D Réparer, un luxe ? | Titre d'une chronique
+D Trois raisons d'aimer la pluie | Titre d'un billet d'humeur
+?match Associez chaque début d'article à son intention.
+Depuis l'automne, la commune coupe ses lampadaires. Que pensent les habitants de cette expérience ? => Faire le bilan d'une expérience
+On nous répète qu'il faut réparer. Encore faudrait-il que ce soit possible ! => Critiquer une idée répandue
+Oui, je l'avoue : j'aime les dimanches gris. Et je vais vous convaincre. => Partager un goût personnel avec humour
+Comment choisir un vélo d'occasion sans se tromper ? Voici cinq points à vérifier. => Donner des conseils pratiques
+E Look at the verbs and the punctuation. A question about residents announces a report; "encore faudrait-il… !" announces a complaint. | Regardez les verbes et la ponctuation : une question sur les habitants annonce un reportage, « encore faudrait-il… ! » annonce une critique.
+?one Vous lisez le titre « Le télétravail, une fausse bonne idée ? ». À quoi vous attendez-vous ?
++ À un article qui discute les avantages et les limites.
+- À un guide pour mieux travailler chez soi.
+- À une publicité pour des bureaux partagés.
+E "Fausse bonne idée" is something that looks good but may not be. The question mark opens a debate. | « Fausse bonne idée » : une idée qui semble bonne mais qui pose problème. Le point d'interrogation ouvre le débat.
+
+## act cea102 | Lire vite et bien | Suivre le plan grâce aux connecteurs | Follow the outline through linking words
+?match Que fait chacun de ces mots dans un texte ?
+en outre => Il ajoute une idée
+or => Il introduit un fait qui change le raisonnement
+faute de => Il donne une cause : un manque
+si bien que => Il annonce une conséquence
+certes… mais => Il concède, puis il s'oppose
+E "Or" is a favourite of exam texts. It often comes just before the key piece of information. | « Or » est très fréquent dans les textes d'examen. L'information importante vient souvent juste après.
+?cloze Complétez le texte.
+?bank
+: La médiathèque a ouvert un espace de jeux. [[En outre]], elle prête désormais des instruments de musique. [[Certes]], ces nouveautés coûtent cher, [[mais]] elles ont attiré un nouveau public. [[Or]], c'était l'objectif principal. [[Faute de]] place, certains ateliers ont lieu dans la cour, [[si bien que]] les voisins y participent aussi.
+E "Faute de place" means "for lack of space". "Si bien que" gives a result and is followed by the indicative. | « Faute de place » = parce qu'il n'y a pas de place. « Si bien que » donne une conséquence et se construit avec l'indicatif.
+?order Remettez ces phrases dans l'ordre pour former un paragraphe.
+1. La piscine municipale a longtemps été fermée le soir.
+2. En effet, personne ne pensait que les habitants viendraient après vingt heures.
+3. Un essai a pourtant été organisé au printemps.
+4. Il a eu un tel succès que des files d'attente se sont formées.
+5. C'est pourquoi l'ouverture tardive est aujourd'hui définitive.
+E Follow the small words: "en effet" explains the line before, "pourtant" breaks with it, "c'est pourquoi" closes. | Suivez les petits mots : « en effet » explique, « pourtant » s'oppose, « c'est pourquoi » conclut.
+
+## act cea103 | Lire vite et bien | Deviner un mot inconnu | Work out a word you don't know
+> Le concert devait commencer à vingt heures. || The concert was due to start at eight.
+> À vingt et une heures, le public trépignait : on tapait des pieds, on sifflait, on réclamait les musiciens. || At nine, the audience was stamping with impatience: feet were tapping, people whistling and calling for the musicians.
+> Penaud, l'organisateur a fini par monter sur scène, les yeux baissés, pour présenter ses excuses. || Sheepish, the organiser finally went on stage, eyes lowered, to apologise.
+> Il a proposé un remboursement, que presque tout le monde a dédaigné : on était venu pour la musique, pas pour l'argent. || He offered a refund, which almost everyone scorned: they had come for the music, not the money.
+?one Dans ce texte, « trépigner » veut dire…
++ montrer son impatience.
+- applaudir avec joie.
+- quitter la salle.
+E The colon explains it: people tap their feet, whistle and call for the band. | Les deux-points expliquent le mot : on tape des pieds, on siffle, on réclame.
+?one L'organisateur est « penaud » : il est…
++ honteux.
+- en colère.
+- très fatigué.
+E Lowered eyes and an apology point to embarrassment. | « Les yeux baissés », « ses excuses » : il a honte.
+?one « Dédaigner » le remboursement, c'est…
++ le refuser avec un certain mépris.
+- le demander avec insistance.
+- le recevoir en retard.
+E "Pas pour l'argent" tells you they did not want it. | « Pas pour l'argent » : ils n'en veulent pas.
+?open Quels indices pouvez-vous utiliser quand vous ne connaissez pas un mot ? Citez-en trois.
+M La ponctuation (les deux-points annoncent souvent une explication), les mots de la même famille, et la phrase suivante, qui reformule ou donne un exemple. On peut aussi regarder si le mot est positif ou négatif.
+E Punctuation, word family and the next sentence solve most cases. In the exam you cannot use a dictionary, so practise this. | La ponctuation, la famille du mot et la phrase suivante suffisent souvent. Le dictionnaire est interdit à l'examen.
+
+## act cea104 | Comprendre la position de l'auteur | Neutre, critique ou enthousiaste ? | Neutral, critical or enthusiastic?
+?match Quel est le ton de chaque phrase ?
+La nouvelle ligne de bus relie la gare à l'hôpital en douze minutes. => Neutre
+Enfin une ligne de bus qui simplifie vraiment la vie ! => Enthousiaste
+Une ligne de bus magnifique, à condition de ne jamais être pressé. => Ironique
+Encore une ligne tracée par des gens qui ne prennent pas le bus. => Critique
+E Irony says something kind and then takes it back: "magnifique, à condition de…". | L'ironie fait un compliment, puis le retire : « magnifique, à condition de… ».
+?many Quels mots montrent que l'auteur donne son avis ?
++ heureusement
++ une décision absurde
++ prétendument
+- en 2019
+- la directrice du musée
+- trois fois par semaine
+E "Prétendument" (supposedly) shows that the author does not believe it. | « Prétendument » montre que l'auteur n'y croit pas.
+?one « Le directeur affirme que tout va bien ; les employés, eux, cherchent un autre travail. » Que pense l'auteur ?
++ Il ne croit pas le directeur.
+- Il admire le directeur.
+- Il n'a pas d'opinion.
+E He never says it. He puts the two facts side by side and lets you conclude. | Il ne le dit pas. Il rapproche deux faits et vous laisse conclure.
+
+## act cea105 | Comprendre la position de l'auteur | Qui parle ? | Who is speaking?
+> La fermeture du bureau de poste serait, selon la direction, inévitable. || According to management, closing the post office is supposedly unavoidable.
+> « C'est faux, répond Marthe Oulès, présidente de l'association des usagers. Personne n'a étudié nos propositions. » || "That's not true," replies Marthe Oulès, president of the users' association. "Nobody has looked at our proposals."
+> Le maire regrette une décision qu'il juge brutale, mais refuse d'accuser l'entreprise. || The mayor regrets a decision he considers harsh, but refuses to blame the company.
+> Difficile, il est vrai, d'attaquer le premier employeur de la ville. || It is hard, admittedly, to attack the town's biggest employer.
+?match Qui défend chaque idée ?
+On ne peut pas éviter la fermeture. => La direction
+D'autres solutions existent. => L'association
+La décision est trop soudaine. => Le maire
+La prudence du maire a une raison économique. => L'auteur de l'article
+E The last sentence has no quotation marks and no "selon": it is the journalist's own voice. | La dernière phrase n'a ni guillemets ni « selon » : c'est la voix du journaliste.
+?one Pourquoi le journaliste écrit-il « serait inévitable » et non « est inévitable » ?
++ Il rapporte une information sans la garantir.
+- Il parle d'un événement futur.
+- Il fait une proposition polie.
+E The conditional in the press means "it is claimed". It keeps a distance. | Dans la presse, le conditionnel signifie « on dit que ». L'auteur garde ses distances.
+
+## act cea106 | Comprendre la position de l'auteur | Lire entre les lignes | Read between the lines
+?one « Il a répondu à toutes les questions, sauf à la mienne. » On comprend que…
++ la question était gênante.
+- la réunion a été trop longue.
+- l'orateur a oublié ses notes.
+E "Sauf à la mienne" hints that he avoided it. | « Sauf à la mienne » : il a évité la question.
+?one « On nous a promis un parc ; nous avons eu trois arbres. » L'auteur exprime…
++ sa déception.
+- sa reconnaissance.
+- son espoir.
+E The gap between the promise and the result says it all. | L'écart entre la promesse et le résultat montre la déception.
+?one « Ce restaurant est excellent, surtout si l'on a déjà mangé. » Cette phrase signifie que…
++ les portions sont petites.
+- la carte est variée.
+- il faut réserver tôt.
+E Irony again: you leave hungry. | Encore de l'ironie : on repart avec la faim.
+?open Réécrivez cette phrase de façon directe : « Son discours a eu un mérite : il était court. »
+M Son discours n'était pas intéressant.
+E If its only merit is being short, the rest was poor. Exam questions often ask you for this hidden meaning. | Si la brièveté est son seul mérite, le reste était mauvais. Les questions portent souvent sur ce sens caché.
+
+## act cea107 | Trouver l'information | Reconnaître une reformulation | Recognise a paraphrase
+?match Associez les expressions de même sens.
+Les prix ont flambé. => Tout coûte beaucoup plus cher.
+Elle a fini par céder. => Après avoir résisté, elle a accepté.
+Le projet est tombé à l'eau. => On a abandonné l'idée.
+Il n'a pas mâché ses mots. => Il a dit franchement ce qu'il pensait.
+Rares sont ceux qui s'en plaignent. => Presque tout le monde est satisfait.
+E The right answer in the exam hardly ever repeats the words of the text. It says the same thing differently. | La bonne réponse reprend rarement les mots du texte. Elle dit la même chose autrement.
+?one Texte : « Moins d'un habitant sur deux s'est déplacé. » Question : « La participation a été… »
++ inférieure à la moitié.
+- la moitié de celle d'avant.
+- supérieure à la moyenne.
+E "Un sur deux" is half, so "moins d'un sur deux" is under half. Nothing is said about before. | « Un sur deux » = la moitié. Le texte ne compare pas avec le passé.
+?one Texte : « Il a failli renoncer. » Que s'est-il passé ?
++ Il a continué.
+- Il a abandonné.
+- Il a commencé trop tard.
+E "Faillir + infinitive" means it almost happened, so it did not. | « Faillir + infinitif » : c'était proche, mais cela n'est pas arrivé.
+
+## act cea108 | Trouver l'information | Éviter les pièges du questionnaire | Avoid the traps in the questions
+> Contrairement à une idée reçue, les chats d'appartement ne s'ennuient pas forcément. || Contrary to popular belief, indoor cats are not necessarily bored.
+> Ce qui les stresse, c'est moins le manque d'espace que les changements d'horaires de leur maître. || What stresses them is less the lack of space than changes in their owner's schedule.
+> Un vétérinaire conseille donc de jouer dix minutes par jour, toujours à la même heure, plutôt qu'une heure le week-end. || So a vet advises playing for ten minutes a day, always at the same time, rather than an hour at the weekend.
+?one Qu'est-ce qui stresse le plus les chats d'appartement ?
++ Le manque de régularité.
+- Le manque d'espace.
+- Le manque de jouets.
+E "Moins… que": the second item is the stronger one. "Espace" is in the text, but as a trap. | « Moins… que… » : le second élément est le plus important. « Espace » est dans le texte, mais c'est un piège.
+?one Que recommande le vétérinaire ?
++ De courts moments de jeu quotidiens.
+- Une longue séance chaque semaine.
+- De laisser le chat tranquille.
+E "Plutôt que" rejects what follows it. | « Plutôt que » rejette ce qui suit.
+?many Quels conseils sont bons pour un QCM ?
++ Lire les questions avant le texte.
++ Vérifier la réponse dans une phrase précise du texte.
++ Répondre à toutes les questions, même en cas de doute.
+- Choisir la réponse qui contient le plus de mots du texte.
+- Utiliser ce que l'on sait déjà sur le sujet.
+E A wrong answer costs nothing, so never leave a blank. Answer from the text, not from what you know. | Une erreur ne retire pas de points : ne laissez pas de blanc. Répondez d'après le texte, pas d'après vos connaissances.
+
+## act cea109 | Trouver l'information | Comparer plusieurs opinions | Compare several opinions
+> **Lina** || Lina
+> Supprimer les devoirs à la maison ? J'applaudis : ils creusent l'écart entre les enfants que l'on aide et les autres. || Abolish homework? I applaud it: it widens the gap between children who get help and the rest.
+/
+> **Marc** || Marc
+> D'accord sur le principe. Mais sans devoirs, comment les parents sauront-ils ce que leurs enfants apprennent ? || I agree in principle. But without homework, how will parents know what their children are learning?
+/
+> **Odile** || Odile
+> J'enseigne depuis vingt ans. Un quart d'heure de lecture chaque soir vaut mieux que tous les exercices, et mieux que rien du tout. || I've been teaching for twenty years. A quarter of an hour's reading every evening is better than any exercises, and better than nothing at all.
+?match Quelle est la position de chacun sur la suppression des devoirs ?
+Lina => Totalement favorable
+Marc => Favorable, avec une réserve
+Odile => Plutôt pour un autre type de devoir
+E "D'accord sur le principe. Mais…" is agreement with a reservation. Odile offers a third way. | « D'accord sur le principe. Mais… » : un accord avec une réserve. Odile propose une troisième voie.
+?one Quel argument est lié à l'égalité entre les enfants ?
++ Celui de Lina.
+- Celui de Marc.
+- Celui d'Odile.
+E "Creuser l'écart" means to widen the gap. | « Creuser l'écart » = augmenter les différences.
+
+## act cea110 | Trouver l'information | Résumer un paragraphe | Sum up a paragraph
+> On a longtemps cru que les plantes d'intérieur purifiaient l'air de nos maisons. || People long believed that house plants purified the air in our homes.
+> Pour obtenir un effet mesurable, il faudrait en réalité transformer son salon en jungle. || To get a measurable effect, you would actually have to turn your living room into a jungle.
+> Faut-il pour autant s'en débarrasser ? || Should we get rid of them, then?
+> Certainement pas : s'occuper d'une plante calme l'esprit et donne le sentiment d'être utile. || Certainly not: looking after a plant calms the mind and gives a sense of being useful.
+> C'est déjà beaucoup pour un pot de terre. || That's already a lot for a pot of soil.
+?one Quelle phrase résume le mieux ce paragraphe ?
++ Les plantes ne nettoient guère l'air, mais elles font du bien au moral.
+- Les plantes sont indispensables pour bien respirer chez soi.
+- Il vaut mieux jeter ses plantes d'intérieur.
+E A good summary keeps both halves: the myth and the real benefit. | Un bon résumé garde les deux parties : l'idée fausse et le vrai bienfait.
+?open Résumez le paragraphe en une phrase, avec « bien que » ou « même si ».
+M Même si les plantes d'intérieur n'améliorent pas vraiment l'air, elles ont un effet positif sur notre moral. (ou : Bien que les plantes n'améliorent pas vraiment l'air, elles…)
+E "Bien que" takes the subjunctive, "même si" takes the indicative. | « Bien que » est suivi du subjonctif, « même si » de l'indicatif.

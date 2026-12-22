@@ -1,4 +1,5 @@
 import type { Open, Pack, Skill } from "./types";
+import { mockName, mocksOf } from "./mocks";
 import { addDays, daysBetween, iso, parse } from "./dates";
 
 export interface Item { id: string; skill: Skill; kind: "act" | "unit" | "write" | "speak" | "mock"; min: number; title: string; sub: string; open: Open; pos: number }
@@ -8,7 +9,7 @@ export const SKILL_NAME: Record<Skill, string> = { co: "Listening", ce: "Reading
 
 /** Where each skill starts and ends on the road to the exam. Understanding first, producing a little later. */
 const SPAN: Record<Skill, [number, number]> = { co: [0, 0.97], ce: [0.01, 0.97], pe: [0.06, 0.97], po: [0.1, 0.98] };
-const MOCK_AT = { 1: 0.7, 2: 0.94 } as const;
+const MOCK_AT = [0.7, 0.94];
 const MOCK_MIN: Record<Skill, number> = { co: 35, ce: 60, pe: 65, po: 50 };
 
 /** Every exercise of the course in the order to do them: skills interleaved, preparation before exam practice. */
@@ -32,13 +33,12 @@ export function sequence(pack: Pack): Item[] {
       run += x.min;
     }
   }
-  for (const n of [1, 2] as const) {
-    if (!pack.units.some((u) => u.mock === n)) continue;
+  mocksOf(pack).forEach((n, k) => {
     SKILLS.forEach((skill, i) => out.push({
-      id: `mock${n}${skill}`, skill, kind: "mock", min: MOCK_MIN[skill], title: `Mock exam ${n} · ${SKILL_NAME[skill]}`,
-      sub: "Exam conditions, no help", open: { k: "mock", n, part: skill }, pos: MOCK_AT[n] + i / 1e5,
+      id: `mock${n}${skill}`, skill, kind: "mock", min: MOCK_MIN[skill], title: `${mockName(n)} · ${SKILL_NAME[skill]}`,
+      sub: "Exam conditions, no help", open: { k: "mock", n, part: skill }, pos: MOCK_AT[k] + i / 1e5,
     }));
-  }
+  });
   return out.sort((x, y) => x.pos - y.pos);
 }
 

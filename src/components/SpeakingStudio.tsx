@@ -103,7 +103,7 @@ export function SpeakingStudio({ s, exam, onMark }: { s: SpeakingTopic; exam?: b
       )}
       {phase === "mark" && (
         <>
-          {head("Mark yourself", "Listen to yourself once, then fill in the official grid.", "Réécoutez-vous une fois, puis remplissez la grille officielle.")}
+          {head("Mark yourself", "Listen to yourself once, then fill in the exam grid.", "Réécoutez-vous une fois, puis remplissez la grille d’évaluation.")}
           {v.url && <audio controls src={v.url} className="mb-5 w-full" />}
           {heard}
           <div className="h-3" />

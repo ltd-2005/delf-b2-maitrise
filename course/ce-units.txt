@@ -1,0 +1,529 @@
+## unit ce101 | Quand le village éteint la lumière | Switching off the village lights
+G éteindre | arrêter une lumière ou un appareil | to switch off
+G l'éclairage public | les lampes des rues | street lighting
+G une facture | un papier qui dit combien on doit payer | bill
+G être réticent | ne pas avoir très envie de faire quelque chose | to be reluctant
+G un cambriolage | un vol dans une maison | burglary
+G la chaussée | la partie de la rue pour les voitures | roadway
+G rétablir | remettre en service | to restore
+G un compromis | une solution où chacun accepte de perdre un peu | compromise
+> Il est vingt-trois heures à Valmorin, et la nuit tombe d'un seul coup. || It is eleven p.m. in Valmorin, and night falls all at once.
+1> Depuis dix-huit mois, cette commune de trois mille habitants coupe tous ses lampadaires jusqu'à cinq heures du matin. || For eighteen months, this town of three thousand people has been switching off all its street lamps until five in the morning.
+> Les visiteurs sont surpris, les habitants n'y font presque plus attention. || Visitors are surprised; residents hardly notice any more.
+/
+> À l'origine, la décision n'avait pourtant rien de poétique. || Yet at first there was nothing poetic about the decision.
+2> « Nous avons reçu une facture d'électricité qui avait doublé en un an, il fallait réagir vite », se souvient la maire, Hélène Costa. || "We got an electricity bill that had doubled in a year, we had to react fast," recalls the mayor, Hélène Costa.
+> Ce n'est que plus tard que l'équipe municipale a découvert les effets de la lumière artificielle sur les insectes et les oiseaux de nuit. || Only later did the town council discover the effects of artificial light on insects and night birds.
+2> L'argument écologique, aujourd'hui mis en avant sur les affiches, est donc arrivé après l'argument financier. || The green argument, now displayed on the posters, therefore came after the financial one.
+/
+3> Les premières semaines ont été agitées. || The first few weeks were stormy.
+3> Une pétition a circulé, et une réunion publique a duré jusqu'à minuit. || A petition went round, and a public meeting lasted until midnight.
+> La crainte principale tenait en un mot : l'insécurité. || The main fear came down to one word: safety.
+4> Or, d'après la gendarmerie, le nombre de cambriolages n'a pas augmenté ; il aurait même légèrement baissé. || Yet according to the police, the number of burglaries has not gone up; it is even said to have fallen slightly.
+4> « Un voleur aussi a besoin de voir ce qu'il fait », plaisante un gendarme. || "A thief also needs to see what he's doing," jokes one officer.
+/
+> Tout le monde n'est pas convaincu pour autant. || That does not mean everyone is convinced.
+5> Karim, qui termine son service à l'hôpital vers une heure, rentre désormais avec une lampe frontale. || Karim, who finishes his shift at the hospital around one, now walks home with a head torch.
+5> « L'économie, je la comprends, mais on a oublié ceux qui travaillent la nuit. » || "I understand the saving, but they forgot people who work at night."
+> Sa voisine, elle, évite de sortir le chien après le dîner. || As for his neighbour, she avoids taking the dog out after dinner.
+/
+6> Pour répondre à ces critiques, la commune a choisi un compromis. || To answer these criticisms, the town chose a compromise.
+6> Dans la rue de la gare et devant le centre de santé, des détecteurs rallument les lampes au passage d'un piéton. || In the station street and outside the health centre, sensors turn the lamps back on when a pedestrian goes by.
+> Ailleurs, l'obscurité reste la règle, sauf pendant la fête du village. || Elsewhere darkness is still the rule, except during the village fair.
+/
+7> Reste une conséquence que personne n'avait prévue : on vient maintenant à Valmorin pour regarder le ciel. || One consequence nobody had foreseen remains: people now come to Valmorin to look at the sky.
+7> Un club d'astronomie s'est créé, et l'unique hôtel affiche complet pendant les nuits d'août. || An astronomy club has been set up, and the only hotel is fully booked on August nights.
+> « On pensait perdre quelque chose, conclut Hélène Costa, et on a retrouvé les étoiles. » || "We thought we were losing something," concludes Hélène Costa, "and we got the stars back."
+Q À Valmorin, la nuit, l'éclairage public est…
++ interrompu pendant plusieurs heures.
+- réduit de moitié dans toutes les rues.
+- réservé aux jours où il y a des visiteurs.
+E "Coupe tous ses lampadaires jusqu'à cinq heures du matin": the lamps are off for hours, not dimmed. | « Coupe tous ses lampadaires » : la lumière est arrêtée, elle n'est pas seulement réduite.
+Q La mairie a d'abord pris cette décision pour…
++ dépenser moins d'argent.
+- protéger les animaux nocturnes.
+- attirer des touristes.
+E The bill had doubled. The green argument "est arrivé après l'argument financier". | La facture avait doublé ; l'argument écologique « est arrivé après ».
+Q Au début, cette mesure a…
++ provoqué des tensions.
+- laissé les habitants indifférents.
+- été votée par toute la population.
+E "Agitées", a petition and a meeting until midnight all point to conflict. | « Agitées », « une pétition », une réunion jusqu'à minuit : il y a eu un conflit.
+Q Que dit la gendarmerie à propos des vols ?
++ L'obscurité ne les a pas rendus plus fréquents.
+- Ils se produisent surtout après minuit.
+- Ils ont changé de quartier.
+E "Or" introduces a fact that goes against the fear: burglaries did not go up. | « Or » annonce un fait contraire à la crainte : les cambriolages n'ont pas augmenté.
+Q Que reproche Karim à la mesure ?
++ De ne pas tenir compte de tous les habitants.
+- De ne rien rapporter à la commune.
+- D'avoir été décidée en secret.
+E "On a oublié ceux qui travaillent la nuit." He accepts the saving but feels left out. | « On a oublié ceux qui travaillent la nuit » : il comprend l'économie, mais se sent oublié.
+Q Comment la commune a-t-elle réagi aux critiques ?
++ Elle a adapté le dispositif à certains endroits.
+- Elle a rallumé tout le centre du village.
+- Elle a distribué des lampes aux piétons.
+E Sensors were added in two places only; "ailleurs, l'obscurité reste la règle". | Des détecteurs ont été installés à deux endroits seulement.
+Q Quel effet inattendu l'article présente-t-il à la fin ?
++ Le développement d'un tourisme lié au ciel.
+- La fermeture de l'hôtel pendant l'été.
+- Le retour d'anciens habitants.
+E "Une conséquence que personne n'avait prévue": people come to see the stars and the hotel is full. | « Que personne n'avait prévue » : on vient regarder les étoiles, l'hôtel est complet.
+
+## unit ce102 | Le dernier café n'a pas dit son dernier mot | The village café fights back
+G un bénévole | une personne qui travaille sans être payée | volunteer
+G une part | une petite partie d'une entreprise qu'on achète | share
+G un gérant | la personne qui dirige un commerce | manager
+G l'isolement | le fait d'être seul | isolation
+G une subvention | de l'argent donné par l'État ou la ville | subsidy
+G à tour de rôle | l'un après l'autre | in turn
+G s'essouffler | perdre son énergie | to run out of steam
+G un colis | un paquet envoyé par la poste | parcel
+> Lorsque le café de Saint-Aubrac a baissé son rideau, il y a quatre ans, personne n'a organisé de manifestation. || When the café in Saint-Aubrac pulled down its shutters four years ago, nobody organised a protest.
+1> C'est peu à peu que les habitants ont mesuré ce qu'ils avaient perdu. || It was only little by little that residents realised what they had lost.
+1> « On ne se croisait plus que sur le parking du supermarché, à quinze kilomètres », raconte Lucie Ferrand, infirmière à la retraite. || "We only ever bumped into each other in the supermarket car park, fifteen kilometres away," says Lucie Ferrand, a retired nurse.
+/
+> Plutôt que d'attendre un repreneur, une poignée de voisins a imaginé une autre solution. || Rather than wait for a buyer, a handful of neighbours came up with another solution.
+2> Ils ont racheté le café ensemble, chacun apportant ce qu'il pouvait. || They bought the café together, each putting in what they could.
+2> Cent quarante personnes possèdent aujourd'hui au moins une part, vendue cinquante euros. || Today a hundred and forty people own at least one share, sold at fifty euros.
+> Quelle que soit la somme versée, chacun dispose d'une seule voix lors des votes. || Whatever the sum paid in, everyone has a single vote.
+/
+> Le lieu ne ressemble plus tout à fait à l'ancien café. || The place is no longer quite like the old café.
+3> On y boit toujours un verre, mais on peut aussi y retirer un colis, emprunter un livre ou se faire aider pour remplir un formulaire en ligne. || You can still have a drink there, but you can also pick up a parcel, borrow a book or get help filling in an online form.
+3> Un médecin y tient même une permanence le jeudi matin. || A doctor even holds a surgery there on Thursday mornings.
+4> « Si nous avions seulement vendu du café, nous aurions fermé au bout de six mois », reconnaît Lucie. || "If we had only sold coffee, we would have closed after six months," Lucie admits.
+/
+> L'aventure n'a rien d'un conte de fées. || The adventure is no fairy tale.
+5> Pendant la première année, les bénévoles servaient à tour de rôle, sept jours sur sept, et beaucoup se sont essoufflés. || During the first year volunteers served in turn, seven days a week, and many ran out of steam.
+5> Des disputes ont éclaté à propos des horaires et du prix des boissons. || Arguments broke out over opening hours and the price of drinks.
+6> L'association a donc fini par embaucher une gérante à mi-temps, malgré les réserves de ceux qui craignaient de perdre l'esprit du projet. || So the association ended up hiring a part-time manager, despite the reservations of those who feared losing the spirit of the project.
+/
+> Le résultat leur a donné tort. || The outcome proved them wrong.
+> Depuis son arrivée, le café ne perd plus d'argent et les bénévoles, déchargés du quotidien, organisent des soirées. || Since she arrived the café has stopped losing money, and the volunteers, freed from day-to-day work, put on evening events.
+/
+> Plusieurs communes voisines sont venues visiter le lieu. || Several neighbouring towns have come to visit the place.
+7> Lucie les met toutefois en garde : copier le modèle ne suffit pas. || Lucie warns them, however: copying the model is not enough.
+7> « Il faut partir des besoins des gens d'ici, pas d'une belle idée trouvée ailleurs. » || "You have to start from what local people need, not from a fine idea found elsewhere."
+Q Après la fermeture du café, les habitants…
++ ont compris progressivement son importance.
+- ont protesté devant la mairie.
+- ont préféré se retrouver au supermarché.
+E "C'est peu à peu" means the realisation came slowly. | « C'est peu à peu que… » : la prise de conscience a été lente.
+Q Comment le café a-t-il été repris ?
++ Grâce à l'argent de nombreux habitants.
+- Grâce à l'achat du bâtiment par la mairie.
+- Grâce à un entrepreneur de la région.
+E A hundred and forty people own shares: it was bought together. | Cent quarante personnes possèdent une part : l'achat est collectif.
+Q Aujourd'hui, le café…
++ propose des services variés.
+- ne vend plus de boissons.
+- est réservé aux personnes âgées.
+E Parcels, books, online forms, a doctor: it is far more than a bar. | Colis, livres, formulaires, médecin : l'offre est diversifiée.
+Q Selon Lucie, vendre uniquement des boissons aurait…
++ conduit à l'échec du projet.
+- permis de baisser les prix.
+- suffi pendant quelques années.
+E "Si nous avions seulement vendu…, nous aurions fermé": an unreal past, so it is what did not happen. | « Si nous avions… nous aurions fermé » : irréel du passé, c'est l'échec évité.
+Q Quelles difficultés l'équipe a-t-elle connues ?
++ De la fatigue et des désaccords.
+- Un manque de clients le week-end.
+- Des problèmes avec l'administration.
+E "Se sont essoufflés" is the tiredness, "des disputes" the disagreements. | « Se sont essoufflés » = fatigue ; « des disputes » = désaccords.
+Q L'embauche d'une gérante a été…
++ critiquée par une partie du groupe.
+- refusée par les bénévoles.
+- imposée par la commune.
+E "Malgré les réserves de ceux qui craignaient…": some had doubts, but it went ahead. | « Malgré les réserves » : certains n'étaient pas d'accord.
+Q Que conseille Lucie aux autres communes ?
++ De s'adapter à la situation locale.
+- De reproduire exactement son projet.
+- De visiter d'abord plusieurs cafés.
+E "Copier le modèle ne suffit pas": start from local needs. | « Partir des besoins des gens d'ici » : il faut s'adapter.
+
+## unit ce103 | Du bureau à l'atelier | From the office to the workshop
+G un atelier | un lieu où l'on fabrique des objets | workshop
+G une reconversion | le fait de changer de métier | career change
+G un cadre | un salarié avec des responsabilités | manager, executive
+G un menuisier | une personne qui fabrique des objets en bois | joiner, carpenter
+G valorisant | qui donne une bonne image de soi | rewarding
+G l'entourage | la famille et les amis | friends and family
+G la précarité | une situation instable, avec peu d'argent | insecurity
+G déchanter | perdre ses illusions | to become disillusioned
+> À trente-quatre ans, Inès Morel gagnait bien sa vie dans une agence de communication. || At thirty-four, Inès Morel was earning a good living in a communications agency.
+> Elle répare aujourd'hui des chaises anciennes dans un atelier mal chauffé, et ne reviendrait en arrière pour rien au monde. || Today she repairs old chairs in a poorly heated workshop, and would not go back for anything in the world.
+1> Son parcours n'est plus une curiosité : le centre de formation où elle a appris le métier refuse chaque année des candidats passés par l'université. || Her path is no longer a curiosity: every year the training centre where she learned the trade turns away applicants who have been to university.
+/
+> Comment expliquer cet attrait pour les métiers manuels ? || How can this attraction to manual trades be explained?
+2> Tous ceux que nous avons rencontrés emploient la même expression : ils voulaient « voir le résultat » de leur journée. || Everyone we met uses the same phrase: they wanted to "see the result" of their day.
+2> « Je rédigeais des présentations que personne ne lisait, explique Inès. Une chaise, au moins, on s'assoit dessus. » || "I used to write presentations nobody read," Inès explains. "A chair, at least, you can sit on."
+/
+> La sociologue Maud Tessier invite cependant à la prudence. || Sociologist Maud Tessier nevertheless urges caution.
+3> Selon elle, on parle beaucoup des cadres devenus boulangers et très peu des boulangers qui n'ont jamais eu le choix. || In her view, much is said about executives who became bakers and very little about bakers who never had a choice.
+3> « Changer de vie reste plus facile quand on a des économies et un diplôme qui permet de revenir. » || "Changing your life is still easier when you have savings and a degree that lets you go back."
+/
+> La réalité du métier réserve en outre quelques surprises. || What is more, the reality of the job holds a few surprises.
+4> Mathieu, ancien ingénieur, pensait passer ses journées à travailler le bois. || Mathieu, a former engineer, thought he would spend his days working with wood.
+4> Il consacre en fait la moitié de son temps aux devis, aux clients et à la comptabilité. || In fact he spends half his time on quotes, customers and accounts.
+> « J'avais fui les tableaux de chiffres, ils m'ont retrouvé », sourit-il. || "I had run away from spreadsheets; they found me again," he smiles.
+/
+5> Le corps, lui aussi, a son mot à dire. || The body has its say too.
+5> Après deux ans, plusieurs reconvertis abandonnent à cause de douleurs au dos ou aux mains. || After two years, several career-changers give up because of back or hand pain.
+> C'est pourquoi le centre impose désormais un stage de trois semaines avant toute inscription. || That is why the centre now requires a three-week placement before anyone can enrol.
+6> « Nous préférons décevoir au début plutôt qu'au bout d'un an », justifie sa directrice. || "We would rather disappoint people at the start than after a year," its director explains.
+/
+> Inès, elle, ne regrette ni son salaire ni son ancien titre. || Inès, for her part, misses neither her salary nor her old job title.
+7> Une seule chose l'agace : qu'on la félicite pour son courage. || Only one thing annoys her: being congratulated on her courage.
+7> « Personne ne dit à un menuisier de père en fils qu'il est courageux. On dit qu'il fait son travail. » || "Nobody tells a joiner from a family of joiners that he's brave. They say he's doing his job."
+Q Le centre de formation d'Inès…
++ reçoit plus de demandes qu'il n'a de places.
+- n'accepte que des diplômés.
+- a du mal à trouver des élèves.
+E It "refuse chaque année des candidats": there are more applicants than places. | Il « refuse des candidats » : il y a trop de demandes.
+Q Pourquoi ces personnes ont-elles changé de métier ?
++ Pour faire un travail concret.
+- Pour travailler moins d'heures.
+- Pour gagner davantage.
+E "Voir le résultat" of the day: a chair is something you can sit on. | « Voir le résultat » : elles cherchent quelque chose de concret.
+Q Que rappelle la sociologue ?
++ Tout le monde n'a pas les moyens de changer de vie.
+- Les boulangers gagnent mieux leur vie qu'avant.
+- Les diplômes ne servent plus à rien.
+E Changing is easier "quand on a des économies et un diplôme". Others never had the choice. | C'est plus facile « quand on a des économies » : tous n'ont pas cette chance.
+Q Qu'a découvert Mathieu ?
++ Son métier comporte beaucoup de tâches administratives.
+- Le travail du bois ne l'intéresse plus.
+- Les clients préfèrent les objets industriels.
+E Half his time goes to quotes, customers and accounts. "En fait" marks the contrast with what he expected. | « En fait » : la moitié du temps va aux devis et à la comptabilité.
+Q Certaines personnes abandonnent parce que…
++ le métier est physiquement difficile.
+- les stages sont trop longs.
+- leur famille les y oblige.
+E "Des douleurs au dos ou aux mains". | « Des douleurs au dos ou aux mains » : c'est physique.
+Q Le stage obligatoire sert à…
++ éviter des erreurs d'orientation.
+- sélectionner les plus rapides.
+- financer la formation.
+E Better to disappoint "au début plutôt qu'au bout d'un an": people find out early if it suits them. | « Décevoir au début » : on vérifie son choix avant de s'engager.
+Q Quand on la félicite, Inès se sent…
++ irritée.
+- fière.
+- gênée par sa réussite.
+E "Une seule chose l'agace." Agacer = irriter. | « L'agace » = l'irrite.
+
+## unit ce104 | Une caisse pour prendre son temps | The slow checkout
+G une caisse | l'endroit où l'on paie dans un magasin | checkout, till
+G un caissier | la personne qui encaisse l'argent | cashier
+G une enseigne | une marque de magasins | retail chain
+G la rentabilité | le fait de rapporter de l'argent | profitability
+G anodin | sans importance apparente | trivial
+G fidéliser | donner envie à un client de revenir | to build loyalty
+G un gadget | une chose amusante mais inutile | gimmick
+G s'attarder | rester plus longtemps | to linger
+> « Et votre genou, ça va mieux ? » || "And your knee, is it better?"
+> Derrière madame Lebrun, trois clients attendent, sans soupirer ni regarder leur montre. || Behind Madame Lebrun three customers are waiting, without sighing or checking their watches.
+1> Ils savent qu'à la caisse numéro six, signalée par un panneau orange, on a le droit de bavarder. || They know that at till number six, marked with an orange sign, chatting is allowed.
+/
+> L'idée est née il y a deux ans dans ce supermarché de Port-Carelle. || The idea was born two years ago in this supermarket in Port-Carelle.
+2> Une caissière, Sandrine, avait remarqué que certains clients revenaient plusieurs fois par jour pour acheter un seul produit. || A cashier, Sandrine, had noticed that some customers came back several times a day to buy a single item.
+2> « Ils ne manquaient pas de pain, ils manquaient de conversation. » || "They weren't short of bread, they were short of conversation."
+> Sa direction lui a laissé trois mois pour faire ses preuves. || Her managers gave her three months to prove herself.
+/
+3> Contrairement à ce que l'on imagine, les personnes âgées ne sont pas les seules à choisir la file lente. || Contrary to what you might imagine, older people are not the only ones to choose the slow queue.
+3> On y croise des étudiants arrivés depuis peu, de jeunes parents épuisés, des télétravailleurs qui n'ont parlé à personne de la journée. || You meet students who have just arrived, exhausted young parents, and people working from home who have spoken to no one all day.
+/
+> Du côté des salariés, l'accueil a d'abord été froid. || Among the staff, the welcome was cool at first.
+4> Beaucoup redoutaient d'être notés sur le nombre d'articles passés à la minute, comme aux autres caisses. || Many dreaded being assessed on the number of items scanned per minute, as at the other tills.
+4> La direction a dû promettre que cette caisse ne serait jamais chronométrée. || Management had to promise that this till would never be timed.
+> Désormais, il faut s'inscrire sur une liste pour y travailler. || Now you have to put your name on a list to work there.
+/
+> Tout cela est-il bien sérieux ? || Is all this really serious?
+5> Pour l'économiste Paul Vasseur, l'enseigne n'agit pas par pure bonté. || For the economist Paul Vasseur, the chain is not acting out of pure kindness.
+5> « Un client qu'on appelle par son nom ne va pas voir ailleurs. C'est de la fidélité à bas prix. » || "A customer you call by name doesn't go elsewhere. It's loyalty at a low price."
+6> Il note aussi que la même entreprise a installé, dans la même période, dix caisses automatiques. || He also notes that over the same period the same company installed ten self-service tills.
+/
+> Sandrine ne nie pas le paradoxe. || Sandrine does not deny the paradox.
+> Elle préfère parler de ce monsieur qui, pendant une semaine, n'est pas venu. || She would rather talk about the gentleman who, for a week, did not come.
+7> Inquiète, elle a prévenu les pompiers, qui l'ont trouvé au sol, chez lui, mais vivant. || Worried, she alerted the fire brigade, who found him on the floor at home, but alive.
+7> « On peut appeler ça du commerce, dit-elle. Moi, j'appelle ça faire attention aux gens. » || "You can call it business," she says. "I call it looking out for people."
+Q La caisse numéro six est destinée aux clients qui…
++ souhaitent échanger quelques mots.
+- ont peu d'articles.
+- veulent payer sans aide.
+E "On a le droit de bavarder": chatting is the point. | « Bavarder » = parler tranquillement.
+Q Qu'est-ce qui a donné cette idée à Sandrine ?
++ Le comportement de clients solitaires.
+- Une demande de sa direction.
+- L'exemple d'un autre magasin.
+E They came back all day for one item: "ils manquaient de conversation". | Ils revenaient souvent parce qu'« ils manquaient de conversation ».
+Q Qui utilise cette caisse ?
++ Des personnes de tous les âges.
+- Principalement des retraités.
+- Surtout des employés du magasin.
+E "Contrairement à ce que l'on imagine" corrects the obvious guess: students and parents use it too. | « Contrairement à ce que l'on imagine » corrige l'idée attendue.
+Q Au départ, les salariés avaient peur…
++ qu'on évalue leur rapidité.
+- que les clients se plaignent.
+- de perdre leur emploi.
+E They dreaded being assessed on items per minute. | « Redoutaient d'être notés » sur le nombre d'articles à la minute.
+Q D'après Paul Vasseur, l'enseigne cherche surtout à…
++ conserver sa clientèle.
+- aider les personnes isolées.
+- augmenter ses prix.
+E "C'est de la fidélité à bas prix": the customer does not go elsewhere. | « Ne va pas voir ailleurs » : le client reste fidèle.
+Q Pourquoi l'économiste parle-t-il des caisses automatiques ?
++ Pour montrer une contradiction.
+- Pour proposer une solution.
+- Pour vanter le progrès technique.
+E The same company adds human contact and removes it: the text calls this "le paradoxe". | L'entreprise fait deux choses opposées ; le texte parle de « paradoxe ».
+Q L'histoire du monsieur sert à montrer que ce service…
++ peut avoir une vraie utilité humaine.
+- demande trop de travail.
+- devrait être confié aux pompiers.
+E Thanks to Sandrine he was found alive. For her it is about looking out for people. | Il a été retrouvé vivant : c'est « faire attention aux gens ».
+
+## unit ce105 | Des romans dans les oreilles | Novels in your ears
+G un livre audio | un livre qu'on écoute | audiobook
+G un éditeur | une entreprise qui publie des livres | publisher
+G tricher | ne pas respecter les règles | to cheat
+G une corvée | une tâche ennuyeuse | chore
+G un comédien | une personne qui joue ou lit un texte | actor
+G décrocher | cesser de faire attention | to lose concentration
+G la concurrence | le fait d'être en rivalité | competition
+G un prétexte | une fausse raison | excuse
+> « Je l'ai lu », dit Thomas à propos d'un gros roman russe. || "I've read it," says Thomas about a big Russian novel.
+1> Puis il se reprend, presque honteux : « Enfin… je l'ai écouté. » || Then he corrects himself, almost ashamed: "Well... I listened to it."
+1> Comme si écouter un livre, c'était un peu tricher. || As if listening to a book were a bit like cheating.
+/
+> Cette hésitation, les éditeurs la connaissent bien. || Publishers know this hesitation well.
+2> Longtemps réservé aux personnes malvoyantes et aux enfants, le livre audio souffre encore d'une image de sous-lecture. || Long reserved for people with poor sight and for children, the audiobook still suffers from an image of second-class reading.
+> Pourtant, il a trouvé sa place dans les voitures, les cuisines et les salles de sport. || Yet it has found its place in cars, kitchens and gyms.
+/
+3> C'est d'ailleurs ce qui fait son originalité : il ne prend pas le temps du livre papier, il s'installe là où celui-ci est impossible. || Indeed that is what makes it original: it does not take time away from the printed book, it settles where that is impossible.
+> « Avant, repasser était une corvée ; maintenant, c'est mon chapitre du soir », s'amuse Thomas. || "Ironing used to be a chore; now it's my evening chapter," jokes Thomas.
+/
+> Retient-on aussi bien ce que l'on écoute ? || Do we remember what we listen to as well?
+4> La réponse des enseignants est nuancée. || Teachers' answer is a qualified one.
+4> Pour un récit, la différence serait faible ; pour un texte difficile, en revanche, le papier permet de revenir en arrière et de s'arrêter sur un mot. || For a story, the difference is thought to be small; for a difficult text, on the other hand, paper lets you go back and pause on a word.
+> « À l'oral, si l'on décroche dix secondes, on perd un personnage », résume une professeure de français. || "When listening, if you drift off for ten seconds, you lose a character," sums up a French teacher.
+/
+> Elle utilise néanmoins ces enregistrements dans sa classe. || She nonetheless uses these recordings in her class.
+5> Des élèves qui n'avaient jamais terminé un roman suivent le texte des yeux pendant que la voix avance. || Pupils who had never finished a novel follow the text with their eyes while the voice moves on.
+5> « L'écoute les porte. Certains continuent ensuite tout seuls. » || "Listening carries them along. Some then carry on by themselves."
+/
+> Derrière le micro, le métier a changé, lui aussi. || Behind the microphone, the job has changed too.
+> Nadia Belkacem, comédienne, enregistre environ trente pages par jour. || Nadia Belkacem, an actor, records about thirty pages a day.
+6> Elle s'inquiète moins de la fatigue que des voix de synthèse, bien moins chères, que testent certaines maisons. || She worries less about tiredness than about synthetic voices, much cheaper, which some publishers are testing.
+6> « Une machine lit les mots. Elle ne sait pas encore pourquoi le personnage se tait. » || "A machine reads the words. It doesn't yet know why the character falls silent."
+/
+7> Alors, lire ou écouter ? || So, read or listen?
+7> La question est peut-être mal posée. || Perhaps it is the wrong question.
+7> On n'a jamais reproché à un enfant d'aimer les histoires qu'on lui raconte le soir ; pourquoi faudrait-il, adulte, se trouver des prétextes ? || No one has ever blamed a child for loving bedtime stories; why should we need excuses as adults?
+Q Pourquoi Thomas corrige-t-il sa phrase ?
++ Il craint d'être jugé.
+- Il s'est trompé de roman.
+- Il n'a pas terminé l'histoire.
+E "Presque honteux", "comme si c'était un peu tricher": he thinks listening counts for less. | « Presque honteux » : il a peur de ce que l'on pensera.
+Q Le livre audio a encore la réputation d'être…
++ moins noble que le livre papier.
+- trop cher pour les familles.
+- réservé aux sportifs.
+E "Une image de sous-lecture": something below real reading. | « Sous-lecture » : une lecture de moindre valeur.
+Q D'après l'auteur, le livre audio…
++ complète le livre papier.
+- remplace peu à peu le livre papier.
+- fait perdre du temps aux lecteurs.
+E It "ne prend pas le temps du livre papier": it fits where reading is impossible. | Il s'installe « là où celui-ci est impossible » : il s'ajoute au papier.
+Q Selon les enseignants, écouter est moins efficace…
++ quand le texte est complexe.
+- quand l'histoire est longue.
+- quand on est très jeune.
+E "En revanche" marks the limit: for a hard text, paper is better. | « En revanche » : pour un texte difficile, le papier est préférable.
+Q En classe, l'écoute permet à des élèves de…
++ prendre goût à la lecture.
+- mieux jouer la comédie.
+- lire plus vite que les autres.
+E Pupils who had never finished a novel then "continuent tout seuls". | Certains « continuent ensuite tout seuls ».
+Q Qu'est-ce qui préoccupe le plus Nadia Belkacem ?
++ L'utilisation de voix artificielles.
+- Le nombre de pages à lire.
+- Le manque de romans intéressants.
+E "Moins de la fatigue que des voix de synthèse": the second part is the real worry. | « Moins… que… » : ce sont les voix de synthèse qui l'inquiètent.
+Q Dans la conclusion, l'auteur…
++ défend le plaisir d'écouter.
+- recommande de revenir au papier.
+- regrette l'époque de son enfance.
+E The child comparison says there is no need for excuses: enjoying a told story is fine. | La comparaison avec l'enfant montre qu'il n'y a pas à se justifier.
+
+## unit ce106 | Faut-il faire payer l'entrée des villes touristiques ? | Should visitors pay to enter tourist towns?
+L Trois lecteurs répondent à la question. Lisez leurs avis, puis répondez.
+G un droit d'entrée | l'argent qu'on paie pour entrer | entrance fee
+G submergé | qui a trop de choses ou de monde | overwhelmed
+G un commerçant | une personne qui a un magasin | shopkeeper
+G une taxe | de l'argent qu'on verse à l'État ou à la ville | tax
+G dissuader | convaincre de ne pas faire | to put off
+G la haute saison | la période où il y a le plus de touristes | peak season
+G étaler | répartir sur une plus longue période | to spread out
+> **Agathe, 41 ans, habitante** || Agathe, 41, resident
+> J'habite au pied des remparts, et de mai à septembre je ne peux plus ouvrir mes volets sans être photographiée. || I live at the foot of the ramparts, and from May to September I can't open my shutters without being photographed.
+> Les visiteurs d'un jour laissent leurs déchets et repartent avant le dîner. || Day trippers leave their rubbish and go before dinner.
+1> Cinq euros ne ruineraient personne, et la ville pourrait enfin nettoyer les rues et entretenir les monuments. || Five euros wouldn't ruin anyone, and the town could at last clean the streets and look after its monuments.
+2> Qu'on ne me dise pas que c'est de l'égoïsme : au musée, tout le monde trouve normal d'acheter un billet. || Don't tell me it's selfish: at a museum, everyone finds it normal to buy a ticket.
+/
+> **Bastien, 29 ans, guide** || Bastien, 29, guide
+> Je vis du tourisme et je vois bien que la situation n'est plus tenable en août. || I make my living from tourism and I can see that things are no longer bearable in August.
+3> Mais une ville n'est pas un parc d'attractions. || But a town is not a theme park.
+3> Le jour où l'on installe une barrière, on dit aux habitants qu'ils vivent dans un décor. || The day you put up a barrier, you tell residents they live on a stage set.
+4> Mieux vaudrait limiter les cars et étaler les visites sur l'année, avec des tarifs d'hôtel plus bas en hiver. || It would be better to limit coaches and spread visits over the year, with lower hotel prices in winter.
+> Cela demande plus d'imagination qu'un tourniquet, j'en conviens. || That takes more imagination than a turnstile, I grant you.
+/
+> **Colette, 58 ans, commerçante** || Colette, 58, shopkeeper
+> J'étais farouchement contre, je l'avoue. || I was fiercely against it, I admit.
+5> Puis j'ai passé une journée dans une ville voisine qui fait payer depuis un an : les rues étaient aussi pleines qu'avant. || Then I spent a day in a neighbouring town that has been charging for a year: the streets were as full as before.
+5> Le droit d'entrée ne dissuade donc personne, ni les bons clients ni les mauvais. || So the fee puts nobody off, neither the good customers nor the bad.
+6> Aujourd'hui, la mesure me laisse assez indifférente, à une condition : que l'on sache exactement où va l'argent. || Today the measure leaves me fairly indifferent, on one condition: that we know exactly where the money goes.
+Q Agathe pense que le droit d'entrée…
++ servirait à entretenir la ville.
+- ferait fuir les touristes riches.
+- devrait être plus élevé en été.
+E The town "pourrait enfin nettoyer les rues et entretenir les monuments". | L'argent permettrait de « nettoyer » et d'« entretenir ».
+Q Agathe parle du musée pour…
++ justifier son opinion par une comparaison.
+- critiquer le prix des billets.
+- proposer une autre visite.
+E Paying is normal at a museum, so why not in town? It answers a possible criticism. | Elle compare avec une situation que tout le monde accepte.
+Q Bastien refuse le droit d'entrée parce que…
++ la ville perdrait son caractère vivant.
+- son travail serait moins bien payé.
+- les touristes sont trop peu nombreux.
+E "Pas un parc d'attractions", "un décor": the town would turn into a set. | « Un parc d'attractions », « un décor » : la ville ne serait plus un vrai lieu de vie.
+Q Quelle solution Bastien propose-t-il ?
++ Mieux répartir les visiteurs dans le temps.
+- Fermer la ville aux cars en hiver.
+- Former davantage de guides.
+E "Étaler les visites sur l'année" = spread them out. | « Étaler les visites sur l'année » = répartir.
+Q Colette a changé d'avis après…
++ avoir observé un exemple réel.
+- avoir perdu des clients.
+- avoir discuté avec le maire.
+E She spent a day in a town that charges and saw no difference. | Elle a passé une journée dans une ville qui fait payer.
+Q Aujourd'hui, Colette demande surtout…
++ de la transparence.
+- une baisse des taxes.
+- l'abandon du projet.
+E "Que l'on sache exactement où va l'argent": she wants openness about the money. | « Que l'on sache où va l'argent » : c'est la transparence.
+
+## unit ce107 | Les magasins doivent-ils ouvrir le dimanche ? | Should shops open on Sundays?
+L Trois personnes donnent leur avis sur le travail du dimanche. Lisez, puis répondez.
+G le repos | le moment où l'on ne travaille pas | rest
+G un salarié | une personne employée et payée | employee
+G faire ses courses | acheter ce dont on a besoin | to do the shopping
+G contraint | obligé | forced
+G un arrangement | un accord entre deux personnes | arrangement
+G un patron | le chef d'une entreprise | boss
+G s'effacer | disparaître peu à peu | to fade away
+> **Djibril, 23 ans, étudiant** || Djibril, 23, student
+1> Sans le dimanche, je ne pourrais tout simplement pas payer mon loyer. || Without Sundays, I simply couldn't pay my rent.
+> Huit heures dans une boutique de sport, payées presque double, et le reste de la semaine pour mes cours. || Eight hours in a sports shop, paid almost double, and the rest of the week for my classes.
+2> J'entends dire que nous serions exploités ; ce discours vient souvent de gens qui font leurs courses ce jour-là. || I hear it said that we are exploited; that talk often comes from people who do their shopping that day.
+> Laissons donc choisir ceux qui le souhaitent. || So let those who want to do so choose.
+/
+> **Florence, 46 ans, vendeuse** || Florence, 46, sales assistant
+> Choisir ? Le mot me fait sourire. || Choose? The word makes me smile.
+3> Quand le patron demande des volontaires avant de renouveler les contrats, on lève la main. || When the boss asks for volunteers just before renewing contracts, you put your hand up.
+> J'ai travaillé un dimanche sur deux pendant six ans. || I worked every other Sunday for six years.
+4> La prime, je ne m'en souviens plus ; les matchs de mon fils que j'ai manqués, si. || I don't remember the bonus; my son's matches that I missed, I do.
+> Un jour de repos n'a de valeur que si les autres se reposent en même temps. || A day off is only worth something if others are resting at the same time.
+/
+> **Yvan, 52 ans, restaurateur** || Yvan, 52, restaurant owner
+> On discute comme si le dimanche était sacré, mais chez nous, il est travaillé depuis toujours. || People argue as if Sunday were sacred, but in our trade it has always been a working day.
+> Les infirmières et les chauffeurs de bus pourraient en dire autant. || Nurses and bus drivers could say the same.
+5> Je ne suis ni pour ni contre l'ouverture des magasins. || I am neither for nor against shops opening.
+5> Ce qui me gêne, c'est qu'on oublie la vraie question : comment garantir à chacun deux jours de suite, quels qu'ils soient ? || What bothers me is that the real question is forgotten: how do we guarantee everyone two days in a row, whichever they are?
+6> J'ai fini par fermer le lundi et le mardi, et mon équipe ne me quitte plus. || I ended up closing on Mondays and Tuesdays, and my team no longer leaves.
+Q Pour Djibril, travailler le dimanche est…
++ une nécessité financière.
+- une façon de rencontrer des gens.
+- un obstacle à ses études.
+E Without it he could not pay his rent. | Sans ce travail, il ne pourrait pas payer son loyer.
+Q Djibril accuse certaines personnes de…
++ manquer de cohérence.
+- refuser d'aider les étudiants.
+- gagner trop d'argent.
+E They criticise Sunday work but shop on Sundays. | Elles critiquent ce travail, mais font leurs courses le dimanche.
+Q D'après Florence, les volontaires…
++ ne sont pas vraiment libres de refuser.
+- sont trop nombreux.
+- obtiennent les meilleurs contrats.
+E Asked just before contracts are renewed, "on lève la main": there is pressure. | On demande « avant de renouveler les contrats » : c'est une pression.
+Q Qu'est-ce que Florence regrette ?
++ Des moments perdus avec sa famille.
+- Une prime qu'elle n'a pas reçue.
+- D'avoir changé de métier.
+E She remembers her son's matches, not the bonus. | Elle se souvient des matchs de son fils qu'elle a manqués.
+Q Selon Yvan, le débat devrait porter sur…
++ la qualité du repos.
+- le prix des repas.
+- les métiers de la santé.
+E "La vraie question": two days in a row for everyone. | « La vraie question » : deux jours de suite pour chacun.
+Q Chez Yvan, la fermeture deux jours par semaine a permis de…
++ garder les employés.
+- réduire les prix.
+- attirer des touristes.
+E "Mon équipe ne me quitte plus": people stay. | « Ne me quitte plus » : les salariés restent.
+
+## unit ce108 | Un seul vol par an ? | One flight a year?
+L Une radio a demandé à ses auditeurs : « Faut-il limiter chacun à un voyage en avion par an ? » Lisez trois réponses.
+G un quota | un nombre maximum autorisé | quota
+G culpabiliser | se sentir ou faire se sentir coupable | to feel or make someone feel guilty
+G renoncer à | décider de ne plus faire | to give up
+G un privilège | un avantage réservé à certains | privilege
+G l'empreinte carbone | la pollution causée par une activité | carbon footprint
+G équitable | juste pour tous | fair
+G un outre-mer | un territoire français loin de l'Europe | overseas territory
+> **Romane, 27 ans** || Romane, 27
+1> J'ai pris l'avion onze fois en une année, surtout pour des week-ends dont je ne garde aucun souvenir. || I took the plane eleven times in one year, mostly for weekends I have no memory of.
+> Un quota m'aurait évité ces allers-retours absurdes. || A quota would have spared me those absurd round trips.
+2> Certes, c'est une contrainte, mais elle aurait le mérite d'être la même pour le chef d'entreprise et pour l'étudiant. || It is a constraint, admittedly, but it would have the merit of being the same for the company boss and the student.
+> Augmenter les prix, au contraire, ne gênerait que les plus modestes. || Raising prices, by contrast, would only bother those with least money.
+/
+> **Teva, 36 ans** || Teva, 36
+3> On voit bien que ceux qui défendent cette idée ont leur famille à deux heures de train. || You can tell that those who defend this idea have their family two hours away by train.
+> Mes parents vivent dans un territoire d'outre-mer, à vingt heures de vol. || My parents live in an overseas territory, twenty hours away by plane.
+> Un seul voyage, cela veut dire choisir entre un mariage et un enterrement. || A single trip means choosing between a wedding and a funeral.
+4> Je ne demande pas un privilège, je demande qu'une règle tienne compte des vies réelles. || I'm not asking for a privilege, I'm asking for a rule to take real lives into account.
+/
+> **Gaspard, 61 ans** || Gaspard, 61
+> Interdire, limiter, contrôler… à force, on lasse tout le monde. || Ban, limit, control... in the end you wear everyone out.
+5> Donnez-moi un train de nuit confortable et je laisse l'avion sans qu'on me l'ordonne. || Give me a comfortable night train and I'll leave the plane without being ordered to.
+5> Le problème n'est pas que les gens aiment polluer, c'est qu'on ne leur propose rien d'autre. || The problem isn't that people like polluting, it's that they are offered nothing else.
+6> Cela dit, si rien ne bouge d'ici dix ans, je reconnais que je n'aurai plus beaucoup d'arguments. || That said, if nothing changes within ten years, I admit I won't have many arguments left.
+Q Romane considère ses anciens voyages comme…
++ inutiles.
+- inoubliables.
+- trop chers.
+E She has no memory of them and calls them "absurdes". | « Aucun souvenir », « absurdes » : ils n'avaient pas d'intérêt.
+Q Pour Romane, l'avantage du quota est d'être…
++ égalitaire.
+- facile à contrôler.
+- provisoire.
+E "La même pour le chef d'entreprise et pour l'étudiant". | « La même » pour tous : c'est l'égalité.
+Q Teva reproche aux défenseurs du quota…
++ d'ignorer la situation des autres.
+- de voyager plus que lui.
+- de détester les transports en commun.
+E Their family lives two hours away by train, so they do not see the problem. | Leur famille est proche : ils ne pensent pas à ceux qui vivent loin.
+Q Que souhaite Teva ?
++ Une règle avec des adaptations.
+- La suppression de toute règle.
+- Des billets gratuits pour sa famille.
+E A rule that "tienne compte des vies réelles", not no rule at all. | Une règle qui « tienne compte des vies réelles » : pas la même pour tous les cas.
+Q D'après Gaspard, il faudrait d'abord…
++ offrir de bonnes solutions de remplacement.
+- punir les compagnies aériennes.
+- informer les voyageurs sur la pollution.
+E "On ne leur propose rien d'autre": give people a good night train. | « On ne leur propose rien d'autre » : il manque une alternative.
+Q À la fin, Gaspard…
++ admet que sa position pourrait changer.
+- se montre sûr du succès des trains.
+- se moque des générations futures.
+E "Cela dit… je reconnais": he concedes that he may run out of arguments. | « Cela dit », « je reconnais » : il fait une concession.

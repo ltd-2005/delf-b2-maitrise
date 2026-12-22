@@ -5,11 +5,13 @@ import { dueRedo } from "../components/RedoSession";
 import { To } from "../components/Shell";
 import { Fold, Meter, Section } from "../components/ui";
 import { CHAPTERS, STEPS } from "../lib/chapters";
-import { packSource } from "../lib/content";
+import { hasBook, pickCourse } from "../lib/content";
 import { addDays, daysBetween, hours, longDate } from "../lib/dates";
 import { deal, decks } from "../lib/decks";
+import { mocksOf } from "../lib/mocks";
 import { SKILLS, SKILL_NAME, isStudyDay } from "../lib/plan";
 import { useOpen } from "../lib/session";
+import type { Route } from "../lib/route";
 import { queue } from "../lib/srs";
 import { setSetting, today } from "../lib/store";
 import { usePlan } from "../lib/use-plan";
@@ -29,14 +31,16 @@ export function Home() {
   const redo = dueRedo(pack, state.redo).length;
   const mins = todo.reduce((n, i) => n + i.min, 0);
   const rest = !isStudyDay(t, week);
-  const mocks = [1, 2].map((n) => SKILLS.filter((k) => state.mocks[`${n}:${k}`]).length);
-  const source = packSource();
+  const mocks = mocksOf(pack), nMocks = mocks.length;
+  const sat = mocks.reduce((m, n) => m + SKILLS.filter((k) => state.mocks[`${n}:${k}`]).length, 0);
+  const quick = pack.extra.sets.find((s) => !state.acts[s.id]);
 
   return (
     <>
       <h1 className="h1">{left > 1 ? `${left} days to the exam` : left === 1 ? "The exam is tomorrow" : left === 0 ? "It’s exam day" : "Set your next exam date"}</h1>
-      <p className="lede">{left < 0 ? "The last date has passed. Change it below and the plan starts again." : left <= 2 ? "Rest, look over your cards and sleep well. The work is done." : "Work through the book’s five chapters, or follow today’s plan. Your progress is saved on this device."}</p>
-      {source === "sample" ? <AddCourse /> : !pack.guide && <AddCourse why="old" />}
+      <p className="lede">{left < 0 ? "The last date has passed. Change it below and the plan starts again." : left <= 2 ? "Rest, look over your cards and sleep well. The work is done." : "Work through the five chapters, or follow today’s plan. Your progress is saved on this device."}</p>
+      {hasBook() && <button type="button" className="textbtn mt-3" onClick={() => pickCourse(pack.id === "book" ? "open" : "book")}>{pack.id === "book" ? "You’re in your book. Open the original course" : "You’re in the original course. Open your book"}</button>}
+      {!pack.guide && <AddCourse why="old" />}
 
       {next && (
         <div className="mt-8 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 rounded-[12px] border border-accent bg-accent-soft px-6 py-5">
@@ -56,31 +60,34 @@ export function Home() {
         </Fold>
       )}
 
-      <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+      <h2 className="h2 mt-10 mb-3">Got a few minutes?</h2>
+      <div className="grid gap-3 sm:grid-cols-3">
+        <Short to={{ p: "review" }} title="Flashcards" text={cards ? `${cards} for today` : "Nothing due today"} />
+        <Short to={{ p: "quiz" }} title="Random quiz" text="10 to 75 questions, always shuffled" />
+        {redo ? <Short to={{ p: "work", o: { k: "redo" } }} title="Second chances" text={`${redo} missed question${redo === 1 ? "" : "s"} back`} />
+          : quick && <Short to={{ p: "work", o: { k: "set", id: quick.id } }} title="Quick exercise" text={quick.en} />}
+      </div>
+
+      <h2 className="h2 mt-10 mb-3">The course</h2>
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
         {CHAPTERS.map((c) => {
           const st = chapterState(pack, state, c.skill), step = STEPS.find((x) => x.id === st.now)!;
           return (
             <section key={c.skill} className="tile">
               <p className="meta tnum mb-2 font-bold">Chapter {c.n}</p>
               <h2 lang="fr">{c.fr}</h2>
-              <p className="tnum mt-3 mb-2.5 text-ink-2">{st.done ? <>{st.done} of {st.of} exercises. Now: <span lang="fr" className="font-semibold">{step.fr}</span></> : st.of ? `${st.of} exercise${st.of === 1 ? "" : "s"}, not started` : "Opens with your course file"}</p>
+              <p className="tnum mt-3 mb-2.5 text-ink-2">{st.done ? <>{st.done} of {st.of} exercises. Now: <span lang="fr" className="font-semibold">{step.fr}</span></> : st.of ? `${st.of} exercise${st.of === 1 ? "" : "s"}, not started` : "Not in this course"}</p>
               <Meter value={st.of ? st.done / st.of : 0} label={`${c.en} done`} className="mb-6" />
               <To to={{ p: "chapter", skill: c.skill }} className="btn btn-main mt-auto self-start">Go to {c.en}</To>
             </section>
           );
         })}
-        <section className="tile">
+        <section className="tile md:col-span-2">
           <p className="meta tnum mb-2 font-bold">Chapter 5</p>
           <h2 lang="fr">Épreuves blanches</h2>
-          <p className="tnum mt-3 mb-2.5 text-ink-2">{mocks[0] + mocks[1] ? `${mocks[0] + mocks[1]} of 8 papers sat` : "Two complete exams, not started"}</p>
-          <Meter value={(mocks[0] + mocks[1]) / 8} label="Mock exams done" className="mb-6" />
+          <p className="tnum mt-3 mb-2.5 text-ink-2">{sat ? `${sat} of ${4 * nMocks} papers sat` : "Two complete exams, not started"}</p>
+          <Meter value={sat / (4 * nMocks || 1)} label="Mock exams done" className="mb-6" />
           <To to={{ p: "mocks" }} className="btn btn-main mt-auto self-start">Go to Mock exams</To>
-        </section>
-        <section className="tile">
-          <p className="meta mb-2 font-bold">Every day</p>
-          <h2>Review</h2>
-          <p className="tnum mt-3 mb-6 text-ink-2">{cards || redo ? [cards && `${cards} card${cards === 1 ? "" : "s"}`, redo && `${redo} missed question${redo === 1 ? "" : "s"}`].filter(Boolean).join(" and ") + " waiting" : "Nothing waiting today"}</p>
-          <To to={{ p: "review" }} className="btn btn-main mt-auto self-start">Go to Review</To>
         </section>
       </div>
 
@@ -93,3 +100,7 @@ export function Home() {
     </>
   );
 }
+
+const Short = ({ to, title, text }: { to: Route; title: string; text: string }) => (
+  <To to={to} className="panel block px-5 py-4 transition-colors hover:border-ink"><span className="block text-[1.1rem] font-extrabold tracking-tight">{title}</span><span className="meta tnum">{text}</span></To>
+);

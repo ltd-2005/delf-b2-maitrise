@@ -20,17 +20,20 @@ export function tasks(pack: Pack, s: State, skill: Skill): Task[] {
   });
 }
 
+/** Self-checks are kept apart for each course. */
+export const selfKey = (pack: Pack, skill: Skill) => (pack.id === "open" ? `o.${skill}` : skill);
+
 /** How many of the four closing questions a chapter has. */
 export const readyList = (pack: Pack, skill: Skill): { id: string; s: string }[] => [
-  ...(pack.guide?.[skill]?.ready ?? []).map((s, i) => ({ id: `${skill}.r${i}`, s })),
-  ...pack.self[skill].map((s, i) => ({ id: `${skill}.${i}`, s })),
+  ...(pack.guide?.[skill]?.ready ?? []).map((s, i) => ({ id: `${selfKey(pack, skill)}.r${i}`, s })),
+  ...pack.self[skill].map((s, i) => ({ id: `${selfKey(pack, skill)}.${i}`, s })),
 ];
 
 /** Done and total for each of a chapter's four steps, and the first one that isn't finished. */
 export function chapterState(pack: Pack, s: State, skill: Skill) {
   const acts = pack.acts.filter((a) => a.skill === skill), t = tasks(pack, s, skill), ready = readyList(pack, skill);
   const count: Record<StepId, [number, number]> = {
-    understand: [s.self[`${skill}.read`] ? 1 : 0, 1],
+    understand: [s.self[`${selfKey(pack, skill)}.read`] ? 1 : 0, 1],
     prepare: [acts.filter((a) => s.acts[a.id]).length, acts.length],
     practise: [t.filter((x) => x.done).length, t.length],
     ready: [ready.filter((x) => s.self[x.id]?.v === 2).length, ready.length],

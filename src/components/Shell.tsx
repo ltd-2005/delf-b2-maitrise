@@ -25,9 +25,10 @@ export function To({ to, children, className, current, keep }: { to: Route; chil
 }
 
 const NAV: { to: Route; label: string; is: (r: Route) => boolean }[] = [
-  ...CHAPTERS.map((c) => ({ to: { p: "chapter", skill: c.skill } as Route, label: c.en, is: (r: Route) => (r.p === "chapter" && r.skill === c.skill) || (r.p === "work" && ("id" in r.o) && r.o.id.startsWith(c.skill)) })),
+  ...CHAPTERS.map((c) => ({ to: { p: "chapter", skill: c.skill } as Route, label: c.en, is: (r: Route) => (r.p === "chapter" && r.skill === c.skill) || (r.p === "work" && (r.o.k === "unit" || r.o.k === "act" || r.o.k === "write" || r.o.k === "speak") && r.o.id.startsWith(c.skill)) })),
   { to: { p: "mocks" }, label: "Mock exams", is: (r) => r.p === "mocks" || (r.p === "work" && r.o.k === "mock") },
-  { to: { p: "review" }, label: "Review", is: (r) => r.p === "review" },
+  { to: { p: "review" }, label: "Flashcards", is: (r) => r.p === "review" || (r.p === "work" && r.o.k === "cards") },
+  { to: { p: "quiz" }, label: "Quiz", is: (r) => r.p === "quiz" || (r.p === "work" && (r.o.k === "quiz" || r.o.k === "set" || r.o.k === "redo")) },
   { to: { p: "progress" }, label: "Progress", is: (r) => r.p === "progress" },
 ];
 
@@ -38,7 +39,7 @@ export function Shell({ children }: { children: ReactNode }) {
   const r = useRoute();
   const here = NAV.findIndex((n) => n.is(r));
   // On a phone the current page's name may sit outside the row: bring it in.
-  useEffect(() => { const a = document.querySelector<HTMLElement>(".pills [aria-current]"); const p = a?.parentElement; if (a && p) p.scrollLeft = a.offsetLeft - p.offsetLeft - (p.clientWidth - a.offsetWidth) / 2; }, [here]);
+  useEffect(() => { const a = document.querySelector<HTMLElement>(".pills [aria-current]"); const p = a?.parentElement; if (!a) document.querySelector(".pills")?.scrollTo(0, 0); else if (p) p.scrollLeft = a.offsetLeft - p.offsetLeft - (p.clientWidth - a.offsetWidth) / 2; }, [here]);
   return (
     <>
       <header className="bar">

@@ -1,3 +1,4 @@
+import { mocksOf } from "./mocks";
 import { gridTotal } from "./score";
 import type { State } from "./store";
 import type { Pack, Skill } from "./types";
@@ -12,7 +13,7 @@ export function estimate(pack: Pack, s: State, skill: Skill): number | null {
     const list = skill === "pe" ? pack.writing : pack.speaking;
     for (const w of list) { const r = s.works[w.id]; if (r?.grid) marks.push({ at: r.at, v: gridTotal(r.grid, pack.grid[skill]) }); }
   }
-  for (const n of [1, 2]) { const m = s.mocks[`${n}:${skill}`]; if (m) marks.push({ at: m.at, v: m.score }, { at: m.at, v: m.score }); }
+  for (const n of mocksOf(pack)) { const m = s.mocks[`${n}:${skill}`]; if (m) marks.push({ at: m.at, v: m.score }, { at: m.at, v: m.score }); }
   if (!marks.length) return null;
   const last = marks.sort((a, b) => b.at - a.at).slice(0, 5);
   return last.reduce((n, m) => n + m.v, 0) / last.length;

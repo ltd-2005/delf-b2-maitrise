@@ -209,11 +209,19 @@ dialog::backdrop { background: var(--scrim); backdrop-filter: blur(3px); }
 
 @media (hover: hover) { .tile:hover { border-color: var(--ink); box-shadow: 4px 4px 0 var(--ink); } }
 
-@media (max-width: 899px) {
+/* Eight page names need room: they tighten first, then move to a row of their own that scrolls. */
+@media (min-width: 1000px) and (max-width: 1239px) {
+  .bar-in { gap: 6px; padding: 0 24px; }
+  .pills { gap: 0; margin-left: 4px; }
+  .pills a { padding: 0 9px; font-size: .9rem; }
+}
+@media (max-width: 999px) {
   .bar-in { flex-wrap: wrap; gap: 8px; padding: 0 18px; }
   .pills { order: 5; width: calc(100% + 36px); margin: 0 -18px; padding: 0 14px 10px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
   .pills::after { content: ""; flex: 0 0 24px; }
   .pills a { height: 40px; padding: 0 13px; }
+}
+@media (max-width: 899px) {
   .btn-small { min-height: 42px; min-width: 42px; }
   .home { padding: 34px 18px 64px; }
   .tile { padding: 22px; }

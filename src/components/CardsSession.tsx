@@ -55,7 +55,7 @@ export function CardsSession({ deck }: { deck?: string }) {
 
   const title = deck ? decks(pack, getState().units).find((d) => d.id === deck)?.title ?? "Cards" : "Cards";
   if (!card)
-    return <Stage title={title} right={<div className="py-16 text-center"><h2 className="h1">{total ? "That’s all for now." : "Nothing due."}</h2><p className="lede mx-auto">{total ? `${good} card${good === 1 ? "" : "s"} put away. They come back just before you’d forget them.` : "New cards arrive tomorrow. Words from an exercise join the deck once you’ve done it."}</p><button type="button" className="btn btn-main mt-7" onClick={() => open(null)}>Back to Review</button></div>} />;
+    return <Stage title={title} right={<div className="py-16 text-center"><h2 className="h1">{total ? "That’s all for now." : "Nothing due."}</h2><p className="lede mx-auto">{total ? `${good} card${good === 1 ? "" : "s"} put away. They come back just before you’d forget them.` : "New cards arrive tomorrow. Words from an exercise join the deck once you’ve done it."}</p><button type="button" className="btn btn-main mt-7" onClick={() => open(null)}>Back to the flashcards</button></div>} />;
 
   const when = (g: Grade) => { const n = daysBetween(today(), review(getState().cards[card.id], g, today(), examDate(), 0).due); return n <= 0 ? "soon" : n === 1 ? "1 day" : `${n} days`; };
   const front = side === "fr" ? card.fr : card.en;

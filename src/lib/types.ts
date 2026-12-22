@@ -12,7 +12,9 @@ export interface Question {
   /** Exam points as printed, for example "1,5". Only set in mock exams. */
   pts: string | null;
   doc: number | null;
-  /** The book's own hint, in French. */
+  /** Which language the options are in, when it isn't French. */
+  lang?: "en";
+  /** A hint in French, if the course has one. */
   h: string;
   /** Indices of the sentences that prove the answer. */
   ev: number[];
@@ -23,7 +25,7 @@ export interface Question {
 export interface Unit {
   id: string;
   skill: "co" | "ce";
-  /** 0 = practice, 1 or 2 = mock exam number. */
+  /** 0 = practice, otherwise the number of its mock exam. */
   mock: number;
   n: number;
   title: string;
@@ -72,7 +74,7 @@ export interface SpeakingTopic {
 }
 
 export type GridRow = [name: string, max: number, fr: string, en: string];
-export interface PhraseDeck { skill: Skill | "abr"; fr: string; en: string; items: [fr: string, en: string][] }
+export interface PhraseDeck { skill: Skill | "abr" | "voc"; fr: string; en: string; items: [fr: string, en: string][] }
 
 /** Every string is a "French~English" pair. */
 export interface Guide {
@@ -80,7 +82,17 @@ export interface Guide {
   gram: string[]; culture: string[]; ready: string[]; before: string[]; day: string[];
 }
 
+/** A multiple-choice question that stands on its own. The right answer comes first; the app shuffles. */
+export interface Quick { id: string; q: string; o: [string, string, string]; en: string; fr: string; title?: string; p?: Para[] }
+export type QuizKind = "voc" | "gram" | "read";
+export interface QuickSet { id: string; fr: string; en: string; cat: string; items: Quick[] }
+/** What the flashcard and quiz pages share between courses. Reading questions about the same passage stay together. */
+export interface Extra { sets: QuickSet[]; themes: PhraseDeck[]; bank: { voc: Quick[]; gram: Quick[]; read: Quick[][] } }
+
 export interface Pack {
+  /** "open" is the original course that comes with the app; "book" is a course file. */
+  id: "open" | "book";
+  extra: Extra;
   units: Unit[];
   acts: Activity[];
   tracks: Record<string, Track>;
@@ -104,6 +116,8 @@ export type Open =
   | { k: "act"; id: string }
   | { k: "write"; id: string }
   | { k: "speak"; id: string }
-  | { k: "mock"; n: 1 | 2; part: Skill }
+  | { k: "mock"; n: number; part: Skill }
   | { k: "cards"; deck?: string }
-  | { k: "redo" };
+  | { k: "redo" }
+  | { k: "quiz" }
+  | { k: "set"; id: string };

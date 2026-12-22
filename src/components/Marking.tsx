@@ -5,7 +5,7 @@ import type { GridRow } from "../lib/types";
 import { num } from "./Questions";
 import { Explain } from "./ui";
 
-/** The official grid, to fill in yourself or with Claude's marks as a starting point. */
+/** The exam grid, to fill in yourself or with Claude's marks as a starting point. */
 export function Grid({ rows, value, onChange, note }: { rows: GridRow[]; value: number[] | undefined; onChange: (v: number[]) => void; note?: string }) {
   const v = rows.map((_, i) => value?.[i] ?? 0);
   const set = (i: number, n: number) => onChange(v.map((x, j) => (j === i ? Math.max(0, Math.min(rows[i][1], n)) : x)));

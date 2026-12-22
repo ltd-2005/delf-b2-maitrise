@@ -24,7 +24,7 @@ export function RedoSession() {
   const [list] = useState(() => dueRedo(pack, getState().redo));
   const [n, setN] = useState(0);
   const cur = list[n];
-  if (!cur) return <Stage title="Second chances" right={<div className="py-16 text-center"><h2 className="h1">{list.length ? "All caught up." : "Nothing to redo today."}</h2><p className="lede mx-auto">Questions you miss come back here a day later, then again after a few days.</p><button type="button" className="btn btn-main mt-7" onClick={() => open(null)}>Back to Review</button></div>} />;
+  if (!cur) return <Stage title="Second chances" right={<div className="py-16 text-center"><h2 className="h1">{list.length ? "All caught up." : "Nothing to redo today."}</h2><p className="lede mx-auto">Questions you miss come back here a day later, then again after a few days.</p><button type="button" className="btn btn-main mt-7" onClick={() => open(null)}>Back to the quiz page</button></div>} />;
   return <One key={redoId(cur.u.id, cur.i)} u={cur.u} i={cur.i} n={n + 1} of={list.length} onNext={() => setN(n + 1)} />;
 }
 

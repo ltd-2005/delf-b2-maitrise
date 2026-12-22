@@ -2,7 +2,9 @@
 
 A study app for the DELF B2 exam, organised chapter by chapter like a textbook, for desktop and phone: a plan that reshapes itself around your exam date, listening and reading practice with explanations in English and French, a writing studio, a speaking studio, spaced-repetition cards and timed mock exams.
 
-This repository holds the engine only. The course itself (texts, recordings, answers and explanations drawn from a textbook) is copyrighted, so it is not here and `.gitignore` keeps it out. Without it, the app opens with a tiny original sample.
+It opens on an original course written for this app: four chapters (listening, reading, writing, speaking), two mock exams, flashcards, quick exercises and a random quiz of 10 to 75 questions. The source texts are in `course/`, and [course/README.md](course/README.md) explains their format.
+
+The people, places and articles are invented, and the recordings are read by computer-generated voices (Supertonic 3). The course follows the public format of the DELF B2 and is not connected with France Éducation international.
 
 ## Run it
 
@@ -15,9 +17,9 @@ npm run build    # static site in dist/
 
 The build is plain static files with relative paths, so any web server can host it.
 
-## Add your own content
+## A second course
 
-Put these next to the sample, in folders Git ignores:
+The app can hold one more course, for example one made from a textbook you own. Put it in these folders, which Git ignores:
 
 | File | What it holds |
 | --- | --- |
@@ -25,17 +27,17 @@ Put these next to the sample, in folders Git ignores:
 | `public/content/en.json` | sentence translations: `{ "French sentence": "English" }` |
 | `public/audio/<track>.mp3` | recordings, named after the keys of `tracks`, padded to two digits (`2` is `02.mp3`) |
 
-`public/sample/pack.json` is a complete small example. Anything in `public/` ends up in `dist/`, so don't deploy a build with copyrighted content to a public site.
+Anything in `public/` ends up in `dist/`, so don't deploy that build to a public site if the content isn't yours to share.
 
-## The public site
-
-`npm run build:site` makes `dist-site/`: the engine and the sample, never the course. Push that folder to the `gh-pages` branch to update the site.
-
-There, each reader adds the course from their own device. The app opens one file, a plain tar with `content/pack.json`, `content/en.json` and `audio/*.mp3` inside, and keeps it in that browser. Make it with:
+On the public site, a reader can add such a course from their own device, under Progress, Settings. It is one plain tar that stays in their browser:
 
 ```sh
 tar --format=ustar -cf delf-b2.course -C public content audio
 ```
+
+## The public site
+
+`npm run build:site` makes `dist-site/`: the engine and the original course, never the second one. Push that folder to the `gh-pages` branch to update the site.
 
 ## How it fits together
 
@@ -43,7 +45,8 @@ tar --format=ustar -cf delf-b2.course -C public content audio
 - `src/lib/srs.ts` decides when cards and missed questions come back, never later than the exam.
 - `src/lib/store.ts` keeps progress in the browser and, when the app runs as a Claude artifact, with the reader's account. Copies are merged entry by entry.
 - `src/lib/claude.ts` lists what the page can ask of Claude (marking a text, saving). Each is optional.
-- `src/lib/chapters.ts` holds the shape of the book: four skill chapters, each with four steps (understand, prepare, practise, ready), then the mock exams.
+- `src/lib/chapters.ts` holds the shape of a course: four skill chapters, each with four steps (understand, prepare, practise, ready), then the mock exams.
+- `src/lib/quiz.ts` deals the random quizzes: new questions first, then the ones you got right longest ago.
 - `src/lib/route.ts` gives every screen its own address, so Back, reload and bookmarks work.
 - `src/components/Stage.tsx` is the exercise screen: text beside questions on a wide screen, two tabs on a phone. `Results.tsx` shows each answer with the sentence that proves it.
 - `src/views` has the pages, `src/components` everything they are made of.

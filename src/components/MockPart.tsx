@@ -3,6 +3,7 @@ import { useAudio } from "../lib/audio";
 import { usePack } from "../lib/content";
 import { useClock, useDraft } from "../lib/hooks";
 import { earned } from "../lib/score";
+import { mockName } from "../lib/mocks";
 import { redoId, useOpen } from "../lib/session";
 import { review } from "../lib/srs";
 import { examDate, getState, put, today, useStore } from "../lib/store";
@@ -26,13 +27,13 @@ const saveMock = (n: number, part: Skill, score: number, a?: Answers) => {
 
 const Intro = ({ title, children }: { title: string; children: ReactNode }) => <Shell><h1 className="h1">{title}</h1>{children}</Shell>;
 
-export function MockPart({ n, part }: { n: 1 | 2; part: Skill }) {
+export function MockPart({ n, part }: { n: number; part: Skill }) {
   const pack = usePack();
   const open = useOpen();
   const [topic, setTopic] = useState<SpeakingTopic | null>(null);
   if (part === "pe") {
     const w = pack.writing.find((x) => x.id === `m${n}`);
-    return w ? <WritingStudio w={w} exam onMark={(s) => { saveMock(n, "pe", s); open(null); }} /> : <Intro title="Writing"><div className="mt-8"><Empty>This part isn’t in the course file.</Empty></div></Intro>;
+    return w ? <WritingStudio w={w} exam onMark={(s) => { saveMock(n, "pe", s); open(null); }} /> : <Intro title="Writing"><div className="mt-8"><Empty>This part isn’t in the course.</Empty></div></Intro>;
   }
   if (part === "po") {
     if (topic) return <SpeakingStudio s={topic} exam onMark={(s) => { saveMock(n, "po", s); open(null); }} />;
@@ -54,7 +55,7 @@ function Exam({ units, n, part }: { units: Unit[]; n: number; part: "co" | "ce" 
   const [a, setA, clear] = useDraft<Answers>(`mock.${n}.${part}`, Object.fromEntries(units.map((u) => [u.id, u.q.map(() => null)])));
   const [phase, setPhase] = useState<"intro" | "work" | "results">(rec?.a && Object.values(a).flat().every((x) => x === null) ? "results" : "intro");
   const listen = part === "co";
-  const title = `Mock exam ${n}: ${listen ? "listening" : "reading"}`;
+  const title = `${mockName(n)}: ${listen ? "listening" : "reading"}`;
 
   if (phase === "results" && rec?.a) {
     const all = units.flatMap((u) => u.q.map((q, i) => rec.a![u.id]?.[i] === q.a));

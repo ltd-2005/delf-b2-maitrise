@@ -9,7 +9,7 @@ import { useOpen } from "../lib/session";
 import { put, setSetting, useMode, useStore } from "../lib/store";
 import { both } from "../lib/text";
 import type { Skill } from "../lib/types";
-import { chapterState, readyList, tasks } from "../lib/work";
+import { chapterState, readyList, selfKey, tasks } from "../lib/work";
 
 const mark = (id: string, v: number) => put("self", id, { at: Date.now(), v });
 
@@ -35,7 +35,7 @@ export function ChapterPage({ skill, step }: { skill: Skill; step?: StepId }) {
           </button>); })}
       </div>
       <div role="tabpanel" id="step" aria-labelledby={`tab-${at}`} key={at} className="rise">
-        {at === "understand" ? <Understand skill={skill} onNext={() => { mark(`${skill}.read`, 1); go({ p: "chapter", skill, step: "prepare" }); }} />
+        {at === "understand" ? <Understand skill={skill} onNext={() => { mark(`${selfKey(pack, skill)}.read`, 1); go({ p: "chapter", skill, step: "prepare" }); }} />
           : at === "prepare" ? <Prepare skill={skill} />
           : at === "practise" ? <Practise skill={skill} /> : <Ready skill={skill} />}
       </div>
@@ -118,7 +118,7 @@ function Practise({ skill }: { skill: Skill }) {
       </div>
       <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
         <button type="button" className="btn btn-main" onClick={() => (next ? open(next.open) : go({ p: "chapter", skill, step: "ready" }))}>{next ? `Start exercise ${list.indexOf(next) + 1}` : "Next: am I ready?"}</button>
-        <span className="meta max-w-[56ch]">{quiz ? "Allow about 30 minutes, then read the explanation of every mistake." : skill === "pe" ? "Allow one hour, then mark your text on the official grid beside a model answer." : "Allow 50 minutes: prepare, present, debate, then mark yourself on the official grid."}</span>
+        <span className="meta max-w-[56ch]">{quiz ? "Allow about 30 minutes, then read the explanation of every mistake." : skill === "pe" ? "Allow one hour, then mark your text on the exam grid beside a model answer." : "Allow 50 minutes: prepare, present, debate, then mark yourself on the exam grid."}</span>
       </div>
       {quiz && <div className="mt-5 max-w-[520px]"><Tick on={guided} onChange={(v) => setSetting("mode", v ? "guided" : "exam")}><span className="block font-bold">Check each answer as I go</span><span className="meta">Off means exam conditions: a clock, no hints, and results at the end.</span></Tick></div>}
     </>
@@ -150,7 +150,7 @@ function Ready({ skill }: { skill: Skill }) {
       {g && <div className="grid gap-x-12 md:grid-cols-2"><Section title={<span lang="fr">Grammaire</span>} sub="Points to revise"><List items={g.gram} /></Section><Section title={skill === "pe" || skill === "po" ? "How texts and talks work" : "Know the documents"}><List items={g.culture} /></Section></div>}
       <Section title={<span lang="fr">Stratégies</span>} sub="Habits that win points"><List items={pack.strat[skill]} /></Section>
       {g && <div className="grid gap-x-12 md:grid-cols-2">
-        <Section title={<span lang="fr">Avant l’examen</span>} sub="Tick off what you’ve done"><div className="space-y-2">{g.before.map((x, i) => { const id = `${skill}.b${i}`, [fr, en] = both(x); return <Tick key={id} on={self[id]?.v === 1} onChange={(v) => mark(id, v ? 1 : 0)}><Explain fr={fr} en={en} className="!space-y-0.5" /></Tick>; })}</div></Section>
+        <Section title={<span lang="fr">Avant l’examen</span>} sub="Tick off what you’ve done"><div className="space-y-2">{g.before.map((x, i) => { const id = `${selfKey(pack, skill)}.b${i}`, [fr, en] = both(x); return <Tick key={id} on={self[id]?.v === 1} onChange={(v) => mark(id, v ? 1 : 0)}><Explain fr={fr} en={en} className="!space-y-0.5" /></Tick>; })}</div></Section>
         <Section title={<span lang="fr">Le jour de l’examen</span>} sub="On the day"><List items={g.day} /></Section>
       </div>}
       <button type="button" className="btn btn-main mt-12" onClick={() => go(skill === "po" ? { p: "mocks" } : { p: "chapter", skill: ({ co: "ce", ce: "pe", pe: "po" } as const)[skill] })}>{skill === "po" ? "Next: the mock exams" : `Next: chapter ${chapterOf(skill).n + 1}`}</button>

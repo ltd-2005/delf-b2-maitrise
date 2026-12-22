@@ -5,10 +5,11 @@ import { To } from "../components/Shell";
 import { Confirm, Empty, Meter, Section, Segmented, toast } from "../components/ui";
 import { CHAPTERS } from "../lib/chapters";
 import { claudeDownloads } from "../lib/claude";
-import { packSource } from "../lib/content";
+import { hasBook, hasFile, pickCourse, type CourseId } from "../lib/content";
 import { removeCourse } from "../lib/course";
 import { addDays, daysBetween, hours, iso, longDate, parse, shortDate } from "../lib/dates";
 import { cx } from "../lib/motion";
+import { mockName, mocksOf } from "../lib/mocks";
 import { SKILL_NAME, streak } from "../lib/plan";
 import { gridTotal } from "../lib/score";
 import { useOpen } from "../lib/session";
@@ -26,7 +27,7 @@ export function Progress() {
   const [err, setErr] = useState("");
   const [swap, setSwap] = useState(false);
   const [more, setMore] = useState(false);
-  const t = today();
+  const t = today(), mocks = mocksOf(pack);
   const total = Object.values(state.days).reduce((n, d) => n + d.v, 0);
   const est = CHAPTERS.map((c) => estimate(pack, state, c.skill));
   const sum = est.every((e) => e !== null) ? est.reduce<number>((n, e) => n + (e ?? 0), 0) : null;
@@ -39,7 +40,7 @@ export function Progress() {
   const past: { at: number; title: string; skill: Skill; mark: [number, number]; open: Open }[] = [
     ...pack.units.flatMap((u) => { const r = state.units[u.id]; return r ? [{ at: r.at, title: u.en, skill: u.skill as Skill, mark: [r.right, r.of] as [number, number], open: { k: "unit", id: u.id } as Open }] : []; }),
     ...(["pe", "po"] as const).flatMap((k) => (k === "pe" ? pack.writing : pack.speaking).flatMap((w) => { const r = state.works[w.id]; return r?.grid && !w.id.startsWith("m") ? [{ at: r.at, title: w.en, skill: k as Skill, mark: [gridTotal(r.grid, pack.grid[k]), 25] as [number, number], open: { k: k === "pe" ? "write" : "speak", id: w.id } as Open }] : []; })),
-    ...Object.entries(state.mocks).map(([id, r]) => ({ at: r.at, title: `Mock exam ${id[0]}`, skill: id.slice(2) as Skill, mark: [r.score, 25] as [number, number], open: { k: "mock", n: +id[0] as 1 | 2, part: id.slice(2) as Skill } as Open })),
+    ...Object.entries(state.mocks).filter(([id]) => mocks.includes(+id[0])).map(([id, r]) => ({ at: r.at, title: mockName(+id[0]), skill: id.slice(2) as Skill, mark: [r.score, 25] as [number, number], open: { k: "mock", n: +id[0], part: id.slice(2) as Skill } as Open })),
   ].sort((a, b) => b.at - a.at);
 
   const save = async () => {
@@ -91,10 +92,13 @@ export function Progress() {
           <Setting title="Your progress" text={{ device: "Kept in this browser. Save a copy to move it to another device.", saving: "Saving to your account…", account: "Kept with your Claude account, on every device.", error: "Kept in this browser. Your account copy will catch up later." }[sync]}>
             <button type="button" className="btn-small" onClick={() => void save()}>Save a copy</button><button type="button" className="btn-small" onClick={() => file.current?.click()}>Add from a copy</button>
           </Setting>
-          {packSource() === "device" && <Setting title="Course file" text="Kept in this browser only. Changing it doesn’t touch your progress."><button type="button" className="btn-small" aria-expanded={swap} onClick={() => setSwap(!swap)}>Replace it</button><Confirm onConfirm={() => void removeCourse().then(() => location.reload())}>Remove it</Confirm></Setting>}
+          {hasBook() && <Setting title="Course" text="Two courses share this app. Marks and ticks are kept apart, and cards you know stay known."><Segmented<CourseId> label="Course" value={pack.id} onChange={pickCourse} options={[{ value: "open", label: "Original" }, { value: "book", label: "Your book" }]} /></Setting>}
+          {!hasBook() && <Setting title="Your own course file" text="Optional. If you have a delf-b2.course file, it opens here as a second course."><button type="button" className="btn-small" aria-expanded={swap} onClick={() => setSwap(!swap)}>Add it</button></Setting>}
+          {hasFile() && <Setting title="Course file" text="Kept in this browser only. Changing it doesn’t touch your progress."><button type="button" className="btn-small" aria-expanded={swap} onClick={() => setSwap(!swap)}>Replace it</button><Confirm onConfirm={() => void removeCourse().then(() => { pickCourse("open"); location.reload(); })}>Remove it</Confirm></Setting>}
         </div>
-        {swap && <AddCourse why="swap" />}
+        {swap && <AddCourse why={hasFile() ? "swap" : "add"} />}
         <input ref={file} type="file" aria-label="Progress copy" accept=".json,application/json" className="hidden" onChange={(e) => { void load(e.target.files?.[0]); e.target.value = ""; }} />
+        {pack.id === "open" && <p className="meta mt-6 max-w-[75ch]">The original course was written for this app. Its people, places and articles are invented, and its recordings are read by computer-generated voices (Supertonic). It follows the public format of the exam and is not connected with France Éducation international, which runs the DELF.</p>}
         {err && <p role="alert" className="mt-3 font-semibold text-bad">{err}</p>}
       </Section>
     </>

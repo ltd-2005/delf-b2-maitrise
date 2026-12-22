@@ -1,0 +1,235 @@
+@stages
+Saisir l'essentiel~Get the main idea
+Entendre le ton et l'opinion~Hear tone and opinion
+Relever l'information précise~Pick out precise information
+Lire vite et bien~Read quickly and well
+Comprendre la position de l'auteur~Understand the author's position
+Trouver l'information~Find the information
+Comprendre la consigne~Understand the task
+Présenter les faits~Present the facts
+Défendre son point de vue~Defend your point of view
+Écrire un texte cohérent~Write a coherent text
+Lire le document~Read the text
+Trouver des idées~Find ideas
+Organiser son exposé~Organise your talk
+Donner son avis~Give your opinion
+Répondre au jury~Answer the examiners
+@day
+Préparez votre pièce d'identité, votre convocation et deux stylos la veille.~Get your ID, your exam notice and two pens ready the night before.
+Arrivez en avance : on ne vous laissera pas entrer une fois l'audio commencé.~Arrive early: you may not be let in once the audio has started.
+Éteignez votre téléphone et rangez-le dans votre sac.~Switch your phone off and put it in your bag.
+Entre deux épreuves, buvez de l'eau et ne comparez pas vos réponses.~Between papers, drink some water and don't compare answers.
+@strat co
+Pendant la lecture des questions, je souligne un mot par question, pas plus.~While reading the questions, I underline one word in each, no more.
+À la première écoute, je réponds à ce qui est sûr. À la seconde, je vérifie le reste.~First time through, I answer what I'm sure of. Second time, I check the rest.
+Je me méfie de la réponse qui répète un mot de l'audio.~I'm wary of the answer that repeats a word from the audio.
+Je ne reste jamais bloqué sur une question : la suivante arrive.~I never get stuck on one question: the next is coming.
+@strat ce
+Je lis le titre, l'introduction et les questions avant le texte.~I read the title, the introduction and the questions before the text.
+Les questions suivent en général l'ordre du texte : j'avance avec elles.~The questions generally follow the order of the text: I move along with them.
+Pour chaque réponse, je pose le doigt sur la phrase qui la prouve.~For each answer, I put my finger on the sentence that proves it.
+Je garde cinq minutes pour les questions laissées de côté.~I keep five minutes for the questions I skipped.
+@strat pe
+Dix minutes pour le plan, quarante pour écrire, dix pour relire.~Ten minutes to plan, forty to write, ten to check.
+Un paragraphe, une idée, un exemple.~One paragraph, one idea, one example.
+Je place au moins un subjonctif et une concession, sans forcer.~I fit in at least one subjunctive and one concession, without forcing it.
+J'écris des phrases que je maîtrise, pas des phrases traduites mot à mot.~I write sentences I control, not ones translated word for word.
+@strat po
+Je n'écris que des mots-clés pendant la préparation.~I only write key words while preparing.
+Je parle un peu plus lentement que d'habitude.~I speak a little more slowly than usual.
+Je prépare deux exemples de mon pays : ils servent presque toujours.~I prepare two examples from my country: they nearly always come in useful.
+Si je me trompe, je me corrige simplement et je continue.~If I make a mistake, I just correct myself and carry on.
+@self co
+Je peux résumer un entretien de trois minutes après une écoute.~I can sum up a three-minute interview after hearing it once.
+Je reconnais l'ironie et la critique dans la voix ou les mots.~I can recognise irony and criticism in the voice or the words.
+Je comprends des chiffres et des dates sans arrêter l'audio.~I can understand figures and dates without stopping the audio.
+@self ce
+Je peux dire en une phrase ce que pense l'auteur d'un article.~I can say in one sentence what the author of an article thinks.
+Je peux deviner le sens d'un mot grâce au contexte.~I can guess the meaning of a word from context.
+Je lis un article d'une page en moins de cinq minutes.~I can read a one-page article in under five minutes.
+@self pe
+Je peux écrire 250 mots en une heure, relecture comprise.~I can write 250 words in an hour, including checking.
+Je peux ouvrir et fermer une lettre formelle sans modèle.~I can open and close a formal letter without a model.
+Je peux reconnaître un argument contraire et y répondre.~I can acknowledge an opposing argument and answer it.
+@self po
+Je peux parler dix minutes à partir de mots-clés.~I can speak for ten minutes from key words.
+Je peux répondre à une objection sans perdre mes moyens.~I can answer an objection without losing my composure.
+Je peux continuer à parler quand un mot me manque.~I can keep talking when I can't find a word.
+@intro co
+L'écoute ouvre l'examen. Vous entendez cinq enregistrements et vous répondez à vingt questions à choix multiple.~Listening opens the exam. You hear five recordings and answer twenty multiple-choice questions.
+@facts co
+Durée~Length = 30 minutes environ~about 30 minutes
+Points~Points = 25~25
+Exercices~Exercises = 3 exercices, 5 enregistrements~3 exercises, 5 recordings
+Écoutes~Number of listenings = 2 pour les deux longs, 1 pour les trois courts~2 for the two long ones, 1 for the three short ones
+Questions~Questions = 7 + 7 + 6, trois réponses au choix~7 + 7 + 6, three options each
+@ex co
+Exercice 1~Exercise 1 = Un long document sur la vie quotidienne ou la société : interview, reportage ou débat. Sept questions, deux écoutes.~A long recording on daily life or society: an interview, a report or a debate. Seven questions, heard twice.
+Exercice 2~Exercise 2 = Un long document sur le travail ou les études. Sept questions, deux écoutes.~A long recording on work or study. Seven questions, heard twice.
+Exercice 3~Exercise 3 = Trois documents courts sans lien entre eux. Deux questions pour chacun, une seule écoute.~Three short, unrelated recordings. Two questions each, heard only once.
+@can co
+Trouver le sujet et l'intention dès les premières phrases.~Find the topic and the purpose in the opening sentences.
+Suivre un raisonnement grâce aux petits mots.~Follow an argument through its small linking words.
+Entendre ce que la personne pense sans qu'elle le dise.~Hear what a person thinks even when they don't say it.
+Retrouver une idée exprimée avec d'autres mots.~Recognise an idea put in different words.
+@task co
+Vous lisez les questions, vous écoutez, puis vous cochez la bonne réponse. L'audio s'enchaîne sans pause : personne ne l'arrêtera pour vous.~You read the questions, listen, then tick the right answer. The audio runs without a break: nobody will stop it for you.
+@tips co
+Utilisez chaque minute de lecture : les questions racontent déjà le document.~Use every minute of reading time: the questions already tell you what the recording is about.
+Notez des mots, jamais des phrases.~Note words, never sentences.
+Écoutez surtout ce qui suit « mais », « en fait » et « pourtant ».~Listen hard to whatever follows "mais", "en fait" and "pourtant".
+Répondez à tout : une erreur ne retire pas de points.~Answer everything: a wrong answer doesn't cost you points.
+@gram co
+La négation à l'oral, où « ne » disparaît~Spoken negation, where "ne" disappears
+Le conditionnel : ce qui serait, ce qu'on dit~The conditional: what would be, what people claim
+Faillir, finir par, venir de + infinitif~Faillir, finir par, venir de + infinitive
+Les comparaisons : moins… que, d'autant plus que~Comparisons: moins… que, d'autant plus que
+@culture co
+L'interview : les questions vous donnent le plan.~Interviews: the questions give you the outline.
+Le reportage : une voix raconte, d'autres témoignent.~Reports: one voice tells the story, others give their accounts.
+Le débat : notez qui parle avant de noter ce qu'il dit.~Debates: note who is speaking before what they say.
+La chronique : une opinion personnelle, souvent avec humour.~Opinion columns: a personal view, often with humour.
+@ready co
+Est-ce que je peux suivre trois minutes de radio sans lire de texte ?~Can I follow three minutes of radio without reading a script?
+Est-ce que je sais prendre des notes que je peux relire ?~Can I take notes I can read back?
+@before co
+Écouter dix minutes de radio en français chaque jour.~Listen to ten minutes of French radio every day.
+Refaire les questions manquées dans « Second chances ».~Redo missed questions in "Second chances".
+Écouter les enregistrements longs une fois sans pause.~Listen to the long recordings once without pausing.
+Apprendre les abréviations pour prendre des notes.~Learn the abbreviations for note-taking.
+@day co
+Vérifiez que vous entendez bien pendant l'essai du son.~Check you can hear properly during the sound test.
+Regardez les questions, pas les autres candidats.~Look at the questions, not at the other candidates.
+Si vous manquez une réponse, laissez-la et reprenez à la suivante.~If you miss an answer, leave it and pick up at the next one.
+@intro ce
+Après l'écoute, vous avez une heure pour lire deux articles et trois opinions.~After listening, you have an hour to read two articles and three opinions.
+@facts ce
+Durée~Length = 1 heure~1 hour
+Points~Points = 25~25
+Exercices~Exercises = 2 articles et un groupe de 3 opinions~2 articles and one set of 3 opinions
+Questions~Questions = 7 + 7 + 6, trois réponses au choix~7 + 7 + 6, three options each
+Rythme conseillé~Suggested pace = 20 minutes par exercice~20 minutes per exercise
+@ex ce
+Exercice 1~Exercise 1 = Un article sur un fait de société. Il informe et donne la parole à plusieurs personnes.~An article on a social topic. It informs and quotes several people.
+Exercice 2~Exercise 2 = Un article sur le travail, l'école ou l'université, souvent plus argumenté.~An article about work, school or university, often more argued.
+Exercice 3~Exercise 3 = Trois personnes répondent à la même question. Il faut retrouver l'avis de chacune.~Three people answer the same question. You have to work out what each one thinks.
+@can ce
+Comprendre l'organisation d'un article avant ses détails.~Understand how an article is organised before its details.
+Distinguer les faits, les opinions et les paroles rapportées.~Tell facts, opinions and reported speech apart.
+Reconnaître l'ironie et les sous-entendus.~Recognise irony and implied meaning.
+Justifier chaque réponse par une phrase du texte.~Back each answer with a sentence from the text.
+@task ce
+Vous lisez le texte et vous choisissez une réponse sur trois. Aucun dictionnaire n'est autorisé. Certaines questions portent sur un détail, d'autres sur le ton ou l'intention de l'auteur.~You read the text and choose one answer out of three. No dictionary is allowed. Some questions are about a detail, others about the author's tone or purpose.
+@tips ce
+Ne traduisez pas tout : cherchez ce que la question demande.~Don't translate everything: look for what the question asks.
+Éliminez d'abord la réponse que le texte contredit.~First rule out the answer the text contradicts.
+Méfiez-vous de « toujours », « jamais » et « tous » dans les réponses.~Be wary of "toujours", "jamais" and "tous" in the options.
+Si deux réponses semblent justes, relisez la question, pas le texte.~If two answers look right, reread the question, not the text.
+@gram ce
+Les pronoms : ce que « en », « y », « celui-ci » et « dont » remplacent~Pronouns: what "en", "y", "celui-ci" and "dont" stand for
+Le passif et la forme en « se faire »~The passive and "se faire" constructions
+Le gérondif : en + participe présent~The gerund: en + present participle
+Le conditionnel de la presse, qui n'affirme pas~The press conditional, which doesn't vouch for the fact
+@culture ce
+Le chapeau résume l'article en deux ou trois phrases.~The standfirst sums up the article in two or three sentences.
+Un article commence souvent par une petite scène avant d'arriver au sujet.~An article often opens with a small scene before reaching its topic.
+La dernière phrase donne souvent l'avis du journaliste.~The last sentence often gives the journalist's own view.
+@ready ce
+Est-ce que je peux finir trois textes en une heure ?~Can I get through three texts in an hour?
+Est-ce que je sais expliquer pourquoi les deux autres réponses sont fausses ?~Can I explain why the other two answers are wrong?
+@before ce
+Lire un article en français par jour, même court.~Read one article in French a day, even a short one.
+Noter cinq mots nouveaux par texte, pas plus.~Note five new words per text, no more.
+Faire au moins un exercice avec le chronomètre.~Do at least one exercise against the clock.
+Revoir les connecteurs d'opposition et de cause.~Revise linking words for contrast and cause.
+@day ce
+Commencez par le texte qui vous paraît le plus facile.~Start with the text that looks easiest to you.
+Regardez l'heure après chaque exercice.~Check the time after each exercise.
+Ne laissez aucune question sans réponse.~Leave no question unanswered.
+@intro pe
+Une heure, un seul texte : vous défendez un point de vue à l'écrit.~One hour, one text: you argue a point of view in writing.
+@facts pe
+Durée~Length = 1 heure~1 hour
+Points~Points = 25~25
+Production~Output = Un texte de 250 mots minimum~One text of at least 250 words
+Types de textes~Types of text = Lettre, article, message de forum~Letter, article, forum post
+@ex pe
+Prendre position~Take a position = Vous écrivez à une autorité, à un ami ou à des lecteurs pour convaincre, protester, proposer ou conseiller.~You write to an authority, a friend or readers in order to convince, protest, propose or advise.
+@can pe
+Lire une consigne et n'oublier aucune demande.~Read a task and miss none of its demands.
+Construire des arguments complets, avec des exemples.~Build complete arguments, with examples.
+Admettre un point adverse, puis y répondre.~Concede an opposing point, then answer it.
+Choisir le bon ton pour chaque destinataire.~Choose the right tone for each reader.
+@task pe
+La consigne vous donne un rôle, un destinataire et une mission. Votre texte doit être clair, organisé en paragraphes et contenir une opinion argumentée. Votre avis n'est pas noté, mais la façon de le défendre, oui.~The task gives you a role, a reader and a mission. Your text must be clear, set out in paragraphs and contain an argued opinion. Your view isn't marked, but the way you defend it is.
+@tips pe
+Écrivez le plan en français : vous gagnerez du vocabulaire.~Write your outline in French: it will bring you vocabulary.
+Changez de paragraphe quand vous changez d'idée.~Start a new paragraph when you change ideas.
+Visez entre 260 et 300 mots : assez, sans fautes inutiles.~Aim for 260 to 300 words: enough, without needless mistakes.
+Gardez dix minutes pour la relecture : c'est là que l'on gagne des points.~Keep ten minutes to check: that's where points are won.
+@gram pe
+Le subjonctif après « il faut que », « bien que », « pour que »~The subjunctive after "il faut que", "bien que", "pour que"
+Le conditionnel pour proposer avec politesse~The conditional for polite suggestions
+Les pronoms y, en, leur, dont~The pronouns y, en, leur, dont
+L'accord du participe passé~Past participle agreement
+La nominalisation : fermer, la fermeture~Turning verbs into nouns: fermer, la fermeture
+@culture pe
+La lettre : appel, raison, arguments, demande, formule finale.~Letters: greeting, reason, arguments, request, closing.
+L'article : titre, accroche, paragraphes, chute.~Articles: title, hook, paragraphs, ending.
+Le forum : réaction à une idée, expérience, question aux lecteurs.~Forum posts: reaction to an idea, experience, question to readers.
+@ready pe
+Est-ce que je peux écrire un plan en dix minutes ?~Can I write an outline in ten minutes?
+Est-ce que je relis mon texte avec une liste de fautes à chercher ?~Do I check my text with a list of mistakes to look for?
+@before pe
+Écrire au moins un texte de chaque type.~Write at least one text of each type.
+Apprendre une ouverture et une formule finale par cœur.~Learn one opening and one closing formula by heart.
+Faire la liste de ses trois fautes les plus fréquentes.~List your three most frequent mistakes.
+S'entraîner à la main, si l'examen se passe sur papier.~Practise by hand if your exam is on paper.
+@day pe
+Relisez la consigne une fois le plan terminé.~Reread the task once your outline is done.
+Laissez une ligne vide entre les paragraphes.~Leave a blank line between paragraphs.
+Comptez les mots d'une ligne, puis multipliez.~Count the words in one line, then multiply.
+@intro po
+L'oral se passe seul face aux examinateurs, parfois un autre jour. Vous préparez, vous présentez, puis vous discutez.~The oral is just you and the examiners, sometimes on another day. You prepare, you present, then you discuss.
+@facts po
+Préparation~Preparation = 30 minutes~30 minutes
+Passage~Exam = 20 minutes environ~about 20 minutes
+Points~Points = 25~25
+Sujet~Topic = Deux sujets tirés au sort, vous en gardez un~You draw two topics and keep one
+@ex po
+Le monologue~The monologue = Vous dégagez le problème posé par un court texte et vous défendez votre opinion, en 5 à 7 minutes environ.~You identify the issue raised by a short text and defend your opinion, for about 5 to 7 minutes.
+Le débat~The debate = Les examinateurs discutent vos idées pendant 10 à 13 minutes. Vous précisez, nuancez et répondez.~The examiners challenge your ideas for 10 to 13 minutes. You clarify, qualify and respond.
+La notation~Marking = Cinq critères : le monologue, l'échange, le vocabulaire, la grammaire et la prononciation.~Five criteria: the monologue, the exchange, vocabulary, grammar and pronunciation.
+@can po
+Transformer un texte en question à débattre.~Turn a text into a question to debate.
+Trouver des arguments sous plusieurs angles.~Find arguments from several angles.
+Annoncer un plan et le suivre.~Announce an outline and follow it.
+Réagir à une objection sans réciter.~React to an objection without reciting.
+@task po
+Le texte est court et sert seulement de point de départ. Ne le résumez pas longuement : présentez-le en deux phrases, posez une question, puis donnez votre point de vue avec des exemples.~The text is short and is only a starting point. Don't summarise it at length: introduce it in two sentences, ask a question, then give your point of view with examples.
+@tips po
+Choisissez le sujet qui vous donne des exemples, pas le plus facile à lire.~Choose the topic that gives you examples, not the easiest to read.
+Écrivez l'introduction et la conclusion, le reste en mots-clés.~Write out the introduction and conclusion, and the rest as key words.
+Notez trois questions que l'on pourrait vous poser.~Note three questions you might be asked.
+Regardez les examinateurs et faites des pauses.~Look at the examiners and pause.
+@gram po
+Les questions indirectes : je me demande si, ce que, pourquoi~Indirect questions: je me demande si, ce que, pourquoi
+L'hypothèse : si + imparfait, conditionnel~Hypotheses: si + imperfect, conditional
+La mise en relief : ce qui m'étonne, c'est que…~Emphasis: ce qui m'étonne, c'est que…
+Je ne pense pas que + subjonctif~Je ne pense pas que + subjunctive
+@culture po
+On salue, on attend l'invitation pour s'asseoir et on utilise « vous ».~Greet them, wait to be invited to sit down and use "vous".
+Un examinateur qui vous contredit fait son travail : ce n'est pas un mauvais signe.~An examiner who contradicts you is doing their job: it isn't a bad sign.
+Le silence est plus gênant que l'erreur.~Silence is worse than a mistake.
+@ready po
+Est-ce que je peux présenter un sujet sans lire mes notes ?~Can I present a topic without reading my notes?
+Est-ce que je sais défendre une idée contre une question difficile ?~Can I defend an idea against a difficult question?
+@before po
+S'enregistrer, puis écouter ses hésitations.~Record yourself, then listen for your hesitations.
+Préparer deux exemples de son pays pour les grands thèmes : travail, école, environnement, santé.~Prepare two examples from your country for the big themes: work, school, environment, health.
+Parler à voix haute dix minutes par jour, même seul(e).~Speak aloud for ten minutes a day, even alone.
+Faire un sujet complet avec les trente minutes de préparation.~Do a full topic with the thirty minutes of preparation.
+@day po
+Utilisez toute la préparation, jusqu'à la dernière minute.~Use all of the preparation time, down to the last minute.
+Commencez lentement : la voix se pose en quelques phrases.~Start slowly: your voice settles within a few sentences.
+Terminez par une vraie conclusion, pas par « voilà ».~End with a real conclusion, not with "voilà".

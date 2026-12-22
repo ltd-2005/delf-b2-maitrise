@@ -3,6 +3,7 @@ import { usePack } from "../lib/content";
 import { decks } from "../lib/decks";
 import { CHAPTERS, STEPS } from "../lib/chapters";
 import { cx } from "../lib/motion";
+import { mockName, mocksOf } from "../lib/mocks";
 import { SKILL_NAME, SKILLS } from "../lib/plan";
 import { go as goTo } from "../lib/route";
 import { useOpen } from "../lib/session";
@@ -22,14 +23,15 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
     const h = (id: string, label: string, hint: string, run: () => void, extra = ""): Hit => ({ id, label, hint, run, key: noAccents(`${label} ${hint} ${extra}`) });
     return [
       ...CHAPTERS.map((c) => h(c.slug, `${c.n}. ${c.fr}`, c.en, () => goTo({ p: "chapter", skill: c.skill }))),
-      h("mocks", "5. Épreuves blanches", "Mock exams", () => goTo({ p: "mocks" })), h("review", "Review", "Page", () => goTo({ p: "review" })), h("progress", "Progress and settings", "Page", () => goTo({ p: "progress" })),
+      h("mocks", "5. Épreuves blanches", "Mock exams", () => goTo({ p: "mocks" })), h("review", "Flashcards", "Page", () => goTo({ p: "review" }), "review cards"), h("quiz", "Random quiz", "Page", () => goTo({ p: "quiz" }), "mcq test shuffle"), h("progress", "Progress and settings", "Page", () => goTo({ p: "progress" })),
       ...CHAPTERS.flatMap((c) => STEPS.map((x) => h(`${c.slug}.${x.id}`, `${c.en}: ${x.fr}`, "Chapter", () => goTo({ p: "chapter", skill: c.skill, step: x.id }), x.en))),
       h("cards!", "Review cards", "Now", () => go({ k: "cards" })), h("redo!", "Second chances", "Now", () => go({ k: "redo" }), "mistakes redo"),
       ...pack.units.filter((u) => !u.mock).map((u) => h(u.id, u.en, SKILL_NAME[u.skill], () => go({ k: "unit", id: u.id }), u.title)),
       ...pack.writing.filter((w) => !w.id.startsWith("m")).map((w) => h(w.id, w.en, "Writing", () => go({ k: "write", id: w.id }), w.fr)),
       ...pack.speaking.filter((w) => !w.id.startsWith("m")).map((w) => h(w.id, w.en, "Speaking", () => go({ k: "speak", id: w.id }), w.title)),
-      ...([1, 2] as const).flatMap((n) => SKILLS.map((k) => h(`m${n}${k}`, `Mock exam ${n}, ${SKILL_NAME[k].toLowerCase()}`, "Exam", () => go({ k: "mock", n, part: k })))),
+      ...mocksOf(pack).flatMap((n) => SKILLS.map((k) => h(`m${n}${k}`, `${mockName(n)}, ${SKILL_NAME[k].toLowerCase()}`, "Exam", () => go({ k: "mock", n, part: k })))),
       ...pack.acts.map((a) => h(a.id, a.en, SKILL_NAME[a.skill], () => go({ k: "act", id: a.id }), `${a.fr} ${a.stage}`)),
+      ...pack.extra.sets.map((x) => h(x.id, x.en, "Quick exercise", () => go({ k: "set", id: x.id }), x.fr)),
       ...decks(pack, getState().units).map((d) => h(d.id, d.title, "Cards", () => go({ k: "cards", deck: d.id }), d.sub)),
     ];
   }, [pack, go]);

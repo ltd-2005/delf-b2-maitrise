@@ -3,7 +3,7 @@ import { CHAPTERS, STEPS, chapterOf, type StepId } from "./chapters";
 import type { Open, Skill } from "./types";
 
 export type Route =
-  | { p: "home" } | { p: "mocks" } | { p: "review" } | { p: "progress" }
+  | { p: "home" } | { p: "mocks" } | { p: "review" } | { p: "quiz" } | { p: "progress" }
   | { p: "chapter"; skill: Skill; step?: StepId }
   | { p: "work"; o: Open };
 
@@ -18,6 +18,8 @@ export function toHash(r: Route): string {
   if (o.k === "mock") return `#/mock/${o.n}/${o.part}`;
   if (o.k === "cards") return `#/cards${o.deck ? `/${encodeURIComponent(o.deck)}` : ""}`;
   if (o.k === "redo") return "#/again";
+  if (o.k === "quiz") return "#/quiz/now";
+  if (o.k === "set") return `#/quick/${o.id}`;
   return `#/${KINDS[o.k]}/${o.id}`;
 }
 
@@ -26,8 +28,10 @@ export function parseHash(hash: string): Route {
   try { b = decodeURIComponent(b); } catch { b = ""; }
   const ch = CHAPTERS.find((x) => x.slug === a);
   if (ch) return { p: "chapter", skill: ch.skill, step: STEPS.find((s) => s.id === b)?.id };
+  if (a === "quiz") return b === "now" ? { p: "work", o: { k: "quiz" } } : { p: "quiz" };
+  if (a === "quick" && b) return { p: "work", o: { k: "set", id: b } };
   if (a === "mocks" || a === "review" || a === "progress") return { p: a };
-  if (a === "mock" && (b === "1" || b === "2") && SKILLS.includes(c as Skill)) return { p: "work", o: { k: "mock", n: +b as 1 | 2, part: c as Skill } };
+  if (a === "mock" && /^[1-9]$/.test(b) && SKILLS.includes(c as Skill)) return { p: "work", o: { k: "mock", n: +b, part: c as Skill } };
   if (a === "cards") return { p: "work", o: { k: "cards", deck: b || undefined } };
   if (a === "again") return { p: "work", o: { k: "redo" } };
   for (const [k, name] of Object.entries(KINDS)) if (a === name && b) return { p: "work", o: { k: k as "unit", id: b } };
@@ -39,7 +43,8 @@ export function parentOf(r: Route): Route {
   if (r.p !== "work") return { p: "home" };
   const o = r.o;
   if (o.k === "mock") return { p: "mocks" };
-  if (o.k === "cards" || o.k === "redo") return { p: "review" };
+  if (o.k === "cards") return { p: "review" };
+  if (o.k === "redo" || o.k === "quiz" || o.k === "set") return { p: "quiz" };
   if (o.k === "write" || o.k === "speak") return { p: "chapter", skill: o.k === "write" ? "pe" : "po", step: "practise" };
   return { p: "chapter", skill: o.id.slice(0, 2) as Skill, step: o.k === "act" ? "prepare" : "practise" };
 }

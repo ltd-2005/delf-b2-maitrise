@@ -25,7 +25,7 @@ export function QuestionCard({ q, n, id, value, shown, onPick, onEvidence, hint 
           return (
             <button key={i} type="button" role="radio" aria-checked={on} disabled={shown} onClick={() => onPick(i)} className="opt" data-s={good ? "ok" : bad ? "bad" : on ? "on" : undefined}>
               <span className="l">{good ? <Check /> : bad ? <Cross /> : LETTERS[i]}</span>
-              <span lang="fr" className="min-w-0 pt-[1px]">{o}{q.suf && <span className="text-muted"> {q.suf}</span>}</span>
+              <span lang={q.lang ?? "fr"} className="min-w-0 pt-[1px]">{o}{q.suf && <span className="text-muted"> {q.suf}</span>}</span>
               {(good || bad) && <span className="sr-only">{good ? "Correct answer" : "Your answer, wrong"}</span>}
             </button>
           );
@@ -33,7 +33,7 @@ export function QuestionCard({ q, n, id, value, shown, onPick, onEvidence, hint 
       </div>
       {hint && !shown && q.h && (
         <>
-          <button type="button" aria-expanded={tip} onClick={() => setTip(!tip)} className="textbtn mt-3 text-[.92rem]">{tip ? "Hide the hint" : "Hint from the book"}</button>
+          <button type="button" aria-expanded={tip} onClick={() => setTip(!tip)} className="textbtn mt-3 text-[.92rem]">{tip ? "Hide the hint" : "Give me a hint"}</button>
           <Reveal show={tip}><p lang="fr" className="note mt-2">{q.h}</p></Reveal>
         </>
       )}

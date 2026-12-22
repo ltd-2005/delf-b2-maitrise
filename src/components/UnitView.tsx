@@ -37,7 +37,7 @@ function UnitResults({ u, a, best, tries, onAgain }: { u: Unit; a: (number | nul
   return (
     <Shell>
       <Results parts={[{ u, a }]} score={right} of={of} headline={praise(right / of)}
-        text={right < of ? "The questions you missed come back tomorrow under Review, then a few days later." : "Nothing to come back to here. Keep the words, and move on."}
+        text={right < of ? "The questions you missed come back tomorrow on the Quiz page, then a few days later." : "Nothing to come back to here. Keep the words, and move on."}
         facts={[["Best score", `${best}/${of}`], ["Tries", String(tries)]]}
         actions={<><button type="button" className="btn btn-main" onClick={() => (next ? open({ k: "unit", id: next.id }) : go({ p: "chapter", skill: u.skill, step: "ready" }))}>{next ? `Next: exercise ${next.n}` : "Next: am I ready?"}</button><button type="button" className="btn" onClick={onAgain}>Do it again</button><button type="button" className="btn btn-soft" onClick={() => open(null)}>Back to the chapter</button></>} />
     </Shell>

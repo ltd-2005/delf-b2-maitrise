@@ -4,7 +4,7 @@ import type { State } from "./store";
 export interface Flash { id: string; fr: string; en: string; def?: string; from: string; skill: string }
 export interface Deck { id: string; title: string; sub: string; skill: string; cards: Flash[]; locked?: boolean }
 
-/** Phrase decks from the book, plus one deck of words per exercise. Word decks open up once you've done the exercise. */
+/** Phrase decks and themes, plus one deck of words per exercise. Word decks open up once you've done the exercise. */
 export function decks(pack: Pack, units: State["units"]): Deck[] {
   const phrases = pack.phrases.map((d) => ({
     id: `p:${d.skill}:${d.fr}`, title: d.en, sub: d.fr, skill: d.skill,

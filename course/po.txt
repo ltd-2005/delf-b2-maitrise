@@ -1,0 +1,245 @@
+## speak po101 | La cuisine n'est plus au centre de la maison | The kitchen is no longer the heart of the home
+> Chez les Lambert, à Orvault-le-Haut, le four n'a pas servi depuis le mois de mars. || At the Lamberts', in Orvault-le-Haut, the oven hasn't been used since March.
+> Ce n'est pas un oubli : comme de plus en plus de familles, ils se font livrer presque tous leurs repas. || It isn't an oversight: like more and more families, they have almost all their meals delivered.
+> « Nous rentrons à dix-neuf heures trente, explique la mère. Cuisiner, c'est une heure de moins avec les enfants. » || "We get home at half past seven," the mother explains. "Cooking means one hour less with the children."
+/
+> Pour la sociologue Ariane Vidal, ce choix n'est pas un signe de paresse. || For the sociologist Ariane Vidal, this choice is not a sign of laziness.
+> « On demande aux parents d'être disponibles, efficaces et détendus. Il faut bien que quelque chose disparaisse. » || "We ask parents to be available, efficient and relaxed. Something has to give."
+> Elle s'inquiète pourtant d'une autre perte : en cuisinant ensemble, on apprend à attendre, à rater et à recommencer. || Yet she worries about another loss: by cooking together, you learn to wait, to fail and to start again.
+/
+> Des écoles de la région ont d'ailleurs réagi en ouvrant des ateliers du mercredi. || Schools in the region have in fact reacted by opening Wednesday workshops.
+> Les enfants y préparent une soupe qu'ils rapportent à la maison. || The children make a soup there, which they take home.
+> Chez les Lambert, elle a été servie dans des assiettes, et non dans une boîte en carton. || At the Lamberts', it was served in bowls, and not in a cardboard box.
+> « Il a fallu chercher la louche », avoue le père en riant. || "We had to look for the ladle," the father admits, laughing.
+W la livraison de repas ; gagner du temps ; la transmission ; un savoir-faire ; l'alimentation ; les emballages ; le partage
+B Faut-il s'inquiéter de voir les familles cuisiner de moins en moins ?
+A Pour la livraison : elle libère du temps pour les enfants, le sport ou le repos, dans des journées déjà longues.
+A Pour la livraison : elle permet à des personnes âgées ou malades de rester chez elles.
+A Contre : on perd un savoir-faire qui se transmettait entre les générations.
+A Contre : les emballages et les transports polluent, et ces repas coûtent plus cher.
+A Mon avis : cuisiner deux soirs par semaine en famille suffit à garder l'essentiel. Il ne faut pas en faire une obligation.
+Y Vous dites que l'on perd un savoir-faire. Est-ce vraiment grave ? Nous ne savons plus faire notre pain non plus.
+Y Les hommes cuisinent-ils autant que les femmes dans votre pays ?
+Y L'école doit-elle apprendre aux enfants à cuisiner ?
+Y Qui profite réellement des plateformes de livraison ?
+MODEL A=F4
+A> Le document que j'ai choisi décrit une famille qui ne cuisine presque plus et se fait livrer ses repas. || The document I have chosen describes a family that hardly cooks any more and has its meals delivered.
+A> Il ne s'agit pas d'un cas isolé, et une sociologue y voit la conséquence de nos journées trop remplies. || This is not an isolated case, and a sociologist sees it as the consequence of our overfilled days.
+A> Cela m'amène à me demander s'il faut s'inquiéter de voir les familles cuisiner de moins en moins. || This leads me to wonder whether we should worry about families cooking less and less.
+A> Je présenterai d'abord les raisons de ce changement, puis ce que nous risquons de perdre, et je terminerai par mon opinion. || I will first present the reasons for this change, then what we risk losing, and I will end with my opinion.
+/
+A> Commençons par les raisons. La première, c'est le manque de temps. || Let's begin with the reasons. The first is lack of time.
+A> Quand on rentre à dix-neuf heures trente, préparer un repas signifie passer moins de temps avec ses enfants. || When you get home at half past seven, preparing a meal means spending less time with your children.
+A> À cela s'ajoute la facilité : en trois gestes sur un téléphone, le dîner arrive. || Added to that is convenience: with three taps on a phone, dinner arrives.
+A> Pour une personne âgée ou malade, c'est même une aide précieuse. Mon grand-père, par exemple, peut rester chez lui grâce à ce service. || For an elderly or sick person, it is even a precious help. My grandfather, for example, can stay at home thanks to this service.
+/
+A> Passons maintenant à ce que l'on perd. || Let's now move on to what is lost.
+A> D'abord, un savoir-faire. J'ai appris à cuisiner en regardant ma mère, pas en lisant un livre. || First, a skill. I learnt to cook by watching my mother, not by reading a book.
+A> Si les parents ne cuisinent plus, qui transmettra ces gestes ? || If parents no longer cook, who will pass on these skills?
+A> Ensuite, il y a un coût pour la planète, puisque chaque repas arrive dans plusieurs emballages. || Then there is a cost to the planet, since each meal arrives in several layers of packaging.
+A> Enfin, la cuisine est l'un des rares lieux où une famille fait quelque chose ensemble, sans écran. || Finally, the kitchen is one of the few places where a family does something together, without a screen.
+/
+A> Pour ma part, je ne crois pas qu'il faille culpabiliser les parents. || For my part, I don't think we should make parents feel guilty.
+A> En revanche, il me semble important de garder une habitude, même modeste. || On the other hand, it seems important to me to keep up a habit, even a modest one.
+A> Deux soirs par semaine suffiraient, à condition que tout le monde participe. || Two evenings a week would be enough, provided that everyone takes part.
+/
+A> En somme, la livraison est une solution pratique, mais elle ne remplace pas ce qui se passe autour d'une casserole. || In short, delivery is a practical solution, but it does not replace what happens around a saucepan.
+A> On pourrait d'ailleurs se demander si les entreprises, elles aussi, n'ont pas un rôle à jouer en laissant leurs salariés rentrer plus tôt. || We might also ask whether companies, too, have a part to play by letting their employees go home earlier.
+A> Je vous remercie de votre attention. || Thank you for your attention.
+
+## speak po102 | Un numéro sur la porte des chambres d'hôpital ? Non, un prénom | Not a number on the hospital door, but a first name
+> À la clinique des Tilleuls, les chambres n'ont plus de numéro. || At the Tilleuls clinic, the rooms no longer have numbers.
+> Sur chaque porte, un petit tableau indique le prénom du patient, son métier et une chose qu'il aime. || On each door, a small board shows the patient's first name, job and one thing they like.
+> « Madame Rivière, fleuriste, amatrice de rugby », lit-on au bout du couloir. || "Madame Rivière, florist, rugby fan," reads one at the end of the corridor.
+/
+> L'idée vient d'une infirmière, lassée d'entendre parler de « la hanche du douze ». || The idea came from a nurse who was tired of hearing about "the hip in room twelve".
+> Depuis, assure-t-elle, les médecins restent un peu plus longtemps, car ils ont de quoi commencer une conversation. || Since then, she says, doctors stay a little longer, because they have something to start a conversation with.
+> Les patients interrogés disent se sentir moins seuls. || Patients who were asked say they feel less lonely.
+/
+> Tous n'ont pas accepté. || Not all of them agreed.
+> Un ancien policier a préféré laisser son tableau blanc : « Je suis ici pour guérir, pas pour raconter ma vie. » || A former police officer preferred to leave the board blank: "I'm here to get better, not to tell my life story."
+> La direction respecte ce choix et étudie la question de la vie privée. || The management respects this choice and is looking into the question of privacy.
+> Quant à madame Rivière, elle a reçu une écharpe de son équipe, déposée par un visiteur qu'elle n'avait jamais vu. || As for Madame Rivière, she received a scarf from her team, left by a visitor she had never seen before.
+W les soignants ; la vie privée ; la confidentialité ; l'écoute ; un patient ; le manque de personnel ; la dignité ; guérir
+B Comment rendre l'hôpital plus humain sans porter atteinte à la vie privée des patients ?
+A Pour : un patient considéré comme une personne se sent mieux et ose poser des questions.
+A Pour : une conversation simple ne coûte rien et motive aussi les soignants.
+A Contre : afficher son métier ou ses goûts, c'est donner des informations personnelles à des inconnus.
+A Contre : un tableau ne remplace pas le personnel qui manque.
+A Mon avis : l'idée est bonne si elle reste libre, et si l'hôpital embauche en même temps.
+Y Ce tableau ne risque-t-il pas de créer des différences entre les patients, selon leur métier ?
+Y Un médecin a-t-il le temps d'être un ami ?
+Y Avez-vous déjà vécu une situation où l'on vous traitait comme un numéro ?
+Y La technologie rend-elle les soins plus humains ou moins humains ?
+
+## speak po103 | Ils apprennent un métier manuel après l'université | Learning a trade after university
+> À 31 ans, Solène Carpentier avait un bureau, un bon salaire et l'impression de ne rien fabriquer. || At 31, Solène Carpentier had an office, a good salary and the feeling that she made nothing.
+> Elle est aujourd'hui apprentie chez un menuisier de Tressan, deux fois moins payée et couverte de sciure. || Today she is an apprentice with a carpenter in Tressan, paid half as much and covered in sawdust.
+> « Le soir, je peux montrer ce que j'ai fait. Avant, je montrais des tableaux de chiffres. » || "In the evening I can show what I've made. Before, I used to show tables of figures."
+/
+> Son patron reçoit chaque mois des lettres de diplômés qui veulent changer de voie. || Her boss receives letters every month from graduates who want to change direction.
+> Il en accepte peu. || He accepts few of them.
+> « Ils rêvent du bois, ils découvrent le froid, le bruit et les clients pressés. La moitié abandonne avant l'été. » || "They dream of wood; they discover the cold, the noise and customers in a hurry. Half of them give up before summer."
+/
+> Un professeur de lycée professionnel regrette que l'on admire ces reconversions alors que l'on décourage un adolescent de choisir la même formation. || A vocational school teacher regrets that people admire these career changes while discouraging a teenager from choosing the same training.
+> « À quinze ans, on appelle cela un échec. À trente ans, on appelle cela du courage. » || "At fifteen, they call it a failure. At thirty, they call it courage."
+W la reconversion ; un apprenti ; un diplôme ; un artisan ; le prestige ; un métier manuel ; donner du sens ; l'orientation
+B Pourquoi les métiers manuels sont-ils encore mal considérés, alors qu'ils attirent des diplômés ?
+A Constat : ces métiers donnent un résultat visible et un sentiment d'utilité.
+A Cause : à l'école, la réussite est encore associée aux longues études.
+A Limite : la réalité est dure, et tout le monde ne peut pas accepter une baisse de salaire.
+A Solution : faire découvrir ces métiers à tous les élèves, y compris aux meilleurs.
+A Mon avis : on respectera ces métiers quand ils seront choisis, et non imposés.
+Y Conseilleriez-vous à votre enfant d'arrêter ses études pour devenir menuisier ?
+Y N'est-ce pas un luxe de quitter un bon salaire pour « donner du sens » ?
+Y Dans votre pays, quels métiers sont les plus respectés ? Est-ce mérité ?
+Y Les machines vont-elles faire disparaître les artisans ?
+
+## speak po104 | Le musée où l'on peut toucher | The museum where you can touch
+> « Prière de toucher. » || "Please touch."
+> À l'entrée du petit musée de Castelroc, la pancarte surprend. || At the entrance to the little museum in Castelroc, the sign comes as a surprise.
+> Des copies de statues, de vases et de tissus anciens y sont proposées aux doigts des visiteurs. || Copies of statues, vases and ancient fabrics are offered there to visitors' fingers.
+/
+> Le projet avait d'abord été pensé pour les personnes aveugles. || The project had first been designed for blind people.
+> Il a vite débordé. || It soon spread beyond them.
+> « Les enfants restent deux fois plus longtemps, et les adultes redeviennent des enfants », observe la directrice, Mathilde Ferrer. || "Children stay twice as long, and adults become children again," observes the director, Mathilde Ferrer.
+> Le nombre d'entrées a doublé, ce qui a permis d'engager deux guides. || Admissions have doubled, which has made it possible to hire two guides.
+/
+> Certains conservateurs restent méfiants. || Some curators remain wary.
+> Selon eux, une copie en résine n'apprend rien de l'original, et le public risque de poser la main partout, y compris dans les musées où c'est interdit. || In their view, a resin copy teaches you nothing about the original, and the public may end up putting their hands everywhere, including in museums where it is forbidden.
+> Mathilde Ferrer sourit : « On ne m'a jamais demandé si un livre d'images empêchait d'aimer la peinture. » || Mathilde Ferrer smiles: "Nobody has ever asked me whether a picture book stops people loving painting."
+W une œuvre ; une copie ; l'accessibilité ; un visiteur ; un conservateur ; le patrimoine ; interactif ; attirer un nouveau public
+B Les musées doivent-ils se transformer pour attirer un public plus large ?
+A Pour : toucher rend la visite accessible aux personnes aveugles et vivante pour tous.
+A Pour : un public plus nombreux permet de financer et de protéger les collections.
+A Contre : une copie n'a pas la force de l'original.
+A Contre : si tout devient un jeu, on risque d'oublier le silence et l'attention.
+A Mon avis : il faut réserver des salles à ces expériences, sans changer tout le musée.
+Y Un musée doit-il amuser ou instruire ?
+Y Faut-il rendre tous les musées gratuits ?
+Y Peut-on visiter un musée sur un écran, à votre avis ?
+Y Quel musée de votre pays montreriez-vous à un ami étranger ? Pourquoi ?
+
+## speak po105 | La ville qui a éteint ses publicités | The town that switched off its adverts
+> Depuis un an, les rues de Clairmont-sur-Drève n'ont plus une seule affiche publicitaire. || For the past year, the streets of Clairmont-sur-Drève have not had a single advertising poster.
+> À la place, des poèmes, des photos du quartier et beaucoup de murs vides. || In their place are poems, photos of the neighbourhood and many empty walls.
+> « On me demande souvent ce qu'il manque, s'amuse la maire. C'est bon signe. » || "People often ask me what's missing," the mayor says, amused. "That's a good sign."
+/
+> La mesure a un prix : la ville a perdu deux cent mille euros par an. || The measure has a price: the town has lost two hundred thousand euros a year.
+> Il a fallu renoncer à un feu d'artifice et retarder la rénovation d'un gymnase. || It had to give up a fireworks display and postpone the renovation of a sports hall.
+> Certains commerçants regrettent aussi de ne plus pouvoir annoncer leurs offres. || Some shopkeepers also regret no longer being able to advertise their offers.
+/
+> Les habitants, eux, sont partagés. || The residents themselves are divided.
+> « C'est reposant », dit une retraitée. || "It's restful," says a retired woman.
+> « C'est hypocrite, répond son petit-fils. J'en vois trois cents par jour sur mon téléphone. » || "It's hypocritical," replies her grandson. "I see three hundred a day on my phone."
+> La maire en convient : une ville peut nettoyer ses murs, pas les poches de ses habitants. || The mayor agrees: a town can clean up its walls, not its residents' pockets.
+W une affiche ; la publicité ; l'espace public ; un annonceur ; consommer ; une recette ; influencer ; interdire
+B Faut-il limiter la publicité dans l'espace public ?
+A Pour : on ne choisit pas de regarder une affiche dans la rue, elle s'impose à tous.
+A Pour : moins de publicité, c'est moins d'envies inutiles et une ville plus belle.
+A Contre : la publicité finance des services, comme les abribus ou les fêtes.
+A Contre : la mesure a peu d'effet si la publicité continue sur les téléphones.
+A Mon avis : il faut d'abord protéger les enfants, autour des écoles et sur leurs écrans.
+Y Une publicité peut-elle être une œuvre d'art ?
+Y Avez-vous déjà acheté quelque chose dont vous n'aviez pas besoin ? À cause de quoi ?
+Y Qui doit décider : la ville, l'État ou les habitants ?
+Y Faut-il interdire la publicité destinée aux enfants ?
+
+## speak m3a | Le village qui refuse les touristes le lundi | The village that turns tourists away on Mondays | mock=3
+> À Roquefeuille, le lundi, les visiteurs trouvent une barrière et un sourire. || In Roquefeuille on Mondays, visitors find a barrier and a smile.
+> « Revenez demain », répète Lucien, un retraité volontaire. || "Come back tomorrow," repeats Lucien, a retired volunteer.
+> Ce village de trois cents habitants, perché sur sa falaise, reçoit jusqu'à quatre mille personnes par jour en été. || This village of three hundred people, perched on its cliff, receives up to four thousand people a day in summer.
+/
+> Les habitants ont voté cette pause à une voix près. || The residents voted for this break by a single vote.
+> Depuis, ils font leurs courses, déjeunent dans la rue et jouent aux boules sur la place. || Since then, they do their shopping, have lunch in the street and play boules in the square.
+> « Le lundi, j'habite ici. Les autres jours, je travaille dans un décor », résume une institutrice. || "On Mondays I live here. The other days, I work on a film set," a teacher sums up.
+/
+> Les restaurateurs, qui vivent de ces visiteurs, ont perdu une journée de recettes. || The restaurant owners, who live off these visitors, have lost a day's takings.
+> L'un d'eux a menacé de partir, puis il a découvert les joies d'un jour de repos. || One of them threatened to leave, then discovered the joys of a day off.
+> D'autres villages observent l'expérience de près, tandis que des juristes se demandent si l'on a le droit de fermer une rue à ceux qui n'y habitent pas. || Other villages are watching the experiment closely, while lawyers wonder whether you have the right to close a street to those who don't live there.
+W le surtourisme ; un habitant ; une recette ; préserver ; limiter ; un lieu public ; la qualité de vie
+B Peut-on protéger la vie des habitants sans renoncer aux bénéfices du tourisme ?
+A Pour la mesure : les habitants retrouvent une vie normale et ont envie de rester.
+A Pour la mesure : un lieu moins usé reste beau plus longtemps.
+A Contre : la rue appartient à tout le monde, et fermer un village crée un précédent.
+A Contre : les commerçants perdent de l'argent, et les visiteurs viennent plus nombreux les autres jours.
+A Mon avis : il vaudrait mieux limiter le nombre d'entrées chaque jour, avec une réservation gratuite.
+Y Cette solution ne déplace-t-elle pas simplement le problème vers les autres villages ?
+Y Faut-il faire payer l'entrée de certains lieux naturels ?
+Y Votre région souffre-t-elle du tourisme ou en manque-t-elle ?
+Y Voyager est-il devenu un droit ?
+
+## speak m3b | Peut-on apprendre une langue avec une machine ? | Can you learn a language with a machine? | mock=3
+> Tous les soirs, Joël, 62 ans, se dispute en italien avec son téléphone. || Every evening, Joël, 62, argues in Italian with his phone.
+> « Il ne se fâche jamais, c'est un peu vexant », plaisante cet ancien facteur, qui apprend la langue de ses grands-parents avec un professeur virtuel. || "It never gets angry, which is a bit hurtful," jokes this former postman, who is learning his grandparents' language with a virtual teacher.
+/
+> Ces programmes corrigent la prononciation, inventent des dialogues et sont disponibles à trois heures du matin. || These programs correct pronunciation, make up dialogues and are available at three in the morning.
+> Pour les personnes timides, ils ont un avantage immense : on peut se tromper sans rougir. || For shy people, they have a huge advantage: you can make mistakes without blushing.
+/
+> Bianca Morelli, qui enseigne l'italien depuis vingt ans, ne les considère pas comme des ennemis. || Bianca Morelli, who has taught Italian for twenty years, doesn't see them as enemies.
+> « Mes élèves arrivent mieux préparés. Mais une langue, c'est aussi une main qui bouge, un silence, une blague que l'on ne comprend pas. » || "My pupils arrive better prepared. But a language is also a hand that moves, a silence, a joke you don't understand."
+/
+> Joël en a fait l'expérience à Bologne, en juillet. || Joël found this out in Bologna in July.
+> Ses phrases étaient parfaites ; il n'a rien compris aux réponses. || His sentences were perfect; he understood none of the answers.
+> Il s'est donc inscrit au cours de madame Morelli, sans supprimer l'application. || So he signed up for Madame Morelli's class, without deleting the app.
+W une application ; la prononciation ; se tromper ; la timidité ; un enseignant ; la culture ; la motivation ; à distance
+B Les outils numériques peuvent-ils remplacer un professeur de langue ?
+A Pour : ils sont disponibles à toute heure, peu chers et patients.
+A Pour : ils permettent aux timides de parler sans avoir peur du jugement.
+A Contre : ils n'enseignent ni les gestes, ni l'humour, ni l'imprévu d'une vraie conversation.
+A Contre : seul face à un écran, on abandonne plus facilement.
+A Mon avis : l'outil prépare, le professeur et les rencontres font vivre la langue.
+Y Comment avez-vous appris le français ? Une machine aurait-elle pu vous aider davantage ?
+Y Apprendre une langue sera-t-il encore utile si tout est traduit instantanément ?
+Y Un professeur doit-il accepter que ses élèves utilisent ces outils en classe ?
+Y Qu'est-ce qu'une langue nous apprend, en dehors des mots ?
+
+## speak m4a | Trois générations sous le même toit | Three generations under one roof | mock=4
+> Au numéro 9 de la rue des Ormes, la boîte aux lettres porte un seul nom, mais sept paires de chaussures attendent dans l'entrée. || At number 9, rue des Ormes, the letterbox bears a single name, but seven pairs of shoes wait in the hall.
+> Quatre adultes, deux enfants et une arrière-grand-mère y vivent depuis trois ans. || Four adults, two children and a great-grandmother have been living there for three years.
+/
+> « Au départ, c'était une question d'argent, reconnaît Pauline Mercadier, 36 ans. À quatre, nous avons pu acheter une maison. Seuls, jamais. » || "At first it was a question of money," admits Pauline Mercadier, 36. "With four of us, we were able to buy a house. Alone, never."
+> Les grands-parents vont chercher les enfants à l'école, et les plus jeunes s'occupent du jardin et des ordinateurs. || The grandparents pick the children up from school, and the younger ones look after the garden and the computers.
+/
+> L'organisation n'a rien de naturel. || There is nothing natural about the arrangement.
+> Une réunion a lieu chaque dimanche, et une règle est affichée dans la cuisine : on frappe avant d'entrer. || A meeting takes place every Sunday, and one rule is posted in the kitchen: knock before you enter.
+> « Le plus difficile, c'est l'éducation, confie Pauline. Ma mère dit oui quand je dis non. » || "The hardest thing is bringing up the children," Pauline confides. "My mother says yes when I say no."
+/
+> Les notaires conseillent de tout écrire, y compris ce qui se passera en cas de séparation. || Solicitors advise putting everything in writing, including what will happen in the event of a separation.
+> L'arrière-grand-mère, elle, trouve tout cela bien compliqué : « De mon temps, cela s'appelait une famille. » || The great-grandmother finds it all very complicated: "In my day, that was called a family."
+W cohabiter ; une génération ; l'entraide ; l'intimité ; le logement ; un conflit ; élever un enfant ; partager les frais
+B Vivre à plusieurs générations est-il une solution d'avenir ou un retour en arrière ?
+A Pour : on partage les frais, ce qui rend le logement accessible.
+A Pour : les enfants et les personnes âgées ne sont jamais seuls.
+A Contre : l'intimité est réduite, et les conflits d'éducation sont fréquents.
+A Contre : en cas de séparation ou de vente, la situation devient compliquée.
+A Mon avis : c'est une bonne solution si chacun garde un espace à soi et si les règles sont écrites.
+Y Accepteriez-vous de vivre avec vos parents, ou avec ceux de votre conjoint ?
+Y Dans votre pays, est-ce une habitude ou une exception ?
+Y L'État devrait-il encourager ce type de logement ?
+Y Les jeunes peuvent-ils devenir indépendants s'ils restent chez leurs parents ?
+
+## speak m4b | Le stade où l'on ne compte pas les buts | The pitch where nobody counts the goals | mock=4
+> Samedi matin, terrain de Briançonnet. || Saturday morning, Briançonnet pitch.
+> Une équipe d'enfants de neuf ans marque, tout le monde crie, et le tableau d'affichage reste éteint. || A team of nine-year-olds scores, everyone shouts, and the scoreboard stays off.
+> Ici, on ne compte pas. || Here, nobody keeps score.
+/
+> Le club a supprimé les résultats et les classements pour les moins de douze ans. || The club has done away with results and league tables for under-twelves.
+> « Un gamin pleurait dans les vestiaires parce que son père ne lui parlait plus après une défaite, raconte l'entraîneuse, Fatou Dembélé. Cela nous a suffi. » || "A kid was crying in the changing room because his father wouldn't speak to him after a defeat," says the coach, Fatou Dembélé. "That was enough for us."
+/
+> Depuis, les abandons ont diminué, et des enfants moins doués osent rester. || Since then, fewer children have dropped out, and less gifted ones dare to stay.
+> Plusieurs parents ont en revanche changé de club. || Several parents, on the other hand, have changed clubs.
+> « Perdre, cela s'apprend. Si on le cache aux enfants, la vie s'en chargera », estime l'un d'eux. || "Losing is something you learn. If you hide it from children, life will take care of it," one of them believes.
+/
+> À la fin du match, un petit gardien s'approche de l'entraîneuse et lui glisse à l'oreille : « Cinq à trois. Mais je ne dirai rien. » || At the end of the match, a little goalkeeper goes up to the coach and whispers in her ear: "Five–three. But I won't say anything."
+W la compétition ; une défaite ; un classement ; la confiance en soi ; un entraîneur ; la pression ; le plaisir de jouer ; abandonner
+B La compétition est-elle nécessaire à l'éducation des enfants ?
+A Pour la compétition : elle apprend l'effort, le respect des règles et la défaite.
+A Pour la compétition : les enfants comptent les points de toute façon, c'est un jeu.
+A Contre : la pression des parents enlève le plaisir et pousse à l'abandon.
+A Contre : à neuf ans, on progresse à des rythmes différents, un classement décourage.
+A Mon avis : on peut garder le score, mais supprimer les classements et former les parents.
+Y Avez-vous fait du sport en compétition ? Qu'en avez-vous retenu ?
+Y Faut-il aussi supprimer les classements à l'école ?
+Y Les parents devraient-ils avoir le droit d'assister aux entraînements ?
+Y Le sport professionnel donne-t-il un bon exemple aux enfants ?

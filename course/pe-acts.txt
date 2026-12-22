@@ -1,0 +1,143 @@
+## act pea101 | Comprendre la consigne | Trouver les quatre informations clés | Find the four key facts
+D Sujet | Sujet d'entraînement
+> Vous habitez en France. La mairie veut supprimer le marché du dimanche pour créer un parking. || You live in France. The town hall wants to scrap the Sunday market to make a car park.
+> Au nom des habitants du quartier, vous écrivez au maire pour vous opposer à ce projet. || On behalf of the neighbourhood residents, you write to the mayor to oppose this project.
+> Vous présentez l'importance du marché et vous proposez une autre solution. (250 mots minimum) || You explain why the market matters and suggest another solution. (250 words minimum)
+?match Répondez aux quatre questions.
+Qui écrit ? => Un habitant qui représente ses voisins
+À qui ? => Au maire
+Quel type de texte ? => Une lettre formelle
+Dans quel but ? => S'opposer et proposer autre chose
+E Spend two minutes on these four questions before you write. They decide the tone, the layout and the outline. | Prenez deux minutes pour ces quatre questions. Elles décident du ton, de la présentation et du plan.
+?many Que faut-il absolument trouver dans cette lettre ?
++ Une formule d'appel comme « Monsieur le Maire, »
++ L'importance du marché pour le quartier
++ Une solution de remplacement
+- L'histoire complète de la ville
+- Un ton familier pour paraître sincère
+E The task names two jobs: show the market's importance and offer another solution. If one is missing, you lose points. | La consigne demande deux choses : l'importance du marché et une autre solution. S'il en manque une, vous perdez des points.
+
+## act pea102 | Comprendre la consigne | Lettre, article ou forum ? | Letter, article or forum?
+?match Associez chaque début au bon type de texte.
+Madame la Directrice, je me permets de vous écrire au sujet… => Lettre formelle
+Nos écrans sont-ils devenus nos patrons ? Enquête sur une habitude envahissante. => Article
+Bonjour à tous, je réagis au message de Léo, avec lequel je ne suis pas d'accord. => Message de forum
+Chère Hélène, tu me demandes mon avis sur ton projet de départ… => Lettre amicale
+E An article has a title and an opening that hooks the reader. A letter has a greeting. A forum post reacts to somebody. | Un article a un titre et une accroche, une lettre a une formule d'appel, un message de forum réagit à quelqu'un.
+?one Dans une lettre à un maire, comment terminez-vous ?
++ Je vous prie d'agréer, Monsieur le Maire, l'expression de mes salutations distinguées.
+- Bien à toi et à très vite !
+- Voilà, c'est tout ce que j'avais à dire.
+E Learn one closing formula by heart, with the right title inside it. | Apprenez une formule finale par cœur, avec le bon titre à l'intérieur.
+
+## act pea103 | Présenter les faits | Introduire le problème | Introduce the issue
+?order Remettez cette introduction dans l'ordre.
+1. Monsieur le Maire,
+2. Nous avons appris par la presse que le marché du dimanche serait bientôt supprimé.
+3. Cette nouvelle a provoqué une vive inquiétude dans notre quartier.
+4. C'est pourquoi je vous écris aujourd'hui au nom de quarante familles.
+5. Je voudrais vous rappeler ce que ce marché représente, puis vous soumettre une autre idée.
+E Facts, reaction, reason for writing, outline. Four sentences are enough. | Les faits, la réaction, la raison de la lettre, le plan. Quatre phrases suffisent.
+?cloze Complétez avec le bon verbe.
+?bank
+: Depuis quelques mois, on [[constate]] une baisse du nombre de clients. Ce phénomène [[s'explique]] par l'ouverture d'un centre commercial. Il [[touche]] surtout les petits commerçants, dont certains [[envisagent]] de fermer.
+E "S'expliquer par" gives a cause. "Envisager de" + infinitive means to consider doing. | « S'expliquer par » donne la cause. « Envisager de » + infinitif = penser à faire.
+
+## act pea104 | Présenter les faits | Transformer un verbe en nom | Turn a verb into a noun
+?match Trouvez le nom qui correspond.
+augmenter => l'augmentation
+supprimer => la suppression
+embaucher => l'embauche
+apprendre => l'apprentissage
+réussir => la réussite
+rejeter => le rejet
+E Nouns let you pack information into one sentence, which is typical of B2 writing. | Les noms permettent de condenser l'information : c'est typique du niveau B2.
+?open Transformez en commençant par un nom : « On a fermé la piscine. Les familles sont déçues. »
+M La fermeture de la piscine a déçu les familles.
+E Verb "fermer", noun "la fermeture". Two short sentences become one stronger one. | « Fermer » donne « la fermeture ». Deux phrases courtes deviennent une phrase plus forte.
+?open Même exercice : « Les prix ont baissé. Cela a attiré de nouveaux clients. »
+M La baisse des prix a attiré de nouveaux clients.
+E "Baisser" gives "la baisse", not "le baissement". | « Baisser » donne « la baisse ».
+
+## act pea105 | Défendre son point de vue | Construire un argument complet | Build a complete argument
+?order Remettez ce paragraphe dans l'ordre.
+1. Tout d'abord, le marché joue un rôle social essentiel.
+2. En effet, pour beaucoup de personnes âgées, c'est la seule sortie de la semaine.
+3. Ma voisine, qui a 84 ans, y retrouve ses amies chaque dimanche.
+4. Si le marché disparaissait, elle resterait seule chez elle.
+E Idea, explanation, example, consequence. Two or three paragraphs built this way make a good text. | Idée, explication, exemple, conséquence. Deux ou trois paragraphes ainsi construits font un bon texte.
+?open Ajoutez un exemple à cet argument : « Les transports gratuits réduisent la pollution. En effet, davantage de gens laissent leur voiture au garage. »
+M Dans ma ville, par exemple, trois de mes collègues ont abandonné leur voiture dès que le bus est devenu gratuit.
+E An invented but believable example is fine in the exam. Never invent a precise statistic or a source. | Un exemple inventé mais crédible est accepté. N'inventez pas de statistique ni de source.
+
+## act pea106 | Défendre son point de vue | Nuancer et concéder | Add nuance and concede
+?cloze Complétez avec le bon mot.
+?bank
+: [[Certes]], un parking faciliterait la vie des automobilistes. [[Cependant]], il resterait vide la nuit. [[Bien que]] ce projet soit moderne, il ne répond pas aux besoins des habitants. [[Même si]] le marché fait du bruit, il anime le quartier. [[Malgré]] ses défauts, nous y sommes attachés.
+E "Bien que" + subjunctive, "même si" + indicative, "malgré" + noun. | « Bien que » + subjonctif, « même si » + indicatif, « malgré » + nom.
+?open Reliez les deux phrases avec « bien que » : « Ce logement est petit. Il est très agréable. »
+M Bien que ce logement soit petit, il est très agréable.
+E "Est" becomes "soit". This one structure shows the examiner a B2 skill. | « Est » devient « soit ». Cette structure montre une compétence de niveau B2.
+?open Reliez les deux phrases avec « malgré » : « Il pleuvait. Le public était nombreux. »
+M Malgré la pluie, le public était nombreux.
+E After "malgré" you need a noun: "la pluie". "Malgré que" is best avoided in the exam. | Après « malgré », il faut un nom. Évitez « malgré que » à l'examen.
+
+## act pea107 | Défendre son point de vue | Choisir entre indicatif et subjonctif | Choose the indicative or the subjunctive
+?cloze Mettez les verbes à la bonne forme.
+: Je pense que cette idée [[est]] (être) bonne. Je ne pense pas qu'elle [[soit]] (être) réaliste. Il faut que la mairie [[prenne]] (prendre) une décision. Il est certain que les habitants [[veulent]] (vouloir) participer. Nous regrettons que personne ne nous [[ait]] (avoir) consultés.
+E Certainty takes the indicative. Doubt, necessity and feelings take the subjunctive. | La certitude demande l'indicatif. Le doute, la nécessité et le sentiment demandent le subjonctif.
+?many Après quelles expressions utilise-t-on le subjonctif ?
++ Il est essentiel que
++ Je doute que
++ Pour que
+- J'espère que
+- Il est évident que
+E "Espérer que" is the classic trap: it takes the indicative, often the future. | « Espérer que » est le piège classique : il est suivi de l'indicatif, souvent du futur.
+
+## act pea108 | Défendre son point de vue | Proposer et demander poliment | Suggest and ask politely
+?match Associez la phrase directe à sa version polie.
+Vous devez changer les horaires. => Il serait souhaitable de modifier les horaires.
+Je veux un rendez-vous. => Je souhaiterais obtenir un rendez-vous.
+Répondez-moi vite. => Je vous serais reconnaissant de bien vouloir me répondre rapidement.
+Votre idée est mauvaise. => Votre proposition me semble discutable.
+E The conditional and impersonal phrases ("il serait souhaitable") soften a request. | Le conditionnel et les tournures impersonnelles adoucissent la demande.
+?cloze Mettez les verbes au conditionnel présent.
+: Nous [[aimerions]] (aimer) vous proposer une solution. Le parking [[pourrait]] (pouvoir) être construit près de la gare. Les habitants [[seraient]] (être) prêts à vous aider. Cela [[permettrait]] (permettre) de conserver le marché.
+E Future stem plus the imperfect endings: pourr- + ait, ser- + aient. | Radical du futur + terminaisons de l'imparfait : pourr- + ait, ser- + aient.
+
+## act pea109 | Écrire un texte cohérent | Relier ses idées | Link your ideas
+?match Que permet d'exprimer chaque mot ?
+par conséquent => Une conséquence
+en revanche => Une opposition
+d'autant plus que => Une raison supplémentaire
+à condition que => Une condition
+afin de => Un but
+E Aim for six to eight different connectors in 250 words. More makes the text heavy. | Visez six à huit connecteurs différents pour 250 mots. Au-delà, le texte devient lourd.
+?cloze Complétez cette partie de lettre.
+?bank
+: Le marché attire des visiteurs ; [[par conséquent]], il profite à tous les commerces. Le parking, [[en revanche]], n'aiderait que les automobilistes. Il est inutile, [[d'autant plus que]] la gare possède déjà trois cents places. Nous sommes prêts à changer nos horaires [[à condition que]] le marché soit conservé.
+E "À condition que" + subjunctive ("soit"). "D'autant plus que" adds the reason that settles it. | « À condition que » + subjonctif (« soit »). « D'autant plus que » ajoute la raison décisive.
+
+## act pea110 | Écrire un texte cohérent | Éviter les répétitions | Avoid repetition
+?cloze Remplacez les mots entre parenthèses par un pronom.
+: J'ai lu votre article et je voudrais [[y]] (à votre article) répondre. Les habitants aiment ce parc ; ils [[en]] (de ce parc) parlent souvent. Ces arbres, la ville [[les]] (ces arbres) a plantés il y a un siècle. Quant aux enfants, il faut [[leur]] (aux enfants) laisser un espace.
+E "Y" replaces "à + thing", "en" replaces "de + thing", "leur" replaces "à + people". | « Y » remplace « à + chose », « en » remplace « de + chose », « leur » remplace « à + personnes ».
+?match Trouvez une autre façon de dire.
+les gens => les habitants, les citoyens
+beaucoup de => de nombreux, un grand nombre de
+un problème => une difficulté, un obstacle
+dire => affirmer, souligner
+important => essentiel, considérable
+E Keep these five pairs ready. They replace the words that come back most in exam texts. | Gardez ces cinq paires en tête : elles remplacent les mots les plus répétés.
+
+## act pea111 | Écrire un texte cohérent | Se relire en cinq minutes | Proofread in five minutes
+?cloze Corrigez le mot entre parenthèses.
+: Les mesures que la ville a [[prises]] (pris) sont insuffisantes. Les associations sont [[prêtes]] (prêt) à agir. Beaucoup de familles [[ont]] (a) signé notre lettre. Il faut que vous nous [[receviez]] (recevez). Nous avons décidé de vous [[écrire]] (écrit).
+E Check in this order: subject and verb, adjectives, past participles, subjunctive after "il faut que", infinitive after "de" and "à". | Vérifiez dans cet ordre : sujet et verbe, adjectifs, participes passés, subjonctif, infinitif après « de » et « à ».
+?many Que vérifiez-vous à la fin de l'épreuve ?
++ Les accords des verbes et des adjectifs
++ La présence de toutes les parties demandées
++ Le nombre de mots
+- La beauté de l'écriture
+- L'opinion, qu'il faut changer si elle déplaît
+E Keep five minutes for this. The examiner marks how you argue, not what you believe. | Gardez cinq minutes. L'examinateur note votre façon d'argumenter, pas votre opinion.

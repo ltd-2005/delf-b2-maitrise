@@ -1,0 +1,485 @@
+## unit co101 | Une bibliothèque d'outils | A library of tools
+L Une émission de radio locale. Une journaliste reçoit le fondateur d'une association.
+G une perceuse | une machine pour faire des trous dans un mur | drill
+G l'adhésion | le fait de devenir membre | membership
+G une caution | une somme rendue si l'objet revient en bon état | deposit
+G dépanner | aider quelqu'un qui a un problème | to help out
+V: A=F2 B=M1
+A> Bonjour à tous. Aujourd'hui, je reçois Fabien Courtois, qui a ouvert à Saint-Aubin une bibliothèque un peu particulière. || Hello everyone. Today my guest is Fabien Courtois, who has opened a rather unusual library in Saint-Aubin.
+A> Fabien, chez vous, on n'emprunte pas de livres. || Fabien, at your place people don't borrow books.
+B 1> Non, on emprunte des outils : des perceuses, des échelles, une machine à coudre, et même une tente pour quarante personnes. || No, they borrow tools: drills, ladders, a sewing machine, and even a tent for forty people.
+A> Comment l'idée vous est-elle venue ? || How did the idea come to you?
+B 2> Très bêtement. J'avais une étagère à fixer, j'ai acheté une perceuse, je m'en suis servi dix minutes, et elle a dormi six ans dans un placard. || In a very silly way. I had a shelf to put up, I bought a drill, I used it for ten minutes, and it slept in a cupboard for six years.
+B 2> Un jour, mon voisin m'a dit qu'il venait d'acheter la même. Je me suis senti ridicule. || One day my neighbour told me he had just bought the same one. I felt ridiculous.
+A> Et les habitants vous ont suivi tout de suite ? || And did the residents follow you straight away?
+B 3> Pour donner, oui ! En un mois, on avait trois cents objets. Pour emprunter, c'était une autre histoire. || To give, yes! In a month we had three hundred objects. To borrow, that was another story.
+B 3> Les gens n'osaient pas. Ils avaient peur de casser quelque chose ou de passer pour des pauvres. || People didn't dare. They were afraid of breaking something or of looking poor.
+A> Qu'est-ce qui a débloqué la situation ? || What unblocked the situation?
+B 4> Les ateliers du samedi. On a commencé à montrer comment utiliser les machines. || The Saturday workshops. We started showing people how to use the machines.
+B 4> Quand vous avez percé votre premier trou devant dix personnes, vous n'avez plus honte de demander la perceuse. || Once you've drilled your first hole in front of ten people, you're no longer ashamed to ask for the drill.
+A> Combien cela coûte-t-il ? || How much does it cost?
+B 5> Chacun paie selon ses revenus, entre cinq et quarante euros par an. On a supprimé la caution au bout de trois mois. || Everyone pays according to their income, between five and forty euros a year. We got rid of the deposit after three months.
+A> Ce n'est pas risqué ? || Isn't that risky?
+B 5> On nous l'avait prédit. Résultat : quatre objets perdus en deux ans, dont un que j'ai retrouvé dans ma propre voiture. || That's what people predicted. The result: four objects lost in two years, including one I found in my own car.
+A> Les commerçants, eux, doivent être moins contents. || The shopkeepers must be less happy.
+B 6> Je le craignais aussi. En fait, le magasin de bricolage nous envoie des clients, et nous lui en envoyons. || I was afraid of that too. In fact, the DIY shop sends us customers, and we send it some.
+B 6> Quelqu'un qui emprunte une perceuse achète des vis, du bois, de la peinture. Avant, il n'achetait rien du tout. || Someone who borrows a drill buys screws, wood, paint. Before, they bought nothing at all.
+A> Et maintenant, quels sont vos projets ? On parle d'une application. || So what are your plans now? There's talk of an app.
+B 7> On nous l'a proposée, gratuitement en plus. J'ai dit non. || We were offered one, for free as well. I said no.
+B 7> Avec une application, on réserve, on passe, on repart. Moi, je veux que les gens restent boire un café. L'outil, au fond, c'est un prétexte. || With an app, you book, you stop by, you leave. I want people to stay for a coffee. Deep down, the tool is an excuse.
+A> Merci, Fabien. La bibliothèque d'outils est ouverte le mercredi et le samedi. || Thank you, Fabien. The tool library is open on Wednesdays and Saturdays.
+Q À la bibliothèque de Fabien, on peut emprunter…
++ du matériel pour bricoler ou organiser une fête.
+- des livres sur le bricolage.
+- des machines réservées aux professionnels.
+E Drills and ladders for DIY, and a tent for forty people for events. | Des perceuses et des échelles pour bricoler, une tente pour quarante personnes pour une fête.
+Q Qu'est-ce qui a donné cette idée à Fabien ?
++ Un achat qui lui a paru inutile.
+- La demande d'un voisin en difficulté.
+- La lecture d'un article.
+E Ten minutes of use, six years in a cupboard. The neighbour had bought a drill too; he did not ask for help. | Dix minutes d'utilisation, six ans dans un placard. Le voisin n'a rien demandé.
+Q Au début, les habitants…
++ étaient gênés d'emprunter.
+- refusaient de donner leurs outils.
+- cassaient souvent le matériel.
+E "Les gens n'osaient pas": they were afraid of breaking things, but they had not broken any. | « Les gens n'osaient pas ». Ils avaient peur de casser, mais ils ne cassaient pas.
+Q Les ateliers du samedi ont permis…
++ de donner confiance aux participants.
+- de réparer les outils abîmés.
+- de gagner de l'argent.
+E Once you have drilled in public, "vous n'avez plus honte". | Après l'atelier, « vous n'avez plus honte de demander ».
+Q La suppression de la caution a…
++ eu très peu de conséquences.
+- entraîné de nombreux vols.
+- obligé l'association à augmenter ses prix.
+E Four objects lost in two years, and one of them was in his own car. | Quatre objets perdus en deux ans : c'est très peu.
+Q Quelle est la relation avec le magasin de bricolage ?
++ Chacun profite de l'activité de l'autre.
+- Le magasin se plaint de la concurrence.
+- Le magasin offre les outils.
+E Each sends customers to the other. Fabien feared competition ("je le craignais"), but it did not happen. | Ils s'envoient des clients. Fabien craignait la concurrence, mais elle n'a pas eu lieu.
+Q Pourquoi Fabien a-t-il refusé l'application ?
++ Elle réduirait les échanges entre les gens.
+- Elle coûterait trop cher.
+- Elle serait trop difficile à utiliser.
+E He wants people to stay for a coffee. The app was free. | Il veut que « les gens restent boire un café ». L'application était gratuite.
+
+## unit co102 | Les vendredis sans réunion | Meeting-free Fridays
+L Une émission sur le travail. Une journaliste interroge une directrice d'entreprise.
+G une réunion | un rendez-vous de travail à plusieurs | meeting
+G un compte rendu | un texte qui résume une réunion | minutes, summary
+G tenir bon | ne pas céder | to hold firm
+G un effet pervers | une conséquence négative et inattendue | unintended side effect
+V: A=M3 B=F4
+A> Nathalie Bricourt, vous dirigez une entreprise de soixante personnes qui fabrique des jeux de société. Depuis un an, plus aucune réunion le vendredi. Pourquoi ? || Nathalie Bricourt, you run a company of sixty people that makes board games. For a year now, there have been no more meetings on Fridays. Why?
+B 1> Parce qu'une stagiaire m'a posé une question. Elle m'a demandé : « Madame, quand est-ce que vous travaillez ? » || Because an intern asked me a question. She asked: "Madam, when do you actually work?"
+B 1> J'ai ri, puis j'ai regardé mon agenda. Trente et une heures de réunion dans la semaine. || I laughed, then I looked at my diary. Thirty-one hours of meetings in the week.
+A> Vous auriez pu simplement en supprimer quelques-unes. || You could simply have cut a few.
+B 2> On a essayé, plusieurs fois. Chacun était d'accord pour supprimer les réunions des autres, jamais les siennes. || We tried, several times. Everyone agreed to cut other people's meetings, never their own.
+B 2> Une règle simple, la même pour tout le monde, c'est moins intelligent, mais ça marche. || One simple rule, the same for everyone, is less clever, but it works.
+A> Les premières semaines ont été faciles ? || Were the first weeks easy?
+B 3> Catastrophiques ! Les gens ont déplacé les réunions du vendredi au jeudi. Le jeudi est devenu un enfer. || Disastrous! People moved Friday's meetings to Thursday. Thursday became hell.
+B 3> C'est l'effet pervers classique. Il a fallu ajouter une deuxième règle : pas plus de deux réunions par jour. || That's the classic side effect. We had to add a second rule: no more than two meetings a day.
+A> Et que font vos salariés le vendredi ? || And what do your employees do on Fridays?
+B 4> Je ne sais pas toujours, et j'ai appris à ne pas demander. Les créatifs dessinent, la comptable ferme sa porte. || I don't always know, and I've learnt not to ask. The designers draw, the accountant shuts her door.
+B 4> Pour quelqu'un comme moi, qui aime tout contrôler, ça a été le plus difficile. || For someone like me, who likes to control everything, that was the hardest part.
+A> Vous avez mesuré des résultats ? || Have you measured any results?
+B 5> On sort nos jeux plus vite, c'est vrai. Mais nous avons aussi recruté deux personnes cette année, alors je me méfie des conclusions rapides. || We release our games faster, that's true. But we also hired two people this year, so I'm wary of quick conclusions.
+B 5> Ce que je peux dire, c'est que les gens partent plus tôt le vendredi, et avec le sourire. || What I can say is that people leave earlier on Fridays, and with a smile.
+A> Tout le monde est convaincu ? || Is everyone convinced?
+B 6> Non. Les nouveaux, surtout, se sentent un peu seuls ce jour-là. Quand on ne connaît personne, une réunion, c'est aussi une façon d'exister. || No. The newcomers especially feel a bit alone that day. When you don't know anyone, a meeting is also a way to exist.
+B 6> On a donc créé un petit déjeuner, le vendredi à neuf heures. Interdiction de parler du travail. || So we set up a breakfast, on Fridays at nine. Talking about work is forbidden.
+A> Un conseil pour ceux qui voudraient vous imiter ? || Any advice for those who'd like to copy you?
+B 7> Commencez par le patron. Le premier vendredi, un gros client voulait me voir. J'ai proposé lundi. || Start with the boss. On the first Friday, a big client wanted to see me. I suggested Monday.
+B 7> Si j'avais dit oui, la règle était morte à dix heures du matin. || If I'd said yes, the rule would have been dead by ten in the morning.
+Q Qu'est-ce qui a poussé Nathalie Bricourt à agir ?
++ La remarque d'une jeune collègue.
+- La plainte d'un client.
+- La lecture d'une étude.
+E An intern asked when she actually worked. | Une stagiaire lui a demandé : « Quand est-ce que vous travaillez ? »
+Q Pourquoi a-t-elle choisi une règle pour tous ?
++ Personne ne voulait renoncer à ses propres réunions.
+- Les salariés l'avaient demandée.
+- La loi l'obligeait à le faire.
+E Everyone wanted to cut other people's meetings, "jamais les siennes". | Chacun voulait supprimer « les réunions des autres, jamais les siennes ».
+Q Au début, la nouvelle règle a…
++ déplacé le problème.
+- été acceptée sans difficulté.
+- fait baisser les ventes.
+E Friday's meetings all moved to Thursday. | Les réunions du vendredi sont passées au jeudi.
+Q Pour la directrice, le plus dur a été…
++ de faire confiance sans surveiller.
+- de fermer les bureaux le vendredi.
+- de convaincre la comptable.
+E She likes to control everything and had to learn not to ask. | Elle aime « tout contrôler » et a dû apprendre « à ne pas demander ».
+Q Que dit-elle des résultats de l'entreprise ?
++ On ne peut pas être sûr de leur cause.
+- Ils sont entièrement dus à cette mesure.
+- Ils sont décevants.
+E Games come out faster, but two people were also hired, so "je me méfie". | Deux personnes ont aussi été recrutées : « je me méfie des conclusions rapides ».
+Q Le petit déjeuner du vendredi a été créé pour…
++ éviter l'isolement des nouveaux.
+- préparer le travail de la semaine.
+- remplacer une réunion importante.
+E Newcomers felt alone on that day. Work talk is banned. | Les nouveaux « se sentent un peu seuls ». On n'y parle pas du travail.
+Q Selon elle, une telle règle fonctionne si…
++ le dirigeant la respecte lui-même.
+- les clients l'acceptent d'abord.
+- elle commence un lundi.
+E "Commencez par le patron": she refused a big client on the first Friday. | « Commencez par le patron » : elle a refusé un gros client.
+
+## unit co103 | Faut-il supprimer les notes ? | Should marks be abolished?
+L Un débat à la radio. Une enseignante et un père d'élève répondent aux questions d'un journaliste.
+G une note | un chiffre qui évalue un travail | mark, grade
+G une compétence | la capacité de faire quelque chose | skill
+G l'orientation | le choix des études futures | choice of study path
+G un bulletin | un document avec les résultats de l'élève | school report
+V: A=M5 B=F3 C=M2
+A> Dans notre débat ce matin : l'école sans notes. Sophie Arnal, professeure de mathématiques, vous avez supprimé les notes en sixième. Et Karim Benali, votre fils est dans cette classe. || In our debate this morning: school without marks. Sophie Arnal, a maths teacher, you've abolished marks for first-year middle school pupils. And Karim Benali, your son is in that class.
+A> Sophie Arnal, qu'est-ce que vous reprochez aux notes ? || Sophie Arnal, what do you have against marks?
+B 1> Elles arrêtent la conversation. Je passais des heures à écrire des commentaires, et les élèves ne lisaient que le chiffre en haut de la page. || They end the conversation. I used to spend hours writing comments, and the pupils only read the number at the top of the page.
+B 1> Maintenant, ils lisent, parce qu'ils n'ont que ça ! || Now they read, because that's all they have!
+A> Et concrètement, comment évaluez-vous ? || And in practice, how do you assess?
+B 2> J'ai une liste de compétences : savoir calculer un pourcentage, savoir expliquer sa méthode. L'élève peut repasser un test quand il se sent prêt. || I have a list of skills: being able to calculate a percentage, being able to explain a method. A pupil can retake a test when they feel ready.
+A> Karim Benali, vous étiez plutôt contre. || Karim Benali, you were rather against it.
+C 3> Contre, je ne sais pas. Perdu, sûrement ! Le premier bulletin faisait quatre pages. Je ne savais pas si mon fils travaillait bien ou mal. || Against, I don't know. Lost, definitely! The first report was four pages long. I couldn't tell whether my son was doing well or badly.
+C 3> Avec un douze sur vingt, au moins, on comprend. || With twelve out of twenty, at least you understand.
+B> Vraiment ? Un douze en quoi ? En calcul, en géométrie, en propreté du cahier ? || Really? Twelve for what? For arithmetic, geometry, the neatness of the exercise book?
+C 4> D'accord, c'est un point pour vous. Et j'avoue que mon fils ne pleure plus le dimanche soir. || All right, that's a point to you. And I admit my son no longer cries on Sunday evenings.
+A> Alors, vous avez changé d'avis ? || So, have you changed your mind?
+C 5> À moitié. Ce qui m'inquiète, c'est la suite. Au lycée, il y aura des notes, un classement, des dossiers. || Halfway. What worries me is what comes next. At secondary school there'll be marks, rankings, applications.
+C 5> Est-ce qu'on leur rend service en les protégeant ? || Are we doing them a favour by protecting them?
+B 6> Je ne les protège pas, je suis même plus exigeante. Avant, avec dix sur vingt, on passait au chapitre suivant avec la moitié des connaissances. || I'm not protecting them; I'm actually more demanding. Before, with ten out of twenty, you moved on to the next chapter with half the knowledge.
+B 6> Aujourd'hui, on recommence jusqu'à ce que ce soit acquis. || Now we start again until it's been learnt.
+A> Et les très bons élèves ? On dit qu'ils se démotivent. || And the very good pupils? People say they lose motivation.
+B> Une élève m'a demandé, déçue : « Alors, je ne suis plus la première ? » C'était un vrai problème, je ne le nie pas. || One pupil asked me, disappointed: "So I'm not top of the class any more?" It was a real problem, I don't deny it.
+B> Depuis, elle aide les autres le jeudi, et elle s'est trouvé une nouvelle façon d'être fière. || Since then, she's been helping the others on Thursdays, and she has found a new way of being proud.
+A> Faudrait-il généraliser cette méthode ? || Should this method be extended everywhere?
+C 7> Surtout pas d'un seul coup. Chez nous, ça marche parce que Madame Arnal passe ses soirées à appeler les parents. || Certainly not all at once. Here it works because Madame Arnal spends her evenings phoning parents.
+B 7> Là-dessus, je suis d'accord avec Monsieur Benali. Sans temps ni formation, on remplacerait un mauvais système par un pire. || On that, I agree with Monsieur Benali. Without time or training, we'd be replacing a bad system with a worse one.
+Q Selon Sophie Arnal, le défaut des notes est que les élèves…
++ négligent les explications du professeur.
+- trichent pour réussir.
+- comparent leurs commentaires.
+E They read only the number and skipped the comments. | Ils « ne lisaient que le chiffre » et pas les commentaires.
+Q Dans sa classe, un élève peut…
++ choisir le moment de repasser un test.
+- refuser d'être évalué.
+- corriger le travail des autres.
+E "Repasser un test quand il se sent prêt." | « Repasser un test quand il se sent prêt ».
+Q Qu'a ressenti Karim Benali devant le premier bulletin ?
++ De la confusion.
+- De la fierté.
+- De la colère.
+E "Perdu, sûrement !" He could not tell if his son was doing well. | « Perdu, sûrement ! »
+Q Quel effet positif reconnaît-il ?
++ Son fils est moins angoissé.
+- Son fils lit davantage.
+- Son fils a de meilleurs résultats.
+E He no longer cries on Sunday evenings, that is, before school on Monday. | Il « ne pleure plus le dimanche soir ».
+Q Pourquoi Karim Benali reste-t-il inquiet ?
++ Les élèves devront un jour affronter les notes.
+- L'enseignante va quitter l'école.
+- Le lycée refuse les élèves de cette classe.
+E Secondary school will have marks, rankings and applications. | Au lycée, « il y aura des notes, un classement ».
+Q Sophie Arnal affirme que sa méthode est…
++ plus exigeante que l'ancienne.
+- plus rapide pour le professeur.
+- plus agréable pour les parents.
+E "Je suis même plus exigeante": pupils start again until they know it. | « Je suis même plus exigeante » : on recommence jusqu'à ce que ce soit acquis.
+Q À la fin du débat, les deux invités…
++ sont d'accord pour ne pas aller trop vite.
+- souhaitent étendre la méthode partout.
+- restent opposés sur tout.
+E Karim says "pas d'un seul coup", Sophie agrees: time and training are needed. | « Pas d'un seul coup », dit Karim ; « je suis d'accord », répond Sophie.
+
+## unit co104 | Une chambre chez Odette | A room at Odette's
+L Un reportage. Un journaliste rencontre une étudiante et la dame de 81 ans chez qui elle habite.
+G la cohabitation | le fait d'habiter ensemble | sharing a home
+G un loyer | l'argent payé chaque mois pour un logement | rent
+G une aide-soignante | une personne qui aide les malades | care assistant
+G apprivoiser | gagner peu à peu la confiance | to tame, to win over
+V: A=M4 B=F5 C=F1
+A> Il est dix-neuf heures. Dans la cuisine d'Odette, 81 ans, on épluche des carottes. À côté d'elle, Inès, 20 ans, étudiante en droit. || It's seven in the evening. In the kitchen of Odette, 81, carrots are being peeled. Next to her is Inès, 20, a law student.
+A> Elles n'ont aucun lien de famille, mais elles vivent ensemble depuis septembre. Inès, comment êtes-vous arrivée ici ? || They're not related, but they've been living together since September. Inès, how did you end up here?
+B 1> J'avais visité onze studios, tous trop chers ou trop sales. Une assistante sociale de l'université m'a parlé d'une association. || I had visited eleven studio flats, all too expensive or too dirty. A social worker at the university told me about an association.
+B 1> J'ai accepté par nécessité, il faut être honnête. || I accepted out of necessity, to be honest.
+A> Quel est l'accord entre vous ? || What's the agreement between you?
+B 2> Je ne paie pas de loyer, seulement ma part d'électricité. En échange, je dîne avec Odette et je dors ici cinq nuits par semaine. || I don't pay rent, only my share of the electricity. In return, I have dinner with Odette and sleep here five nights a week.
+C 2> Et attention, elle n'est ni ma femme de ménage ni mon infirmière ! C'est écrit dans le contrat. || And mind you, she's neither my cleaner nor my nurse! It's written in the contract.
+A> Odette, c'était votre idée ? || Odette, was it your idea?
+C 3> Pas du tout, celle de ma fille ! Depuis ma chute dans l'escalier, elle m'appelait trois fois par jour. || Not at all, it was my daughter's! Since my fall on the stairs, she'd been phoning me three times a day.
+C 3> J'ai dit oui pour qu'elle me laisse tranquille. || I said yes so that she'd leave me in peace.
+A> Et les débuts ? || And how did it start?
+C 4> Oh, difficiles. Mademoiselle prenait des douches à minuit. Moi, à six heures, j'écoute la radio, et un peu fort. || Oh, hard. Mademoiselle took showers at midnight. As for me, at six I listen to the radio, and rather loudly.
+B 4> On a failli arrêter au bout de trois semaines. L'association nous a aidées à écrire des règles, et on les a collées sur le frigo. || We nearly stopped after three weeks. The association helped us write some rules, and we stuck them on the fridge.
+A> Qu'est-ce qui a changé ensuite ? || What changed after that?
+B 5> En décembre, j'ai raté un examen. Je suis rentrée sans dire un mot. Odette n'a posé aucune question. || In December I failed an exam. I came home without a word. Odette didn't ask a single question.
+B 5> Elle a sorti un jeu de cartes, et elle a triché. Tellement mal que j'ai éclaté de rire. || She got out a pack of cards, and she cheated. So badly that I burst out laughing.
+C> Je n'ai pas triché, j'ai interprété la règle. Tu devrais comprendre, en droit. || I didn't cheat, I interpreted the rule. You should understand that, studying law.
+A> L'association suit aujourd'hui quatre-vingts duos dans la région. Mais elle refuse une candidature sur deux. || The association now supports eighty pairs in the region. But it turns down one application in two.
+A 6> Certaines familles cherchent en réalité une aide-soignante gratuite. Pour les responsables, c'est la limite à ne pas franchir. || Some families are really looking for a free care assistant. For the organisers, that's the line not to be crossed.
+A> Inès, vous partez en stage à l'étranger au printemps. Qu'est-ce qui va se passer ? || Inès, you're leaving for a placement abroad in the spring. What will happen?
+B> On a déjà choisi la prochaine ensemble. Une étudiante en musique. || We've already chosen the next one together. A music student.
+C 7> Elle joue du violon. J'ai vérifié : elle est mauvaise. Comme ça, je pourrai dormir pendant qu'elle travaille, je ne raterai rien. || She plays the violin. I checked: she's bad. That way I can sleep while she practises, I won't be missing anything.
+C 7> Et puis celle-ci m'a promis de revenir manger mes carottes. || And besides, this one has promised to come back and eat my carrots.
+Q Pourquoi Inès a-t-elle choisi ce logement ?
++ Elle ne trouvait pas mieux.
+- Elle voulait aider une personne âgée.
+- Elle connaissait la famille d'Odette.
+E "Par nécessité": eleven flats, all too expensive or too dirty. | « Par nécessité » : onze studios trop chers ou trop sales.
+Q Selon l'accord, Inès doit…
++ être présente le soir.
+- faire le ménage.
+- donner des soins à Odette.
+E Dinner together and five nights a week. Cleaning and care are ruled out in the contract. | Elle dîne avec Odette et dort sur place cinq nuits. Le ménage et les soins sont exclus.
+Q Odette a accepté surtout pour…
++ rassurer sa fille et avoir la paix.
+- gagner un peu d'argent.
+- apprendre à utiliser Internet.
+E Her daughter rang three times a day: "j'ai dit oui pour qu'elle me laisse tranquille". | « Pour qu'elle me laisse tranquille ».
+Q Au début, la cohabitation a été compliquée à cause…
++ de leurs rythmes de vie.
+- du coût de l'électricité.
+- de la nourriture.
+E Showers at midnight, radio at six. | Des douches à minuit, la radio à six heures.
+Q Quand Inès a raté son examen, Odette…
++ lui a changé les idées avec délicatesse.
+- lui a reproché de ne pas travailler.
+- a appelé l'association.
+E She asked nothing and got out a pack of cards. | Elle n'a posé aucune question et a sorti un jeu de cartes.
+Q L'association refuse les familles qui…
++ cherchent des soins sans les payer.
+- habitent trop loin de l'université.
+- ont déjà reçu un étudiant.
+E "Une aide-soignante gratuite" is the line not to cross. | Elles cherchent « une aide-soignante gratuite ».
+Q À la fin, le ton d'Odette est…
++ plein d'humour et d'affection.
+- triste et résigné.
+- agacé par le départ d'Inès.
+E She jokes about the violin, and Inès's promise to come back shows the affection. | Elle plaisante sur le violon et parle de la promesse d'Inès.
+
+## unit co105 | Raconter un match à ceux qui ne le voient pas | Describing a match to those who cannot see it
+L Une émission sur les métiers. Une journaliste interroge un homme qui décrit les matchs pour les spectateurs aveugles.
+G aveugle | qui ne voit pas | blind
+G un commentateur | une personne qui raconte un match | commentator
+G un casque | un appareil pour écouter | headset
+G les tribunes | les places des spectateurs dans un stade | the stands
+V: A=F3 B=M4
+A> Hugo Delmas, au stade, vous ne regardez pas seulement les matchs, vous les racontez à l'oreille de spectateurs aveugles. Comment appelle-t-on ce métier ? || Hugo Delmas, at the stadium you don't just watch the matches, you describe them into the ears of blind spectators. What is this job called?
+B 1> Audiodescripteur. Mais ma mère dit que je suis payé pour bavarder. || Audio describer. But my mother says I'm paid to chat.
+A> En quoi est-ce différent du commentaire à la radio ? || How is it different from radio commentary?
+B 2> À la radio, l'auditeur est chez lui. Le mien est dans la tribune, il entend la foule, il sent le froid. || On the radio, the listener is at home. Mine is in the stands, hears the crowd, feels the cold.
+B 2> Si je décris l'ambiance, je l'ennuie : il la connaît mieux que moi. Ce qui lui manque, c'est où se trouve le ballon. || If I describe the atmosphere, I bore them: they know it better than I do. What they're missing is where the ball is.
+A> Quelle est la principale difficulté ? || What's the main difficulty?
+B 3> Le retard. Si le public crie avant ma phrase, j'ai perdu. Mon auditeur est le dernier à apprendre le but, et il se sent exclu. || The delay. If the crowd shouts before my sentence, I've lost. My listener is the last to learn about the goal, and feels left out.
+B 3> Alors je parle peu, et je coupe mes phrases. Pas de verbe s'il le faut. || So I say little, and I cut my sentences short. No verb if necessary.
+A> Vous avez appris cela à l'école ? || Did you learn that at school?
+B 4> J'étais comédien, enfin, surtout serveur. Un ami aveugle m'a demandé de l'accompagner à un match. || I was an actor, well, mostly a waiter. A blind friend asked me to go to a match with him.
+B 4> À la mi-temps, il m'a dit : « Tu parles trop de toi. » C'était ma première leçon, et la meilleure. || At half-time he told me: "You talk about yourself too much." It was my first lesson, and the best.
+A> Restez-vous toujours neutre ? || Do you always stay neutral?
+B 5> Sur les faits, oui. Si l'arbitre se trompe, je dis ce que j'ai vu, même contre l'équipe locale. || On the facts, yes. If the referee gets it wrong, I say what I saw, even against the home team.
+B 5> Ils n'ont que mes yeux. Leur mentir, ce serait les tromper deux fois. || My eyes are all they have. Lying to them would be deceiving them twice.
+A> Beaucoup de stades proposent-ils ce service ? || Do many stadiums offer this service?
+B 6> De plus en plus, mais souvent pour un seul match par an, avec les caméras de télévision. || More and more, but often for a single match a year, with the television cameras there.
+B 6> C'est généreux, et c'est inutile. On n'est pas supporter un jour par an. || It's generous, and it's useless. You're not a supporter one day a year.
+A> Certains imaginent qu'une machine fera bientôt votre travail. || Some imagine that a machine will soon do your job.
+B 7> Pour la position du ballon, elle sera meilleure que moi, et tant mieux. || For the position of the ball, it'll be better than me, and that's fine.
+B 7> Mais l'autre soir, il ne se passait rien. J'ai décrit un pigeon au milieu du terrain pendant deux minutes. On en parle encore dans la tribune. || But the other night, nothing was happening. I described a pigeon in the middle of the pitch for two minutes. They're still talking about it in the stands.
+Q Hugo cite sa mère pour…
++ plaisanter sur son métier.
+- expliquer son choix de carrière.
+- critiquer son salaire.
+E "Payé pour bavarder" is a joke about his job. | « Payé pour bavarder » est une plaisanterie.
+Q Ses auditeurs ont surtout besoin de savoir…
++ où se déroule l'action.
+- quelle est l'ambiance du stade.
+- qui sont les joueurs célèbres.
+E They can feel the atmosphere themselves; they lack the ball's position. | L'ambiance, ils la sentent. Il leur manque « où se trouve le ballon ».
+Q Il utilise des phrases courtes pour…
++ que l'information arrive avant la réaction du public.
+- reposer sa voix.
+- imiter les journalistes de radio.
+E If the crowd shouts first, his listener is left out. | Si le public crie avant lui, l'auditeur « se sent exclu ».
+Q Comment a-t-il découvert ce travail ?
++ En rendant service à un ami.
+- En suivant une formation.
+- En travaillant dans un stade comme serveur.
+E A blind friend asked him to come to a match. | Un ami aveugle lui a demandé de l'accompagner.
+Q Quand l'arbitre fait une erreur, Hugo…
++ la signale toujours.
+- la cache à ses auditeurs.
+- défend l'équipe locale.
+E "Je dis ce que j'ai vu, même contre l'équipe locale." | « Je dis ce que j'ai vu, même contre l'équipe locale ».
+Q Que reproche-t-il à certains stades ?
++ De proposer ce service trop rarement.
+- De le faire payer trop cher.
+- De refuser la télévision.
+E One match a year is "généreux et inutile". | « Un seul match par an » : c'est « inutile ».
+Q L'histoire du pigeon montre que…
++ l'imagination humaine reste précieuse.
+- les spectateurs s'ennuient au stade.
+- les machines font des erreurs.
+E A machine gives the position; only a person thinks of telling the story of a pigeon. | La machine donne une position, mais l'homme sait raconter.
+
+## unit co106 | Une nuit au musée, une vie à la campagne, une bonne nuit de sommeil | Museum night, country life, better sleep
+G une affluence | un grand nombre de visiteurs | crowds
+G déménager | changer de logement | to move house
+G la somnolence | l'envie de dormir | drowsiness
+G un coup de barre | une fatigue soudaine | sudden tiredness
+V: A=F1 B=M3 C=F2 D=M5
+# 1
+A 1> Le musée des Beaux-Arts de Vernay ouvrira désormais ses portes jusqu'à minuit, chaque premier jeudi du mois. || The Vernay fine arts museum will now open its doors until midnight on the first Thursday of every month.
+A> L'essai de l'an dernier a attiré un public inattendu : des infirmiers, des cuisiniers, des chauffeurs de bus, bref, ceux qui travaillent quand les musées sont ouverts. || Last year's trial attracted an unexpected audience: nurses, cooks, bus drivers, in short, those who work when museums are open.
+A 1> « Nous pensions voir arriver des étudiants, reconnaît la conservatrice. Ils sont venus, mais ils n'étaient pas les plus nombreux. » || "We expected to see students," the curator admits. "They came, but they weren't the majority."
+A 2> Seule contrainte, le café fermera à vingt-deux heures, faute de personnel. L'entrée, elle, sera gratuite pour tous à partir de vingt et une heures. || The only constraint: the café will close at ten, for lack of staff. Admission will be free for everyone from nine.
+# 2
+B> Tiens, Clara ! Alors, cette nouvelle vie à la campagne ? || Oh, Clara! So how's the new life in the country?
+C 3> Écoute, je ne regrette rien, mais ce n'est pas la carte postale que j'imaginais. || Well, I don't regret anything, but it isn't the postcard I imagined.
+B> Ah bon ? Tu t'ennuies ? || Really? Are you bored?
+C 3> M'ennuyer ? Je n'ai plus une soirée libre ! Ici, si tu dis bonjour à quelqu'un, tu te retrouves dans trois associations. || Bored? I haven't got a free evening left! Here, if you say hello to someone, you end up in three associations.
+C 4> Non, ce qui me pèse, c'est la voiture. Pour acheter du pain, il faut la prendre. En ville, je n'en avais même pas. || No, what weighs on me is the car. You need it to buy bread. In town I didn't even have one.
+B> Tu pourrais revenir, il y a un poste qui se libère chez nous. || You could come back, there's a job opening up with us.
+C 4> C'est gentil, mais j'ai trouvé une collègue avec qui partager les trajets. Et puis, le matin, j'ouvre les volets et je vois des vaches. Ça n'a pas de prix. || That's kind, but I've found a colleague to share the journeys with. And in the morning I open the shutters and see cows. You can't put a price on that.
+# 3
+D> Dans cette conférence, je voudrais défendre une pratique mal vue dans nos bureaux : la sieste. || In this talk, I'd like to defend a practice that is frowned upon in our offices: the nap.
+D 5> Vers quatorze heures, notre attention baisse, que l'on ait bien mangé ou non. C'est notre horloge interne, et non le repas, qui en est la première responsable. || At around two in the afternoon our attention drops, whether we've eaten well or not. It's our internal clock, not lunch, that is mainly responsible.
+D 6> Encore faut-il savoir dormir. Au-delà de vingt minutes, on entre dans un sommeil profond, et le réveil devient pénible. || But you still need to know how to nap. Beyond twenty minutes, you enter deep sleep, and waking up becomes painful.
+D 6> Mon conseil : asseyez-vous, tenez vos clés dans la main. Quand elles tombent, votre sieste est finie. || My advice: sit down, hold your keys in your hand. When they fall, your nap is over.
+Q Les nocturnes de l'an dernier ont surtout attiré…
++ des personnes aux horaires de travail décalés.
+- des étudiants de la ville.
+- des familles avec enfants.
+E Nurses, cooks and bus drivers. Students came, "mais ils n'étaient pas les plus nombreux". | Des infirmiers, des cuisiniers… Les étudiants « n'étaient pas les plus nombreux ».
+Q Après vingt et une heures, les visiteurs pourront…
++ entrer sans payer.
+- dîner au café du musée.
+- rencontrer la conservatrice.
+E Free from nine. The café closes at ten and nothing is said about dinner. | L'entrée est gratuite à partir de vingt et une heures.
+Q Clara dit que sa vie à la campagne est…
++ très occupée.
+- ennuyeuse.
+- conforme à ses rêves.
+E No free evening left, and "pas la carte postale que j'imaginais". | « Je n'ai plus une soirée libre ! »
+Q Qu'est-ce que Clara n'apprécie pas ?
++ Dépendre de sa voiture.
+- Le bruit des animaux.
+- Les associations du village.
+E "Ce qui me pèse, c'est la voiture." | « Ce qui me pèse, c'est la voiture ».
+Q D'après le conférencier, la fatigue de l'après-midi vient surtout…
++ de notre rythme biologique.
+- d'un repas trop lourd.
+- d'un manque de sommeil la nuit.
+E "Notre horloge interne, et non le repas": the word "repas" is there as a trap. | « Notre horloge interne, et non le repas ».
+Q Les clés servent à…
++ limiter la durée de la sieste.
+- fermer la porte du bureau.
+- s'endormir plus vite.
+E When they fall, you wake: the nap stays short. | Quand elles tombent, « votre sieste est finie ».
+
+## unit co107 | Un pont fleuri, un stage raté, une belle écriture | A garden bridge, a failed placement, fine handwriting
+G un ouvrage | une construction, un pont par exemple | structure
+G un riverain | une personne qui habite tout près | local resident
+G un tuteur | la personne qui suit un stagiaire | supervisor
+G une lettre recommandée | un courrier officiel avec signature | registered letter
+V: A=M2 B=F4 C=M1 D=F5
+# 1
+A 1> Fermé aux voitures depuis cinq ans, le vieux pont de Lussac allait être démoli. Il deviendra finalement un jardin suspendu. || Closed to cars for five years, the old Lussac bridge was going to be demolished. In the end it will become a hanging garden.
+A 1> Ce sont les riverains qui ont eu l'idée, après avoir vu des fleurs pousser toutes seules entre les pierres. || It was the local residents who had the idea, after seeing flowers growing by themselves between the stones.
+A 2> La ville y gagne : transformer l'ouvrage coûte deux fois moins cher que le détruire. || The town gains from it: converting the structure costs half as much as demolishing it.
+A 2> Reste à trouver qui arrosera les plantes en août. Les volontaires sont nombreux, sauf pendant les vacances. || It remains to be seen who will water the plants in August. There are many volunteers, except during the holidays.
+# 2
+B> Alors, ce stage dans l'agence de publicité, c'était bien ? || So, that placement at the advertising agency, was it good?
+C 3> Intéressant, oui, mais pas pour les raisons prévues. Pendant deux mois, j'ai surtout classé des photos. || Interesting, yes, but not for the reasons I expected. For two months I mostly filed photos.
+B> Et ton tuteur ? Il ne t'a rien appris ? || And your supervisor? Didn't they teach you anything?
+C 3> Je l'ai croisé quatre fois. Il était toujours désolé et toujours pressé. || I ran into him four times. He was always sorry and always in a hurry.
+B> Tu aurais dû te plaindre à l'école. || You should have complained to the school.
+C 4> J'y ai pensé. Et puis je me suis invité aux réunions. Personne n'a osé me mettre dehors, et j'ai compris comment on défend une idée devant un client. || I thought about it. Then I invited myself to the meetings. Nobody dared throw me out, and I learnt how you defend an idea in front of a client.
+C 4> Finalement, on m'a proposé un contrat. J'ai refusé, mais ça fait plaisir. || In the end they offered me a contract. I turned it down, but it's nice to be asked.
+# 3
+D 5> On me demande souvent si mes cours d'écriture à la main ne sont pas un peu nostalgiques. Ma réponse surprend : la moitié de mes élèves a moins de trente ans. || People often ask me whether my handwriting classes aren't a bit nostalgic. My answer surprises them: half my students are under thirty.
+D 5> Ils ont grandi avec un clavier, et ils découvrent qu'une lettre écrite à la main n'est jamais jetée sans être lue. || They grew up with a keyboard, and they discover that a handwritten letter is never thrown away unread.
+D 6> Je ne prétends pas qu'il faille abandonner les écrans. J'écris mes factures à l'ordinateur, comme tout le monde. || I don't claim we should abandon screens. I write my invoices on a computer, like everyone else.
+D 6> Mais pour réfléchir, je prends un stylo. La main va moins vite que la pensée, et c'est justement ce qui l'oblige à choisir. || But to think, I pick up a pen. The hand goes slower than thought, and that is precisely what forces it to choose.
+Q À l'origine du projet de jardin, il y a…
++ les habitants du quartier.
+- un architecte connu.
+- le service des routes.
+E "Ce sont les riverains qui ont eu l'idée." Riverains are people who live nearby. | Les « riverains » sont les personnes qui habitent tout près.
+Q Quel problème n'est pas encore résolu ?
++ L'entretien du jardin en été.
+- Le financement des travaux.
+- La circulation des voitures.
+E Nobody is available to water in August. Money is a gain, not a problem. | « Reste à trouver qui arrosera les plantes en août ».
+Q Pendant son stage, le jeune homme a été…
++ peu encadré.
+- très bien conseillé.
+- renvoyé avant la fin.
+E He saw his supervisor four times in two months. | Il a croisé son tuteur « quatre fois ».
+Q Comment a-t-il finalement appris quelque chose ?
++ En prenant des initiatives.
+- En se plaignant à son école.
+- En signant un contrat.
+E He invited himself to the meetings. | « Je me suis invité aux réunions ».
+Q Les élèves du cours d'écriture sont souvent…
++ des jeunes habitués au numérique.
+- des retraités nostalgiques.
+- des enfants en difficulté.
+E Half are under thirty and grew up with a keyboard. | La moitié a « moins de trente ans » et a grandi « avec un clavier ».
+Q Pour la professeure, écrire à la main permet…
++ de mieux organiser sa pensée.
+- de travailler plus vite.
+- de se passer d'ordinateur.
+E The hand is slow, and that forces you to choose your ideas. | La main va moins vite, ce qui « l'oblige à choisir ».
+
+## unit co108 | Une ferme sur le toit, un train manqué, des abeilles bien trop nombreuses | A rooftop farm, a missed train, too many bees
+G une serre | un bâtiment en verre pour les plantes | greenhouse
+G une correspondance | un changement de train | connection
+G une ruche | la maison des abeilles | beehive
+G sauvage | qui vit librement dans la nature | wild
+V: A=F4 B=F3 C=M4 D=M3
+# 1
+A> Des tomates sur le toit d'un supermarché : à Bressan, la serre de douze cents mètres carrés vient de donner sa première récolte. || Tomatoes on the roof of a supermarket: in Bressan, the twelve-hundred-square-metre greenhouse has just produced its first harvest.
+A 1> Chauffées par la chaleur des réfrigérateurs du magasin, les plantes n'ont besoin d'aucune énergie supplémentaire. || Warmed by the heat from the shop's fridges, the plants need no extra energy.
+A 2> Les légumes sont vendus deux étages plus bas, un peu plus cher que les autres. Les clients les achètent d'abord par curiosité, constate le directeur. Il attend de voir s'ils reviendront. || The vegetables are sold two floors below, at slightly more than the others. Customers buy them out of curiosity at first, the manager notes. He is waiting to see whether they will come back.
+# 2
+B> Bonjour, mon train est arrivé avec quarante minutes de retard et j'ai raté ma correspondance pour Morlieu. || Hello, my train arrived forty minutes late and I missed my connection to Morlieu.
+C 3> Je suis désolé, madame. Le prochain part à vingt et une heures dix, votre billet reste valable. || I'm sorry, madam. The next one leaves at ten past nine; your ticket is still valid.
+B 3> Vingt et une heures dix ? Mais je donne un cours à dix-neuf heures ! Trente personnes m'attendent. || Ten past nine? But I'm teaching a class at seven! Thirty people are waiting for me.
+C 4> Il y a un car à dix-sept heures quarante. Il n'est pas à nous, mais je peux vous faire une attestation, et vous serez remboursée. || There's a coach at five forty. It isn't ours, but I can write you a certificate, and you'll be refunded.
+B 4> Ah, très bien. Je préfère ça plutôt qu'un bon de réduction, comme la dernière fois. || Ah, very good. I prefer that to a discount voucher, like last time.
+# 3
+D 5> Installer des ruches sur les toits de nos villes, c'était une belle idée. Elle a trop bien marché. || Putting beehives on the roofs of our cities was a lovely idea. It has worked too well.
+D 5> Les abeilles domestiques sont si nombreuses aujourd'hui qu'elles prennent la nourriture des abeilles sauvages, qui, elles, sont vraiment menacées. || There are now so many honeybees that they take food from wild bees, which really are under threat.
+D 6> Faut-il interdire les ruches ? Je ne le crois pas. Mais avant d'ajouter une ruche, plantons des fleurs. || Should hives be banned? I don't think so. But before adding a hive, let's plant flowers.
+D 6> Une entreprise qui veut aider la nature ferait mieux d'arrêter de tondre sa pelouse. C'est moins joli sur une affiche, mais c'est bien plus efficace. || A company that wants to help nature would do better to stop mowing its lawn. It looks less nice on a poster, but it's far more effective.
+Q La serre de Bressan est écologique parce qu'elle…
++ utilise une chaleur déjà produite.
+- fonctionne sans eau.
+- est installée loin de la ville.
+E It uses the heat from the shop's fridges. | Elle est chauffée « par la chaleur des réfrigérateurs ».
+Q Le directeur du magasin est…
++ prudent sur l'avenir du projet.
+- déçu par les ventes.
+- certain du succès.
+E "Il attend de voir s'ils reviendront." | « Il attend de voir s'ils reviendront ».
+Q Pourquoi la voyageuse est-elle contrariée ?
++ Elle risque d'arriver trop tard pour travailler.
+- Elle doit acheter un nouveau billet.
+- Elle a perdu ses bagages.
+E She teaches at seven and the next train leaves at 9.10 pm. Her ticket is still valid. | Elle donne un cours à dix-neuf heures. Son billet « reste valable ».
+Q Quelle solution accepte-t-elle ?
++ Prendre un car et être remboursée.
+- Attendre le train suivant.
+- Recevoir un bon de réduction.
+E The coach at 5.40 pm, refunded with a certificate. The voucher was last time. | Le car de dix-sept heures quarante, avec une attestation. Le bon, c'était « la dernière fois ».
+Q D'après l'intervenant, les ruches en ville…
++ nuisent à d'autres insectes.
+- produisent un miel de mauvaise qualité.
+- ne sont plus à la mode.
+E Honeybees take the food of wild bees. | Les abeilles domestiques « prennent la nourriture des abeilles sauvages ».
+Q Que conseille-t-il aux entreprises ?
++ De laisser pousser l'herbe.
+- D'installer davantage de ruches.
+- De faire des affiches sur la nature.
+E "Arrêter de tondre sa pelouse": stop mowing. | « Arrêter de tondre sa pelouse » = laisser pousser l'herbe.

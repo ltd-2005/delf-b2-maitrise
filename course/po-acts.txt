@@ -1,0 +1,137 @@
+## act poa101 | Lire le document | Trouver la question cachée | Find the question behind the text
+D Des vélos pour les livraisons | Texte original
+> À Marens, les livreurs n'entrent plus au centre-ville en camion : ils y circulent à vélo. || In Marens, delivery workers no longer enter the town centre by lorry: they get around by bike.
+> Les rues sont plus calmes, mais certains commerçants attendent leurs colis un jour de plus. || The streets are quieter, but some shopkeepers wait an extra day for their parcels.
+> Les livreurs, eux, demandent des vélos plus légers. || The delivery workers, for their part, are asking for lighter bikes.
+?one Quelle est la meilleure problématique ?
++ Peut-on rendre les villes plus agréables sans gêner ceux qui y travaillent ?
+- Combien de colis livre-t-on à Marens ?
+- Faut-il aimer le vélo ?
+E A good question goes beyond the text, allows two sides and can be answered in ten minutes. | Une bonne problématique dépasse le texte, permet deux points de vue et se traite en dix minutes.
+?one Pourquoi « Combien de colis livre-t-on ? » n'est-elle pas une problématique ?
++ On y répond par un chiffre, sans débat.
+- Elle est trop longue.
+- Elle est trop personnelle.
+E If a fact answers it, there is nothing to discuss. | Si un fait suffit pour répondre, il n'y a rien à discuter.
+
+## act poa102 | Lire le document | Présenter le sujet en quatre phrases | Introduce the topic in four sentences
+T poa102
+V: A=F1
+A> Le document que j'ai choisi parle des livraisons à vélo dans une ville moyenne. || The document I've chosen is about bike deliveries in a medium-sized town.
+A> On y apprend que les rues sont plus calmes, mais que certains commerçants sont mécontents. || We learn that the streets are quieter, but that some shopkeepers are unhappy.
+A> Cela m'amène à me demander si l'on peut rendre une ville plus agréable sans gêner ceux qui y travaillent. || This leads me to wonder whether a town can be made more pleasant without getting in the way of those who work there.
+A> Je parlerai d'abord des avantages de cette mesure, puis de ses limites, avant de vous donner mon avis. || I'll first talk about the advantages of this measure, then its limits, before giving you my opinion.
+?order Remettez les étapes de l'introduction dans l'ordre.
+1. Le thème du document
+2. L'information principale
+3. La problématique
+4. L'annonce du plan
+E Learn this frame and change only the content. It gives you a safe first thirty seconds. | Apprenez cette structure et changez seulement le contenu. Vos trente premières secondes seront sûres.
+?open À vous : écrivez une phrase qui introduit une problématique sur les téléphones à l'école.
+M Cela m'amène à me demander s'il faut interdire les téléphones à l'école ou apprendre aux élèves à les utiliser.
+E "Cela m'amène à me demander si…" works for every topic. After it, use a normal statement order, without "est-ce que". | « Cela m'amène à me demander si… » marche pour tous les sujets. Ensuite, pas de « est-ce que ».
+
+## act poa103 | Trouver des idées | Regarder un sujet sous plusieurs angles | Look at a topic from several angles
+?match Sujet : « Faut-il limiter le tourisme ? » Associez chaque argument à son angle.
+Les hôtels font vivre des centaines de familles. => Économique
+Les plages sont abîmées par la foule. => Écologique
+Les habitants ne trouvent plus de logement. => Social
+Voyager permet de comprendre d'autres façons de vivre. => Culturel
+Chacun devrait pouvoir partir où il veut. => Moral
+E Stuck for ideas? Go through the five angles in your head: money, nature, people, culture, values. | Pas d'idées ? Passez en revue les cinq angles : l'argent, la nature, les gens, la culture, les valeurs.
+?open Donnez un argument économique et un argument social sur ce sujet : « Faut-il rendre les musées gratuits ? »
+M Économique : l'entretien des œuvres coûte cher, et quelqu'un doit le payer. Social : la gratuité permet aux familles modestes de venir plusieurs fois, et pas seulement une fois dans leur vie.
+E Notice that each argument comes with a reason, not just an opinion. | Chaque argument est accompagné d'une raison, pas seulement d'un avis.
+
+## act poa104 | Trouver des idées | Donner un bon exemple | Give a good example
+?one Quel exemple soutient le mieux cette idée : « Le télétravail isole certaines personnes » ?
++ Mon cousin a passé deux semaines sans parler à un collègue autrement que par écrit.
+- Beaucoup de gens travaillent de chez eux.
+- Le télétravail existe depuis longtemps.
+E A good example is one person, one situation, one consequence. | Un bon exemple, c'est une personne, une situation, une conséquence.
+?match Comment introduire un exemple ?
+Prenons le cas de… => Pour présenter une situation
+J'en ai fait l'expérience… => Pour parler de soi
+Il suffit de regarder… => Pour montrer une évidence
+Dans mon pays, en revanche… => Pour comparer
+E Comparing with your own country is always welcome in the oral, and nobody can say you are wrong. | Comparer avec votre pays est toujours apprécié, et personne ne peut vous contredire.
+
+## act poa105 | Organiser son exposé | Choisir un plan | Choose an outline
+?match Quel plan convient à chaque sujet ?
+Faut-il interdire les voitures en ville ? => Pour, contre, puis mon avis
+Pourquoi les jeunes lisent-ils moins de romans ? => Causes, conséquences, solutions
+Vaut-il mieux vivre à la campagne ou en ville ? => Comparaison, puis mon choix
+E "Faut-il" calls for both sides. "Pourquoi" calls for causes. Let the question choose the outline. | « Faut-il » demande deux points de vue. « Pourquoi » demande des causes. La question choisit le plan.
+?order Remettez cet exposé dans l'ordre.
+1. Introduction : le document et la question
+2. Les avantages d'un centre-ville sans voitures
+3. Les difficultés pour les habitants et les commerçants
+4. Mon opinion : une interdiction, mais avec des exceptions
+5. Conclusion et ouverture
+E Ten minutes: about one for the introduction, three for each part, one for the end. | Dix minutes : environ une pour l'introduction, trois par partie, une pour la fin.
+
+## act poa106 | Organiser son exposé | Passer d'une idée à l'autre | Move from one idea to the next
+?cloze Complétez les transitions.
+?bank
+: [[Commençons par]] les avantages. Le premier, c'est le calme. [[À cela s'ajoute]] la qualité de l'air. [[Passons maintenant aux]] difficultés. [[Pour ma part]], je pense qu'il faut avancer par étapes. [[En somme]], le vélo est une bonne solution, si on aide ceux qui l'utilisent.
+E A transition tells the examiner where you are. Pause for a second before each one. | Une transition dit à l'examinateur où vous en êtes. Faites une petite pause avant chacune.
+?match À quoi servent ces phrases ?
+Je m'explique. => Développer une idée
+Autrement dit… => Reformuler
+Revenons à notre question. => Retrouver le fil
+Pour conclure… => Terminer
+E "Revenons à notre question" saves you when you have lost the thread. | « Revenons à notre question » vous sauve quand vous avez perdu le fil.
+
+## act poa107 | Donner son avis | Affirmer, douter, nuancer | Assert, doubt, qualify
+?match Quel est le degré de certitude ?
+Je suis convaincu que… => Très sûr
+Il me semble que… => Plutôt sûr
+Je ne suis pas certain que… => Pas sûr
+Il est hors de question que… => Refus total
+E Vary these. "Je pense que" ten times in a row costs you vocabulary marks. | Variez. Dire dix fois « je pense que » coûte des points de vocabulaire.
+?open Dites la même chose sans « je pense que » : « Je pense que cette mesure est injuste. »
+M À mes yeux, cette mesure est injuste. (ou : Cette mesure me paraît injuste.)
+E "Me paraît" + adjective is short, correct and natural. | « Me paraît » + adjectif : c'est court, correct et naturel.
+
+## act poa108 | Répondre au jury | Comprendre une objection | Understand an objection
+T poa108
+V: A=M2 B=F4
+A> Vous dites que le vélo est la solution. Mais pour quelqu'un qui habite à trente kilomètres ? || You say the bike is the solution. But what about someone who lives thirty kilometres away?
+B> Vous avez raison, le vélo ne suffit pas dans ce cas. C'est pourquoi je le vois comme un complément du train. || You're right, the bike isn't enough in that case. That's why I see it as complementing the train.
+A> Et qui va payer ces trains ? || And who will pay for these trains?
+B> C'est une vraie question. On pourrait commencer par utiliser l'argent prévu pour les nouvelles routes. || That's a real question. We could start by using the money set aside for new roads.
+?one Que fait la candidate dans sa première réponse ?
++ Elle reconnaît le problème, puis elle précise son idée.
+- Elle change complètement d'avis.
+- Elle répète la même phrase.
+E "Vous avez raison… C'est pourquoi…": accept a part, then rebuild. You do not need to win, you need to answer. | « Vous avez raison… C'est pourquoi… » : on accepte une partie, puis on précise. Il ne faut pas gagner, il faut répondre.
+?one Quelle phrase permet de gagner du temps ?
++ C'est une vraie question.
+- On pourrait commencer.
+- Vous dites que le vélo est la solution.
+E It gives you two seconds to think. Do not use it more than twice. | Elle vous donne deux secondes. Ne l'utilisez pas plus de deux fois.
+
+## act poa109 | Répondre au jury | Réagir avec souplesse | React flexibly
+?match Que dire dans chaque situation ?
+Vous n'avez pas compris la question. => Pourriez-vous reformuler, s'il vous plaît ?
+Vous n'êtes pas d'accord. => Je vois les choses autrement.
+L'examinateur a raison. => C'est un point que je n'avais pas envisagé.
+Vous cherchez un mot. => Comment dire… c'est une sorte de…
+On vous coupe la parole. => Permettez-moi de terminer.
+E Asking the examiner to rephrase is allowed and does not cost marks. Silence does. | Demander de reformuler est permis et ne coûte pas de points. Le silence, si.
+?open Répondez à cette objection en deux phrases : « Les musées gratuits, c'est injuste : tout le monde paie pour quelques visiteurs. »
+M Je comprends votre remarque, mais on pourrait dire la même chose des bibliothèques. Justement, la gratuité permet à de nouveaux publics d'en profiter.
+E Compare with something people already accept: it is quick and hard to refuse. | Comparez avec une chose déjà acceptée : c'est rapide et difficile à contester.
+
+## act poa110 | Répondre au jury | Relancer la discussion | Keep the discussion going
+?cloze Complétez cet échange avec les mots proposés.
+?bank
+: Je comprends [[votre point de vue]], mais j'aimerais [[ajouter]] une chose. Dans mon pays, la situation est [[différente]] : les transports sont rares. [[D'ailleurs]], c'est souvent le même problème à la campagne en France. [[Qu'en pensez-vous]] ?
+E You may put a question back to the examiner once. It shows interaction, which is one of the marked criteria. | Vous pouvez poser une question à l'examinateur, une fois. Cela montre votre capacité à échanger, qui est notée.
+?many Qu'est-ce qui améliore l'interaction ?
++ Regarder l'examinateur plutôt que ses notes
++ Reprendre un mot de sa question dans la réponse
++ Donner un nouvel exemple
+- Réciter une réponse préparée par cœur
+- Répondre seulement par oui ou par non
+E Notes should hold key words only, so your eyes are free. | N'écrivez que des mots-clés, pour garder les yeux libres.

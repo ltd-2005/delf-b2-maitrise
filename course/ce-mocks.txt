@@ -1,0 +1,364 @@
+## unit m3ce1 | Le tiroir aux boutons | The button drawer | mock=3 n=1
+G la couture | l'activité de coudre des vêtements | sewing
+G raccommoder | réparer un tissu avec du fil | to mend
+G une doublure | le tissu à l'intérieur d'un vêtement | lining
+G un réflexe | une action automatique | reflex
+G désuet | démodé, ancien | old-fashioned
+> Dans le salon de Rosalie Pinson, il y a un meuble dont les tiroirs ne contiennent que des boutons. || In Rosalie Pinson's living room there is a piece of furniture whose drawers hold nothing but buttons.
+> Sa grand-mère les triait par couleur ; elle a pris la suite. || Her grandmother sorted them by colour; she took over.
+1> Chaque samedi, une douzaine de personnes s'installent autour de sa table, non pour acheter, mais pour apprendre à réparer ce qu'elles allaient jeter. || Every Saturday a dozen people sit down around her table, not to buy, but to learn to mend what they were about to throw away.
+/
+> Il y a dix ans, un tel atelier aurait fait sourire. || Ten years ago, such a workshop would have raised a smile.
+2> « On me demandait si je tenais un musée, se rappelle Rosalie. Raccommoder, c'était avouer qu'on n'avait pas d'argent. » || "People asked me if I was running a museum," Rosalie recalls. "Mending was admitting you had no money."
+> Le regard a changé, en partie grâce aux plus jeunes, qui portent leurs réparations comme une signature. || Attitudes have changed, partly thanks to younger people, who wear their mends like a signature.
+/
+3> Le profil des participants surprend : on y trouve autant d'hommes que de femmes, et très peu de passionnés de mode. || The participants are a surprise: there are as many men as women, and very few fashion lovers.
+> La plupart viennent la première fois avec un seul vêtement, celui auquel ils tiennent. || Most come the first time with a single garment, the one they are attached to.
+4> Julien, informaticien, a passé trois séances sur la doublure du manteau de son père. || Julien, who works in IT, spent three sessions on the lining of his father's coat.
+4> « En acheter un neuf aurait coûté moins cher en temps, mais ce n'aurait plus été le sien. » || "Buying a new one would have cost less in time, but it would no longer have been his."
+/
+> Rosalie refuse pourtant de donner des leçons. || Yet Rosalie refuses to lecture people.
+5> Elle sait que réparer demande des heures, et que tout le monde n'en a pas. || She knows that mending takes hours, and that not everyone has them.
+5> « Celui qui rentre à vingt heures avec trois enfants n'a pas à se sentir coupable d'une chaussette neuve. » || "Someone who gets home at eight with three children shouldn't feel guilty about a new sock."
+/
+> Ce qui l'inquiète davantage, c'est la qualité des tissus. || What worries her more is the quality of fabrics.
+6> Certains vêtements récents sont si fins que l'aiguille les déchire. || Some recent clothes are so thin that the needle tears them.
+6> « On peut apprendre à coudre à tout le monde, mais on ne répare pas ce qui n'a pas été fait pour durer. » || "You can teach everyone to sew, but you can't mend what wasn't made to last."
+/
+> La mairie lui a proposé un local plus grand, avec des machines. || The town hall has offered her a bigger space, with machines.
+7> Elle hésite : autour d'une table de salon, on se parle ; dans une salle équipée, on produit. || She hesitates: around a living-room table people talk; in an equipped room they produce.
+Q À l'atelier de Rosalie, on vient pour…
++ prolonger la vie de ses vêtements.
+- choisir des boutons anciens.
+- créer une collection de mode.
+E They come to mend what they were about to throw away. | On vient « réparer ce que l'on allait jeter ».
+Q Autrefois, réparer ses vêtements était vu comme…
++ un signe de pauvreté.
+- un loisir élégant.
+- un métier d'avenir.
+E "C'était avouer qu'on n'avait pas d'argent." | « Avouer qu'on n'avait pas d'argent » = montrer sa pauvreté.
+Q Qu'est-ce qui étonne à propos des participants ?
++ Leur diversité.
+- Leur âge avancé.
+- Leur goût pour les grandes marques.
+E "Le profil surprend": as many men as women, few fashion lovers. | « Le profil surprend » : autant d'hommes que de femmes.
+Q Julien a réparé le manteau parce que…
++ ce vêtement avait une valeur sentimentale.
+- il n'avait pas les moyens d'en changer.
+- son père le lui avait demandé.
+E A new coat "n'aurait plus été le sien": it had to be his father's. | Un manteau neuf « n'aurait plus été le sien ».
+Q Quelle est l'attitude de Rosalie envers ceux qui ne réparent pas ?
++ Elle se montre compréhensive.
+- Elle les juge sévèrement.
+- Elle ne s'y intéresse pas.
+E They should not feel guilty about a new sock. | Ils n'ont « pas à se sentir coupable[s] ».
+Q Selon Rosalie, le principal problème vient…
++ de la fabrication des vêtements.
+- du manque de professeurs de couture.
+- du prix des machines.
+E Clothes too thin for a needle: they were not made to last. | Des tissus si fins que l'aiguille les déchire : ils ne sont pas faits pour durer.
+Q Pourquoi Rosalie hésite-t-elle à accepter l'offre de la mairie ?
++ Elle a peur de perdre la convivialité du lieu.
+- Elle trouve le local trop cher.
+- Elle préfère travailler seule.
+E Around a table "on se parle"; in an equipped room "on produit". | « On se parle » s'oppose à « on produit ».
+
+## unit m3ce2 | Le rapport, la machine et l'étudiant | The report, the machine and the student | mock=3 n=2
+G un devoir | un travail demandé par un professeur | assignment
+G la triche | le fait de ne pas respecter les règles | cheating
+G un brouillon | une première version | draft
+G un raisonnement | une suite logique d'idées | reasoning
+G démuni | sans moyens pour agir | at a loss
+> En janvier, Claire Aubert, qui enseigne l'histoire à l'université, a corrigé quarante devoirs impeccables. || In January Claire Aubert, who teaches history at university, marked forty flawless assignments.
+1> Trop impeccables. || Too flawless.
+1> « Aucune faute, aucune maladresse, et surtout aucune idée, résume-t-elle. J'avais l'impression de lire quarante fois la même personne. » || "No mistakes, no clumsiness, and above all no ideas," she sums up. "I felt I was reading the same person forty times."
+/
+> Comme beaucoup de collègues, elle a d'abord cherché à démasquer les textes écrits par une intelligence artificielle. || Like many colleagues, she first tried to unmask texts written by artificial intelligence.
+2> Elle y a vite renoncé : les logiciels de détection accusaient à tort des étudiants étrangers, dont le style était simplement très scolaire. || She soon gave up: detection software wrongly accused foreign students whose style was simply very textbook-like.
+> « J'ai présenté mes excuses à une jeune femme en larmes. Je ne recommencerai pas. » || "I apologised to a young woman in tears. I won't do it again."
+/
+> Elle a donc changé ses consignes plutôt que ses étudiants. || So she changed her instructions rather than her students.
+3> Désormais, le devoir se rend en trois temps : un plan, un brouillon annoté à la main, puis cinq minutes d'entretien. || Assignments are now handed in in three stages: an outline, a draft annotated by hand, then a five-minute interview.
+3> La note porte moins sur le texte final que sur le chemin parcouru. || The mark is based less on the final text than on the path taken.
+/
+> Les étudiants n'ont pas tous applaudi. || Not all the students applauded.
+4> Certains dénoncent une charge de travail plus lourde, d'autres s'étonnent qu'on leur interdise un outil que leurs futurs employeurs utilisent. || Some complain of a heavier workload; others are surprised to be banned from a tool their future employers use.
+> Sur ce point, l'enseignante les corrige. || On this point, the teacher corrects them.
+5> Elle n'interdit rien ; elle demande que l'on signale chaque usage et que l'on soit capable de le défendre. || She bans nothing; she asks them to declare each use and to be able to defend it.
+/
+> Malik, en deuxième année, reconnaît y avoir gagné. || Malik, in his second year, admits he has benefited.
+6> « Avant, je demandais un texte à la machine. Maintenant, je lui demande de me contredire. » || "I used to ask the machine for a text. Now I ask it to contradict me."
+6> Il a obtenu une note moins bonne que l'an dernier, mais il est capable d'expliquer chaque phrase. || He got a lower mark than last year, but he can explain every sentence.
+/
+> L'université, elle, prépare un règlement. || The university, meanwhile, is preparing a set of rules.
+7> Claire Aubert s'en réjouit sans se faire d'illusions : « Le temps qu'on l'imprime, l'outil aura déjà changé. » || Claire Aubert welcomes it without any illusions: "By the time it's printed, the tool will already have changed."
+Q Qu'est-ce qui a alerté Claire Aubert ?
++ Des devoirs sans personnalité.
+- Des devoirs rendus en retard.
+- Des devoirs pleins d'erreurs.
+E "Aucune idée", "quarante fois la même personne": no individual voice. | « Quarante fois la même personne » : aucun style propre.
+Q Pourquoi a-t-elle abandonné les logiciels de détection ?
++ Ils désignaient des innocents.
+- Ils coûtaient trop cher.
+- Ils étaient refusés par l'université.
+E They "accusaient à tort": à tort means wrongly. | « Accusaient à tort » = accusaient des personnes innocentes.
+Q La nouvelle évaluation met l'accent sur…
++ la démarche de l'étudiant.
+- la longueur du texte.
+- la qualité de l'écriture.
+E "Le chemin parcouru" counts more than the final text. | « Le chemin parcouru » = la démarche.
+Q Que reprochent certains étudiants à cette méthode ?
++ De demander plus d'efforts.
+- De favoriser les étudiants étrangers.
+- De supprimer les notes.
+E "Une charge de travail plus lourde". | « Une charge de travail plus lourde ».
+Q Quelle est la position de l'enseignante sur l'outil ?
++ Il est accepté sous certaines conditions.
+- Il est réservé aux meilleurs.
+- Il est totalement interdit.
+E "Elle n'interdit rien", but every use must be declared and defended. | « Elle n'interdit rien », mais il faut signaler et défendre chaque usage.
+Q Malik utilise maintenant l'outil pour…
++ mettre ses idées à l'épreuve.
+- améliorer ses notes.
+- rédiger plus rapidement.
+E "Je lui demande de me contredire": it tests his ideas. His mark actually went down. | « Me contredire » : il teste ses idées. Sa note a même baissé.
+Q Que pense Claire Aubert du futur règlement ?
++ Il risque d'être vite dépassé.
+- Il est inutile et dangereux.
+- Il réglera définitivement le problème.
+E "Le temps qu'on l'imprime, l'outil aura déjà changé." She welcomes it, but expects it to age. | L'outil « aura déjà changé » : le règlement sera dépassé.
+
+## unit m3ce3 | Voter à seize ans ? | Voting at sixteen? | mock=3 n=3
+L Trois personnes répondent à la question : « Faut-il accorder le droit de vote à seize ans ? »
+G la majorité | l'âge où l'on devient adulte pour la loi | legal age
+G un citoyen | une personne qui a des droits politiques dans un pays | citizen
+G s'abstenir | ne pas voter | to abstain
+G influençable | qui change d'avis facilement | easily influenced
+> **Salomé, 17 ans, lycéenne** || Salomé, 17, secondary school pupil
+1> À seize ans, je peux travailler, payer des impôts et diriger une association, mais je n'ai pas mon mot à dire sur la loi. || At sixteen I can work, pay taxes and run an association, but I have no say in the law.
+> On nous répond que nous sommes influençables. || We are told that we are easily influenced.
+2> Comme si les adultes choisissaient toujours leur candidat après avoir lu tous les programmes ! || As if adults always chose their candidate after reading every manifesto!
+/
+> **Bernard, 66 ans, ancien proviseur** || Bernard, 66, former headteacher
+> J'ai côtoyé des lycéens pendant trente ans, et beaucoup m'ont impressionné par leur maturité. || I spent thirty years around pupils, and many impressed me with their maturity.
+3> Je ne doute pas de leur intelligence, je doute de l'école. || I don't doubt their intelligence, I doubt the school.
+3> On leur donnerait un bulletin sans leur avoir appris comment fonctionne un parlement. || They would be given a ballot paper without having been taught how a parliament works.
+4> Commençons par de vrais cours, et reparlons de l'âge ensuite. || Let's start with proper lessons, and talk about age afterwards.
+/
+> **Noémie, 38 ans, élue locale** || Noémie, 38, local councillor
+> Dans ma commune, nous avons ouvert les consultations aux plus de quinze ans. || In my town, we opened consultations to everyone over fifteen.
+5> Je m'attendais à une vague d'enthousiasme ; à peine un jeune sur dix est venu. || I was expecting a wave of enthusiasm; barely one young person in ten came.
+5> Mais ceux-là ont fait modifier les horaires des bus, et leurs amis viennent maintenant avec eux. || But those who did got the bus timetable changed, and their friends now come with them.
+6> Le droit ne crée pas l'envie du jour au lendemain ; il lui laisse une chance d'exister. || A right does not create the desire overnight; it gives it a chance to exist.
+Q Salomé trouve la situation actuelle…
++ contradictoire.
+- normale à son âge.
+- trop compliquée.
+E Work and taxes, yes; a say in the law, no. "Mais" shows the contradiction. | Travailler et payer des impôts, « mais » ne pas voter : c'est une contradiction.
+Q Quel ton Salomé emploie-t-elle à propos des adultes ?
++ Ironique.
+- Admiratif.
+- Indifférent.
+E "Comme si… !" says the opposite of what she thinks: that is irony. | « Comme si… ! » : elle dit le contraire de ce qu'elle pense.
+Q Pour Bernard, le problème principal est…
++ la formation des élèves.
+- le manque de sérieux des jeunes.
+- le fonctionnement du parlement.
+E "Je doute de l'école": they have not been taught how it works. | « Je doute de l'école » : on ne leur a pas appris.
+Q Bernard serait favorable au vote à seize ans…
++ après une réforme de l'enseignement.
+- dès la prochaine élection.
+- dans son ancien lycée seulement.
+E First proper lessons, then "reparlons de l'âge". | « Commençons par de vrais cours », puis on en reparle.
+Q Dans la commune de Noémie, la participation des jeunes a été…
++ faible, mais utile.
+- massive et immédiate.
+- nulle dès le début.
+E One in ten came, but they changed the bus timetable. | Un sur dix est venu, mais les horaires ont été modifiés.
+Q Noémie pense que l'intérêt pour la politique…
++ se développe avec le temps.
+- dépend surtout de la famille.
+- disparaît après l'adolescence.
+E Not "du jour au lendemain" (overnight): a right gives it a chance to grow. | Pas « du jour au lendemain » : il faut du temps.
+
+## unit m4ce1 | Chut, on se repose | Shh, we're resting | mock=4 n=1
+G le vacarme | un très grand bruit | din, racket
+G un casque | un appareil qu'on met sur les oreilles | headphones
+G une cure | un traitement ou un séjour pour la santé | cure, health stay
+G un luxe | une chose chère, réservée à peu de gens | luxury
+G déroutant | qui surprend et gêne | unsettling
+> Le train s'arrête, dix voyageurs descendent, et plus rien. || The train stops, ten passengers get off, and then nothing.
+> Pas de voiture, pas de musique, à peine le vent. || No cars, no music, barely the wind.
+1> C'est précisément ce « rien » qu'ils sont venus chercher à la Combe-Noire, un ancien pensionnat qui propose des séjours sans bruit. || It is precisely this "nothing" that they have come to find at La Combe-Noire, a former boarding school offering noise-free stays.
+/
+> On y parle le moins possible, on range son téléphone à l'accueil et l'on mange face à la forêt. || You talk as little as possible, leave your phone at reception and eat facing the forest.
+2> Rien de religieux là-dedans, insiste le directeur, Simon Achard : « Les gens nous arrivent fatigués, pas croyants. » || There is nothing religious about it, insists the director, Simon Achard: "People come to us tired, not devout."
+/
+> Le premier jour n'est pas le plus agréable. || The first day is not the most pleasant.
+3> Privés de leurs habitudes, certains entendent leur propre respiration et la trouvent insupportable. || Deprived of their habits, some hear their own breathing and find it unbearable.
+3> Une cliente sur cinq demande même à partir avant le dîner. || One guest in five even asks to leave before dinner.
+> Presque toutes restent. || Almost all of them stay.
+/
+> Il faut dire que le bruit ne se remarque plus à force d'être partout. || It must be said that noise is everywhere, to the point of going unnoticed.
+4> L'acousticienne Yaël Simon le compare à une odeur : « On cesse de la sentir, mais le corps, lui, continue de réagir. » || Acoustics expert Yaël Simon compares it to a smell: "You stop noticing it, but the body goes on reacting."
+4> Mauvais sommeil, irritation, difficultés à se concentrer : la liste est connue des médecins. || Poor sleep, irritability, trouble concentrating: doctors know the list.
+/
+> Reste que ce repos a un prix : quatre cents euros le week-end. || Even so, this rest has a price: four hundred euros a weekend.
+5> « Le silence est devenu un produit, regrette Yaël Simon. Ceux qui vivent au bord d'une autoroute sont aussi ceux qui ne peuvent pas se l'offrir. » || "Silence has become a product," Yaël Simon regrets. "Those who live beside a motorway are also those who can't afford it."
+6> Elle préférerait que l'on ralentisse les voitures et que l'on isole les écoles. || She would rather cars were slowed down and schools were soundproofed.
+/
+> Simon Achard entend la critique ; il réserve désormais quelques chambres à prix réduit. || Simon Achard hears the criticism; he now keeps a few rooms at a reduced price.
+/
+> Le dimanche soir, sur le quai, personne ne se précipite sur son écran. || On Sunday evening, on the platform, nobody rushes to their screen.
+7> Puis un haut-parleur annonce un retard, une sonnerie retentit, et le monde reprend sa place, plus fort qu'avant. || Then a loudspeaker announces a delay, a ringtone goes off, and the world takes back its place, louder than before.
+Q Que viennent chercher les clients à la Combe-Noire ?
++ Le calme.
+- Des rencontres.
+- Une activité sportive.
+E "Des séjours sans bruit". | « Des séjours sans bruit ».
+Q Le directeur précise que ces séjours…
++ n'ont pas de but spirituel.
+- s'adressent aux croyants.
+- sont conseillés par des médecins.
+E "Rien de religieux là-dedans." | « Rien de religieux là-dedans ».
+Q Le premier jour, certains clients…
++ supportent mal l'expérience.
+- dorment toute la journée.
+- refusent de donner leur téléphone.
+E They find their own breathing "insupportable" and some ask to leave. | « Insupportable » ; une cliente sur cinq veut partir.
+Q La comparaison avec une odeur sert à expliquer que le bruit…
++ nous affecte sans que nous en ayons conscience.
+- disparaît avec l'habitude.
+- vient souvent de la nature.
+E We stop noticing it, but "le corps continue de réagir". | « On cesse de la sentir, mais le corps continue de réagir ».
+Q Que critique Yaël Simon ?
++ Une inégalité entre les personnes.
+- La qualité de l'accueil.
+- Le manque de clients.
+E Those most exposed to noise are those who cannot pay for quiet. | Ceux qui subissent le bruit ne peuvent pas s'offrir le silence.
+Q Quelle solution défend-elle ?
++ Agir sur les causes du bruit.
+- Ouvrir d'autres centres de repos.
+- Distribuer des casques dans les écoles.
+E Slow the cars, insulate the schools: act where noise starts and is suffered. | Ralentir les voitures, isoler les écoles : agir à la source.
+Q La fin de l'article souligne…
++ le contraste entre le séjour et la vie quotidienne.
+- la joie de retrouver la ville.
+- la mauvaise organisation des trains.
+E The world comes back "plus fort qu'avant". | Le monde revient « plus fort qu'avant » : c'est un contraste.
+
+## unit m4ce2 | À l'école, une langue de plus ou de trop ? | One language too many at school? | mock=4 n=2
+G une langue régionale | une langue parlée dans une région | regional language
+G bilingue | qui parle deux langues | bilingual
+G transmettre | donner à la génération suivante | to pass on
+G un effectif | le nombre d'élèves | enrolment, numbers
+G un atout | un avantage | asset
+> Dans la cour, on se dispute un ballon en français. || In the playground, they argue over a ball in French.
+> Une fois la porte de la classe franchie, les mêmes enfants demandent un crayon dans la langue de leurs arrière-grands-parents. || Once through the classroom door, the same children ask for a pencil in their great-grandparents' language.
+1> À l'école de Kervalen, la moitié des cours se déroule depuis six ans dans la langue de la région. || At the school in Kervalen, half the lessons have been taught in the regional language for six years.
+/
+2> L'idée n'est pas venue des anciens, comme on pourrait le croire, mais de jeunes parents qui ne la parlent pas eux-mêmes. || The idea did not come from older people, as you might think, but from young parents who do not speak it themselves.
+> « Ma grand-mère était punie quand elle la parlait à l'école, raconte Élodie Le Bris. Elle a cessé, et la chaîne s'est rompue. » || "My grandmother was punished when she spoke it at school," says Élodie Le Bris. "She stopped, and the chain was broken."
+/
+> Au début, l'inspection s'est interrogée : ces élèves n'allaient-ils pas prendre du retard en français ? || At first, the school inspectors wondered: wouldn't these pupils fall behind in French?
+3> Les évaluations menées en fin de primaire ont plutôt rassuré. || The assessments at the end of primary school were rather reassuring.
+3> Les résultats sont comparables à ceux des écoles voisines, un peu meilleurs en calcul, sans que l'on sache bien pourquoi. || Results are comparable to those of neighbouring schools, slightly better in arithmetic, though no one really knows why.
+/
+> Le directeur, Yann Prigent, se garde bien d'en faire un miracle. || The head, Yann Prigent, is careful not to call it a miracle.
+4> « Nos classes comptent quinze élèves. Mettez n'importe qui dans ces conditions, il progressera. » || "Our classes have fifteen pupils. Put anyone in these conditions and they'll make progress."
+/
+> Le vrai souci est ailleurs. || The real concern lies elsewhere.
+5> Faute d'enseignants formés, deux postes sont restés vides cette année, et le collège n'offre qu'une heure par semaine. || For lack of trained teachers, two posts stayed vacant this year, and the middle school offers only one hour a week.
+5> « On apprend à nager à des enfants, puis on vide la piscine », ironise une mère. || "They teach children to swim, then empty the pool," one mother remarks drily.
+/
+> D'autres familles, enfin, s'opposent au projet. || Other families, finally, oppose the project.
+6> Un père aurait préféré davantage d'anglais, « une langue qui sert à quelque chose ». || One father would have preferred more English, "a language that is actually useful".
+> Le mot a fait bondir Élodie. || The word made Élodie jump.
+7> « À quoi sert une langue ? Mon fils a chanté avec ma grand-mère, trois mois avant qu'elle disparaisse. Je n'ai pas besoin d'une autre réponse. » || "What use is a language? My son sang with my grandmother, three months before she passed away. I don't need any other answer."
+Q À l'école de Kervalen, la langue régionale est…
++ utilisée pour enseigner.
+- réservée à la récréation.
+- proposée après les cours.
+E Half the lessons take place in it. In the playground they speak French. | « La moitié des cours se déroule » dans cette langue.
+Q Qui est à l'origine du projet ?
++ Des parents qui ignorent cette langue.
+- Des grands-parents de la région.
+- L'inspection de l'école.
+E "Pas des anciens, comme on pourrait le croire, mais de jeunes parents qui ne la parlent pas." | « Pas des anciens… mais de jeunes parents qui ne la parlent pas ».
+Q Les évaluations ont montré que les élèves…
++ ne sont pas désavantagés.
+- ont du retard en français.
+- sont meilleurs dans toutes les matières.
+E Results are comparable, slightly better in arithmetic only. | Les résultats sont « comparables » aux autres écoles.
+Q Comment le directeur explique-t-il ces résultats ?
++ Par le petit nombre d'élèves.
+- Par le talent des enseignants.
+- Par l'aide des familles.
+E Fifteen pupils per class: anyone would improve. | « Nos classes comptent quinze élèves ».
+Q L'image de la piscine critique…
++ le manque de suite après l'école primaire.
+- l'absence d'activités sportives.
+- la difficulté de la langue.
+E Teach children to swim, then empty the pool: the effort has no follow-up. | On commence un apprentissage, puis on ne permet pas de le continuer.
+Q Le père opposé au projet juge cette langue…
++ peu utile.
+- trop difficile.
+- mal enseignée.
+E He wants English, "une langue qui sert à quelque chose". | Il veut « une langue qui sert à quelque chose ».
+Q Pour Élodie, l'intérêt de cette langue est surtout…
++ affectif.
+- économique.
+- scolaire.
+E Her answer is a family memory: her son sang with her grandmother. | Sa réponse est un souvenir de famille.
+
+## unit m4ce3 | Mon chien au bureau | My dog at the office | mock=4 n=3
+L Une entreprise a autorisé les animaux sur le lieu de travail. Trois salariés donnent leur avis.
+G détendre | rendre calme | to relax
+G aboyer | crier, pour un chien | to bark
+G une allergie | une réaction du corps | allergy
+G l'ambiance | l'atmosphère d'un lieu | atmosphere
+> **Capucine, 33 ans, comptable** || Capucine, 33, accountant
+> Je n'ai pas d'animal et je n'en veux pas. || I have no pet and I don't want one.
+1> Mais depuis que Biscotte dort sous la photocopieuse, des collègues qui s'ignoraient se parlent. || But since Biscotte started sleeping under the photocopier, colleagues who used to ignore each other talk.
+2> La direction paie des consultants pour obtenir ce qu'un vieux chien réussit gratuitement. || Management pays consultants to get what an old dog manages for free.
+/
+> **Rémi, 45 ans, technicien** || Rémi, 45, technician
+3> Personne ne m'a posé la question avant d'afficher la nouvelle. || Nobody asked me before the news was put up.
+> Or je suis allergique, et je passe mes journées la fenêtre ouverte, même en février. || Yet I'm allergic, and I spend my days with the window open, even in February.
+> Quand j'en parle, on me répond en riant que le chien était là avant moi. || When I mention it, they laugh and say the dog was here before me.
+4> Je n'ai rien contre les bêtes ; j'en ai contre les décisions prises sans ceux qui les subissent. || I have nothing against animals; I do have something against decisions made without those who suffer from them.
+/
+> **Hortense, 57 ans, responsable d'équipe** || Hortense, 57, team leader
+> L'essai devait durer un mois, il en a duré six. || The trial was meant to last a month; it lasted six.
+5> Nous avons fini par écrire des règles : deux animaux au maximum, un étage sans animaux, et un maître qui sort dès que ça aboie. || We ended up writing rules: two animals at most, one animal-free floor, and an owner who goes out as soon as there's barking.
+6> Franchement, le plus dur n'a pas été d'éduquer les chiens. || Frankly, the hardest part wasn't training the dogs.
+Q Selon Capucine, la présence du chien…
++ rapproche les collègues.
+- dérange les clients.
+- fait perdre du temps.
+E Colleagues who ignored each other now talk. | « Des collègues qui s'ignoraient se parlent ».
+Q Capucine parle des consultants pour…
++ se moquer de la direction.
+- demander une formation.
+- expliquer le règlement.
+E The dog does for free what consultants are paid for: gentle mockery. | Le chien fait « gratuitement » ce que l'on paie cher : c'est une moquerie.
+Q Que reproche Rémi à l'entreprise ?
++ De ne pas l'avoir consulté.
+- De refuser son chien.
+- De chauffer trop peu les bureaux.
+E "Personne ne m'a posé la question." | « Personne ne m'a posé la question ».
+Q Rémi veut faire comprendre que…
++ son problème n'est pas le chien lui-même.
+- les animaux sont dangereux.
+- ses collègues sont plus âgés que lui.
+E Nothing against animals, but against decisions made without those concerned. | « Je n'ai rien contre les bêtes » : il critique la façon de décider.
+Q Hortense explique que l'entreprise a…
++ fixé des limites claires.
+- mis fin à l'essai.
+- accepté tous les animaux.
+E "Nous avons fini par écrire des règles". | « Nous avons fini par écrire des règles ».
+Q Que laisse entendre la dernière phrase d'Hortense ?
++ Les humains ont posé plus de problèmes que les chiens.
+- Les chiens étaient mal élevés.
+- Elle regrette d'avoir un animal.
+E If training the dogs was not the hardest part, dealing with people was. It is implied, not said. | C'est un sous-entendu : le plus difficile, c'étaient les humains.
