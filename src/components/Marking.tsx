@@ -1,9 +1,9 @@
-import { Copy, Minus, Plus, Sparkles, Square } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { sampleError, claudeSample, type Sample } from "../lib/claude";
-import { fmt, gridTotal } from "../lib/score";
+import { gridTotal } from "../lib/score";
 import type { GridRow } from "../lib/types";
-import { Bar, Explain, Roll } from "./ui";
+import { num } from "./Questions";
+import { Explain } from "./ui";
 
 /** The official grid, to fill in yourself or with Claude's marks as a starting point. */
 export function Grid({ rows, value, onChange, note }: { rows: GridRow[]; value: number[] | undefined; onChange: (v: number[]) => void; note?: string }) {
@@ -12,24 +12,23 @@ export function Grid({ rows, value, onChange, note }: { rows: GridRow[]; value: 
   const total = gridTotal(v, rows);
   return (
     <div>
-      <div className="mb-1 flex items-end justify-between"><span className="text-[13px] text-muted">Your marks, in half points</span><span className="leading-none"><Roll text={fmt(total)} className="text-[30px] font-semibold" /><span className="num text-[16px] text-muted">/25</span></span></div>
+      <div className="mb-4 flex items-end justify-between gap-4 border-b-[1.5px] border-ink pb-4"><span className="meta">Your marks, in half points</span><span className="tnum text-[2.8rem] leading-none font-extrabold tracking-tight">{num(total)}<span className="meta text-[1.1rem] tracking-normal"> / 25</span></span></div>
       <div className="divide-y divide-line">
         {rows.map(([name, max, fr, en], i) => (
-          <div key={name} className="py-3">
-            <div className="flex items-center gap-3">
-              <span lang="fr" className="min-w-0 flex-1 text-[14px] leading-snug font-medium">{name}</span>
-              <span className="inline-flex shrink-0 items-center rounded-md border border-line-strong">
-                <button type="button" aria-label={`Less for ${name}`} className="px-2.5 py-1.5 text-ink-2 hover:bg-hover" onClick={() => set(i, v[i] - 0.5)}><Minus size={13} /></button>
-                <span className="num w-14 text-center text-[13.5px]"><b className="font-semibold">{fmt(v[i])}</b><span className="text-muted">/{max}</span></span>
-                <button type="button" aria-label={`More for ${name}`} className="px-2.5 py-1.5 text-ink-2 hover:bg-hover" onClick={() => set(i, v[i] + 0.5)}><Plus size={13} /></button>
+          <div key={name} className="py-4">
+            <div className="mb-2 flex items-start gap-4">
+              <span lang="fr" className="min-w-0 flex-1 pt-1.5 font-bold">{name}</span>
+              <span className="flex shrink-0 items-center gap-1.5">
+                <button type="button" aria-label={`Less for ${name}`} className="btn-small" disabled={v[i] <= 0} onClick={() => set(i, v[i] - 0.5)}>−</button>
+                <span className="tnum w-16 text-center"><b className="text-[1.15rem] font-extrabold">{num(v[i])}</b><span className="meta"> / {num(max)}</span></span>
+                <button type="button" aria-label={`More for ${name}`} className="btn-small" disabled={v[i] >= max} onClick={() => set(i, v[i] + 0.5)}>+</button>
               </span>
             </div>
-            <Bar value={v[i] / max} className="my-2" label={name} />
-            <Explain en={en} fr={fr} className="!text-[12.5px]" />
+            <Explain en={en} fr={fr} className="text-[.95rem] text-ink-2" />
           </div>
         ))}
       </div>
-      {note && <p className="mt-2 text-[12px] text-muted">{note}</p>}
+      {note && <p className="meta mt-3">{note}</p>}
     </div>
   );
 }
@@ -67,13 +66,13 @@ ${rows.map((r, i) => `${i + 1}. ${r[0]} | max ${r[1]} | ${r[2]}`).join("\n")}`;
   };
   if (!sample)
     return (
-      <div className="mb-5">
+      <div className="mb-8">
         <div className="flex flex-wrap items-center gap-2">
-          <button type="button" className="btn btn-line" disabled={!text.trim()} onClick={() => void copy()}><Copy size={15} />{copied ? "Copied" : "Copy it for Claude to mark"}</button>
-          <a href="https://claude.ai/new" target="_blank" rel="noreferrer" className="btn btn-ghost">Open Claude</a>
+          <button type="button" className="btn" disabled={!text.trim()} onClick={() => void copy()}>{copied ? "Copied" : "Copy it for Claude to mark"}</button>
+          <a href="https://claude.ai/new" target="_blank" rel="noreferrer" className="btn btn-soft">Open Claude</a>
         </div>
-        <p className="mt-1.5 text-[12px] text-muted">Copies your text with the task and the grid. Paste it into a chat, then fill in the marks below.</p>
-        {err && <p className="mt-2 rounded-md bg-pen-soft px-2.5 py-1.5 text-[13px] text-pen">{err}</p>}
+        <p className="meta mt-2.5">Copies your text with the task and the grid. Paste it into a chat, then fill in the marks below.</p>
+        {err && <p role="alert" className="mt-3 font-semibold text-bad">{err}</p>}
       </div>
     );
   const run = async () => {
@@ -97,17 +96,17 @@ Answer with JSON only, in this shape:
     setBusy(false);
   };
   return (
-    <div className="mb-5">
-      {busy ? <button type="button" className="btn btn-line" onClick={() => ctl.current?.abort()}><Square size={13} />Marking… tap to stop</button>
-        : <button type="button" className="btn btn-primary" disabled={!text.trim()} onClick={() => void run()}><Sparkles size={15} />{out ? "Mark it again" : "Mark it with Claude"}</button>}
-      <p className="mt-1.5 text-[12px] text-muted">Claude fills in the grid and corrects your French. It is a second opinion, not an official mark.</p>
-      {err && <p className="mt-2 rounded-md bg-pen-soft px-2.5 py-1.5 text-[13px] text-pen">{err}</p>}
+    <div className="mb-8">
+      {busy ? <button type="button" className="btn" onClick={() => ctl.current?.abort()}>Marking… tap to stop</button>
+        : <button type="button" className="btn btn-main" disabled={!text.trim()} onClick={() => void run()}>{out ? "Mark it again" : "Mark it with Claude"}</button>}
+      <p className="meta mt-2.5">Claude fills in the grid and corrects your French. It is a second opinion, not an official mark.</p>
+      {err && <p role="alert" className="mt-3 font-semibold text-bad">{err}</p>}
       {out && (
-        <div className="rise mt-3 space-y-4">
-          <div className="rounded-lg bg-accent-soft px-3 py-2.5"><Explain en={out.en} fr={out.fr} /></div>
-          {out.fixes.length > 0 && <div><div className="label mb-1">Corrections</div><ul className="divide-y divide-line">{out.fixes.map((f, i) => (
-            <li key={i} className="py-2 text-[14px]"><span lang="fr"><s className="text-pen">{String(f.from)}</s> <b className="font-semibold text-good">{String(f.to)}</b></span><Explain en={String(f.en ?? "")} fr={String(f.fr ?? "")} className="mt-0.5 !text-[12.5px]" /></li>))}</ul></div>}
-          {out.next.length > 0 && <div><div className="label mb-1">Work on next</div><ul className="space-y-1.5">{out.next.map((n, i) => <li key={i}><Explain en={String(n.en ?? "")} fr={String(n.fr ?? "")} /></li>)}</ul></div>}
+        <div className="rise mt-5 space-y-6">
+          <div className="note"><Explain en={out.en} fr={out.fr} /></div>
+          {out.fixes.length > 0 && <div><h3 className="mb-1 font-bold">Corrections</h3><ul className="divide-y divide-line">{out.fixes.map((f, i) => (
+            <li key={i} className="py-3"><span lang="fr"><s className="text-bad">{String(f.from)}</s> <b className="text-good">{String(f.to)}</b></span><Explain en={String(f.en ?? "")} fr={String(f.fr ?? "")} className="mt-1 text-[.95rem]" /></li>))}</ul></div>}
+          {out.next.length > 0 && <div><h3 className="mb-1 font-bold">Work on next</h3><ul className="space-y-1.5">{out.next.map((n, i) => <li key={i}><Explain en={String(n.en ?? "")} fr={String(n.fr ?? "")} /></li>)}</ul></div>}
         </div>
       )}
     </div>

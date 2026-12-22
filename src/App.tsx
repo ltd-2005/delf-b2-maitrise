@@ -1,87 +1,66 @@
-import { MotionConfig } from "motion/react";
-import { useCallback, useEffect, useLayoutEffect, useState } from "react";
-import { AddCourse } from "./components/AddCourse";
+import { useEffect, useState } from "react";
+import { ActivityView } from "./components/ActivityView";
+import { CardsSession } from "./components/CardsSession";
+import { MockPart } from "./components/MockPart";
 import { Palette } from "./components/Palette";
-import { Shell } from "./components/Shell";
-import { Toasts } from "./components/ui";
-import { Workspace } from "./components/Workspace";
-import { hot } from "./lib/claude";
-import { PackContext, packSource } from "./lib/content";
-import { EASE, sec } from "./lib/motion";
-import { NAV, sectionOf } from "./lib/nav";
-import { scrollToSection, useScrollSpy } from "./lib/scroll-spy";
-import { OpenContext } from "./lib/session";
-import { getState, setSetting } from "./lib/store";
-import { useSmoothWheel } from "./lib/smooth-scroll";
+import { RedoSession } from "./components/RedoSession";
+import { Shell, To, onFind } from "./components/Shell";
+import { SpeakingStudio } from "./components/SpeakingStudio";
+import { UnitView } from "./components/UnitView";
+import { WritingStudio } from "./components/WritingStudio";
+import { Empty, Toasts } from "./components/ui";
+import { PackContext, usePack } from "./lib/content";
+import { useRoute } from "./lib/route";
+import { getState, logTime, setSetting } from "./lib/store";
 import type { Open, Pack } from "./lib/types";
-import { Cards } from "./views/Cards";
+import { ChapterPage } from "./views/ChapterPage";
+import { Home } from "./views/Home";
 import { Mocks } from "./views/Mocks";
 import { Progress } from "./views/Progress";
-import { SkillView } from "./views/SkillView";
-import { Today } from "./views/Today";
+import { Review } from "./views/Review";
 
-const VIEWS: Record<string, () => React.ReactNode> = {
-  today: () => <Today />,
-  listening: () => <SkillView skill="co" />,
-  reading: () => <SkillView skill="ce" />,
-  writing: () => <SkillView skill="pe" />,
-  speaking: () => <SkillView skill="po" />,
-  cards: () => <Cards />,
-  mocks: () => <Mocks />,
-  progress: () => <Progress />,
-};
-const OPEN_KEY = "delf-b2.open";
-const recall = (): Open | null => { try { return JSON.parse(sessionStorage.getItem(OPEN_KEY) ?? "null"); } catch { return null; } };
-
-export function App({ pack, kept }: { pack: Pack; kept?: { open?: Open | null } }) {
-  const [open, setOpen] = useState<Open | null>(() => kept?.open ?? recall());
-  const [palette, setPalette] = useState(false);
-  const target = sectionOf(location.hash);
-  const [mounted, setMounted] = useState(() => 1 + Math.max(0, NAV.findIndex((n) => n.id === target)));
-  useSmoothWheel();
-  useScrollSpy();
-
-  const show = useCallback((o: Open | null) => {
-    setOpen(o);
-    try { if (o) sessionStorage.setItem(OPEN_KEY, JSON.stringify(o)); else sessionStorage.removeItem(OPEN_KEY); } catch { /* fine */ }
-    if (o && !getState().settings.seen) setSetting("seen", 1);
-  }, []);
-  useEffect(() => { hot()?.snapshot?.(() => ({ open })); }, [open]);
-  const close = useCallback(() => show(null), [show]);
-
-  // Sections below the fold mount one at a time while the browser is idle.
+/** Counts study time while an exercise is open and you're there: ten idle minutes don't count. */
+function useStudyTime(on: boolean) {
   useEffect(() => {
-    if (mounted >= NAV.length) return;
-    const go = () => setMounted((n) => n + 1);
-    if ("requestIdleCallback" in window) { const id = requestIdleCallback(go, { timeout: 120 }); return () => cancelIdleCallback(id); }
-    const id = setTimeout(go, 60);
-    return () => clearTimeout(id);
-  }, [mounted]);
-  useLayoutEffect(() => {
-    if (!target) return;
-    scrollToSection(target, { instant: true });
-    const id = requestAnimationFrame(() => scrollToSection(target, { instant: true }));
-    return () => cancelAnimationFrame(id);
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+    if (!on) return;
+    if (!getState().settings.seen) setSetting("seen", 1);
+    let last = Date.now();
+    const seen = () => { last = Date.now(); };
+    const t = window.setInterval(() => { if (document.visibilityState === "visible" && Date.now() - last < 600000) logTime(0.5); }, 30000);
+    const kinds = ["pointerdown", "keydown", "wheel", "touchstart"];
+    for (const e of kinds) addEventListener(e, seen, { passive: true });
+    return () => { clearInterval(t); for (const e of kinds) removeEventListener(e, seen); };
+  }, [on]);
+}
+
+function Work({ o }: { o: Open }) {
+  const pack = usePack();
+  if (o.k === "cards") return <CardsSession deck={o.deck} />;
+  if (o.k === "redo") return <RedoSession />;
+  if (o.k === "mock") return <MockPart n={o.n} part={o.part} />;
+  if (o.k === "unit") { const u = pack.units.find((x) => x.id === o.id); if (u) return <UnitView u={u} />; }
+  if (o.k === "act") { const a = pack.acts.find((x) => x.id === o.id); if (a) return <ActivityView a={a} />; }
+  if (o.k === "write") { const w = pack.writing.find((x) => x.id === o.id); if (w) return <WritingStudio w={w} />; }
+  if (o.k === "speak") { const s = pack.speaking.find((x) => x.id === o.id); if (s) return <SpeakingStudio s={s} />; }
+  return <Shell><Empty><p>This exercise isn’t in the course that’s open here.</p><To to={{ p: "home" }} className="btn btn-main mt-4">Home</To></Empty></Shell>;
+}
+
+export function App({ pack }: { pack: Pack }) {
+  const r = useRoute();
+  const [find, setFind] = useState(false);
+  onFind(() => setFind(true));
+  useStudyTime(r.p === "work");
   useEffect(() => {
-    const on = (e: KeyboardEvent) => { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); setPalette((p) => !p); } };
+    const on = (e: KeyboardEvent) => { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); setFind((f) => !f); } };
     addEventListener("keydown", on);
     return () => removeEventListener("keydown", on);
   }, []);
-
   return (
-    <MotionConfig transition={{ duration: sec(0.3), ease: EASE }} reducedMotion="user">
-      <PackContext.Provider value={pack}>
-        <OpenContext.Provider value={show}>
-          <Shell onPalette={() => setPalette(true)}>
-            {packSource() === "sample" && <AddCourse />}
-            {NAV.map((n, i) => <section key={n.id} id={n.id} aria-label={n.label}>{i < mounted ? VIEWS[n.id]() : <div className="min-h-[70vh]" />}</section>)}
-          </Shell>
-          <Workspace open={open} onClose={close} />
-          <Palette open={palette} onClose={() => setPalette(false)} />
-          <Toasts />
-        </OpenContext.Provider>
-      </PackContext.Provider>
-    </MotionConfig>
+    <PackContext.Provider value={pack}>
+      {r.p === "work" ? <Work key={JSON.stringify(r.o)} o={r.o} />
+        : <Shell>{r.p === "chapter" ? <ChapterPage key={r.skill} skill={r.skill} step={r.step} /> : r.p === "mocks" ? <Mocks /> : r.p === "review" ? <Review /> : r.p === "progress" ? <Progress /> : <Home />}</Shell>}
+      <Palette open={find} onClose={() => setFind(false)} />
+      <Toasts />
+    </PackContext.Provider>
   );
 }

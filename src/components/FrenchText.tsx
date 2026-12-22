@@ -1,18 +1,19 @@
-import { Languages, Play } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
+import type { Player } from "../lib/audio";
 import { useTranslate } from "../lib/content";
 import { cx } from "../lib/motion";
 import { scrollIn } from "../lib/scroll-in";
-import { layout } from "../lib/text";
+import { layout, plain } from "../lib/text";
 import type { Para } from "../lib/types";
-import type { Player } from "../lib/audio";
+
+const from = (t: [number, number]) => Math.max(0, t[0] - 0.12);
 
 /**
- * French text you can point at. Click a sentence to hear it (when there is a recording) and see it in English.
- * `ev` marks the sentences that prove an answer; `focus` scrolls to one of them.
+ * French text you can point at. Tap a sentence to hear it (when there is a recording) and see it in English.
+ * `ev` highlights the sentences that prove an answer, `clues` numbers them by question, `focus` scrolls to one of them.
  */
-export function FrenchText({ paras, player, times, ev, focus, english = true, className }: {
-  paras: Para[]; player?: Player; times?: [number, number][]; ev?: number[]; focus?: { i: number; key: number } | null; english?: boolean; className?: string;
+export function FrenchText({ paras, player, times, ev, clues, focus, english = true }: {
+  paras: Para[]; player?: Player; times?: [number, number][]; ev?: number[]; clues?: Record<number, number[]>; focus?: { i: number; key: number } | null; english?: boolean;
 }) {
   const tr = useTranslate();
   const [open, setOpen] = useState<number | null>(null);
@@ -31,47 +32,56 @@ export function FrenchText({ paras, player, times, ev, focus, english = true, cl
     return () => { cancelAnimationFrame(a); cancelAnimationFrame(b); };
   }, [focus]);
 
-  const pick = (i: number) => {
-    if (getSelection()?.toString()) return;
-    if (english) setOpen(open === i ? null : i);
-    if (player && times?.[i]) player.playRange(Math.max(0, times[i][0] - 0.12), times[i][1] + 0.25);
-  };
+  const say = (i: number) => { if (player && times?.[i]) player.playRange(from(times[i]), times[i][1] + 0.25); };
+  const touch = english || !!player;
+  const pick = (i: number) => { if (getSelection()?.toString()) return; if (english) setOpen(open === i ? null : i); say(i); };
 
   return (
-    <div ref={box} className={className}>
+    <div ref={box}>
       {english && (
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <span className="text-[12px] text-muted">{times ? "Click a sentence to hear it and see it in English." : "Click a sentence to see it in English."}</span>
-          <button type="button" aria-pressed={all} onClick={() => setAll(!all)} className="btn btn-ghost !px-2 !py-1 !text-[12.5px]"><Languages size={14} />{all ? "Hide English" : "All in English"}</button>
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <span className="meta">{times ? "Tap a sentence to hear it and see it in English." : "Tap a sentence to see it in English."}</span>
+          <button type="button" aria-pressed={all} onClick={() => setAll(!all)} className="btn-small">All in English</button>
         </div>
       )}
-      <div lang="fr" className="fr space-y-3.5">
+      <div lang="fr" className="fr space-y-5">
         {blocks.map((b, k) => (
           <div key={k}>
-            {b.label && <div className="label mb-1">{b.label}</div>}
-            <p className={cx(b.turn && "relative pl-4 before:absolute before:left-0 before:text-muted before:content-['–']")}>
+            {b.label && <div className="sect mb-2">{b.label}</div>}
+            <p className={cx(b.turn && "relative pl-5 before:absolute before:left-0 before:text-muted before:content-['–']")}>
               {b.s.map((s) => {
-                const mark = ev?.includes(s.i);
+                const mark = ev?.includes(s.i) || !!clues?.[s.i];
                 return (
                   <span key={s.i}>
-                    <span role="button" tabIndex={0} data-i={s.i} data-on={now === s.i ? 1 : undefined} data-ev={mark ? (focus?.i === s.i ? 2 : 1) : undefined}
-                      onClick={() => pick(s.i)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(s.i); } }}
-                      className={cx("sent", s.bold && "font-semibold")}>{s.text}</span>{" "}
-                    {english && open === s.i && !all && (
-                      <span lang="en" className="rise my-1 flex items-start gap-2 rounded-lg bg-accent-soft px-3 py-1.5 text-[13.5px] leading-snug text-ink-2">
-                        {times && <button type="button" aria-label="Play this sentence" onClick={() => player?.playRange(Math.max(0, times[s.i][0] - 0.12), times[s.i][1] + 0.25)} className="mt-[2px] text-accent"><Play size={13} fill="currentColor" /></button>}
-                        <span>{tr(s.text) ?? "No translation for this one."}</span>
-                      </span>
-                    )}
+                    {clues?.[s.i]?.map((n) => <span key={n} className="clue" title={`Question ${n}`}>{n}</span>)}
+                    <span role={touch ? "button" : undefined} tabIndex={touch ? 0 : undefined} data-i={s.i} data-on={now === s.i || undefined} data-ev={mark ? (focus?.i === s.i ? 2 : 1) : undefined}
+                      onClick={touch ? () => pick(s.i) : undefined} onKeyDown={(e) => { if (touch && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(s.i); } }}
+                      className={cx(touch && "sent", s.bold && "font-bold")}>{s.text}</span>{" "}
+                    {english && open === s.i && !all && <span lang="en" className="rise my-1.5 block rounded-[10px] bg-accent-soft px-4 py-2.5 text-[.95rem] leading-snug">{tr(s.text) ?? "No translation for this one."}</span>}
                   </span>
                 );
               })}
             </p>
-            {all && <p lang="en" className="mt-1 border-l-2 border-line pl-3 text-[13.5px] leading-relaxed text-muted">{b.s.map((s) => tr(s.text) ?? "").join(" ")}</p>}
+            {all && <p lang="en" className="mt-2 border-l-2 border-line-strong pl-4 text-[.95rem] leading-relaxed text-muted">{b.s.map((s) => tr(s.text) ?? "").join(" ")}</p>}
           </div>
         ))}
       </div>
-      {english && (all || open !== null) && <p className="mt-3 text-[11.5px] text-muted">English here is a machine translation, there to help you along.</p>}
+      {english && (all || open !== null) && <p className="meta mt-4">The English is a machine translation, there to help you along.</p>}
+    </div>
+  );
+}
+
+/** The sentences that prove an answer, quoted on their own. */
+export function Proof({ paras, ev, player, times, skill }: { paras: Para[]; ev: number[]; player?: Player; times?: [number, number][]; skill: "co" | "ce" }) {
+  const tr = useTranslate();
+  const flat = useMemo(() => paras.flat(), [paras]);
+  if (!ev.length) return null;
+  const first = times?.[ev[0]], last = times?.[ev[ev.length - 1]];
+  return (
+    <div className="mt-4">
+      <div className="mb-1.5 flex items-center justify-between gap-3"><span className="meta font-bold">{skill === "co" ? "In the recording" : "In the text"}</span>{player && first && last && <button type="button" className="btn-small" disabled={!player.ready} onClick={() => player.playRange(from(first), last[1] + 0.3)}>Listen to it</button>}</div>
+      <p lang="fr" className="leading-relaxed"><mark className="box-decoration-clone rounded bg-sun-soft px-1 text-ink">{ev.map((i) => plain(flat[i] ?? "").replace(/\[\.\.\.\]/g, "[…]")).join(" ")}</mark></p>
+      <p lang="en" className="meta mt-1.5">{ev.map((i) => tr(plain(flat[i] ?? "")) ?? "").join(" ")}</p>
     </div>
   );
 }

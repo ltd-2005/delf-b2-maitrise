@@ -1,6 +1,6 @@
 # Maîtrise DELF B2
 
-A study app for the DELF B2 exam: a plan that reshapes itself around your exam date, listening and reading practice with explanations in English and French, a writing studio, a speaking studio, spaced-repetition cards and timed mock exams.
+A study app for the DELF B2 exam, organised chapter by chapter like a textbook, for desktop and phone: a plan that reshapes itself around your exam date, listening and reading practice with explanations in English and French, a writing studio, a speaking studio, spaced-repetition cards and timed mock exams.
 
 This repository holds the engine only. The course itself (texts, recordings, answers and explanations drawn from a textbook) is copyrighted, so it is not here and `.gitignore` keeps it out. Without it, the app opens with a tiny original sample.
 
@@ -43,5 +43,7 @@ tar --format=ustar -cf delf-b2.course -C public content audio
 - `src/lib/srs.ts` decides when cards and missed questions come back, never later than the exam.
 - `src/lib/store.ts` keeps progress in the browser and, when the app runs as a Claude artifact, with the reader's account. Copies are merged entry by entry.
 - `src/lib/claude.ts` lists what the page can ask of Claude (marking a text, saving). Each is optional.
-- `src/lib/smooth-scroll.ts` and `src/lib/scroll-spy.ts` are the scrolling; `src/lib/motion.ts` holds the one speed dial.
-- `src/components` has the exercise screens, `src/views` the sections of the page.
+- `src/lib/chapters.ts` holds the shape of the book: four skill chapters, each with four steps (understand, prepare, practise, ready), then the mock exams.
+- `src/lib/route.ts` gives every screen its own address, so Back, reload and bookmarks work.
+- `src/components/Stage.tsx` is the exercise screen: text beside questions on a wide screen, two tabs on a phone. `Results.tsx` shows each answer with the sentence that proves it.
+- `src/views` has the pages, `src/components` everything they are made of.

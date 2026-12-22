@@ -1,0 +1,13 @@
+{
+  "name": "Maîtrise DELF B2",
+  "short_name": "DELF B2",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#1e4db7",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

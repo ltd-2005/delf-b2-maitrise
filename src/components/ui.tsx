@@ -1,205 +1,95 @@
-import { AnimatePresence, motion } from "motion/react";
-import { Check, ChevronDown, X } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
-import { EASE, cx, ms, sec } from "../lib/motion";
+import { cx } from "../lib/motion";
 import { useExplain } from "../lib/store";
-import { SKILL_NAME } from "../lib/plan";
-import type { Skill } from "../lib/types";
+import { both } from "../lib/text";
 
-export const COLOR: Record<string, string> = { co: "var(--co)", ce: "var(--ce)", pe: "var(--pe)", po: "var(--po)", abr: "var(--muted)" };
+export const Check = ({ size = 14 }: { size?: number }) => <svg viewBox="0 0 16 16" width={size} height={size} fill="none" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.8" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>;
+export const Cross = ({ size = 13 }: { size?: number }) => <svg viewBox="0 0 16 16" width={size} height={size} fill="none" aria-hidden="true"><path d="M3.8 3.8l8.4 8.4M12.200 3.8l-8.400 8.400" stroke="currentColor" strokeWidth="2.600" strokeLinecap="round" /></svg>;
 
-export function Page({ children }: { children: ReactNode }) {
-  return <div className="mx-auto max-w-[1240px] px-5 pt-8 pb-6 md:px-10">{children}</div>;
-}
-
-export function PageHeader({ eyebrow, title, lede, actions }: { eyebrow: string; title: string; lede?: ReactNode; actions?: ReactNode }) {
+export function Section({ title, sub, action, children, className }: { title: ReactNode; sub?: ReactNode; action?: ReactNode; children: ReactNode; className?: string }) {
   return (
-    <div className="mb-8 flex flex-wrap items-end justify-between gap-3">
-      <div className="min-w-0">
-        <div className="label mb-1.5">{eyebrow}</div>
-        <h1 className="display title text-[34px] font-semibold md:text-[40px]">{title}</h1>
-        {lede && <p className="mt-2 max-w-[640px] text-[15px] text-ink-2">{lede}</p>}
-      </div>
-      {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
-    </div>
-  );
-}
-
-export function Section({ title, note, action, children, className }: { title: string; note?: ReactNode; action?: ReactNode; children: ReactNode; className?: string }) {
-  return (
-    <section className={cx("mb-8", className)}>
-      <div className="mb-2.5 flex items-center justify-between gap-2 border-b border-line pb-1.5">
-        <h2 className="text-[13px] font-semibold text-ink-2">{title}{note != null && <span className="num font-normal text-muted"> · {note}</span>}</h2>
-        {action}
-      </div>
+    <section className={cx("mt-12", className)}>
+      <div className="mb-4 flex flex-wrap items-end justify-between gap-x-4 gap-y-2"><div><h2 className="h2">{title}</h2>{sub && <p className="meta mt-1">{sub}</p>}</div>{action}</div>
       {children}
     </section>
   );
 }
 
-export function Fold({ title, note, open: initial = false, children, id }: { title: ReactNode; note?: ReactNode; open?: boolean; children: ReactNode; id?: string }) {
+/** Content that opens and closes under its own title. With an id, it remembers. */
+export function Fold({ title, note, open: initial = false, children, id, className }: { title: ReactNode; note?: ReactNode; open?: boolean; children: ReactNode; id?: string; className?: string }) {
   const [open, setOpen] = useState(() => { try { const v = id && localStorage.getItem(`delf-b2.fold.${id}`); return v ? v === "1" : initial; } catch { return initial; } });
+  const box = useId();
   const flip = () => { setOpen(!open); try { if (id) localStorage.setItem(`delf-b2.fold.${id}`, open ? "0" : "1"); } catch { /* not remembered */ } };
   return (
-    <div className="mb-5">
-      <button type="button" aria-expanded={open} onClick={flip} className="flex w-full items-center gap-1.5 border-b border-line pb-1.5 text-left text-[13px] font-semibold text-ink-2 hover:text-ink">
-        <ChevronDown size={15} className={cx("shrink-0 text-muted", !open && "-rotate-90")} />
-        <span>{title}{note != null && <span className="num font-normal text-muted"> · {note}</span>}</span>
+    <div className={cx("panel mb-3", className)}>
+      <button type="button" aria-expanded={open} aria-controls={box} onClick={flip} className="flex min-h-[52px] w-full items-center gap-3 rounded-[inherit] px-4 py-2.5 text-left font-bold">
+        <span className="min-w-0 flex-1">{title}{note != null && <span className="meta tnum ml-2 font-medium">{note}</span>}</span>
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true" className={cx("shrink-0 transition-transform", open && "rotate-180")}><path d="M3 5.500l5 5 5-5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </button>
-      <AnimatePresence initial={false}>
-        {open && (
-          <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: sec(0.28), ease: EASE }} className="-mx-[10px] overflow-hidden px-[10px]">
-            <div className="pt-2">{children}</div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <Reveal show={open} id={box}><div className="px-4 pt-1 pb-5">{children}</div></Reveal>
     </div>
   );
 }
 
-export function Reveal({ show, children }: { show: boolean; children: ReactNode }) {
-  return (
-    <AnimatePresence initial={false}>
-      {show && (
-        <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: sec(0.34), ease: EASE }} className="overflow-hidden">
-          {children}
-        </motion.div>
-      )}
-    </AnimatePresence>
-  );
-}
+export const Reveal = ({ show, children, id }: { show: boolean; children: ReactNode; id?: string }) => <div id={id} className="fold" data-open={show || undefined}><div>{children}</div></div>;
 
 export function Segmented<T extends string | number>({ value, options, onChange, label }: { value: T; options: { value: T; label: string }[]; onChange: (v: T) => void; label: string }) {
-  const id = useId();
-  return (
-    <div role="group" aria-label={label} className="inline-flex max-w-full rounded-[10px] bg-hover p-[3px]">
-      {options.map((o) => (
-        <button key={o.value} type="button" aria-pressed={value === o.value} onClick={() => onChange(o.value)}
-          className={cx("press relative rounded-[7px] px-2.5 py-1 text-[13px] whitespace-nowrap", value === o.value ? "text-ink font-medium" : "text-muted hover:text-ink")}>
-          {value === o.value && <motion.span layoutId={`seg-${id}`} className="absolute inset-0 rounded-[7px] bg-surface shadow-card" transition={{ duration: sec(0.32), ease: EASE }} />}
-          <span className="relative">{o.label}</span>
-        </button>
-      ))}
-    </div>
-  );
+  return <div role="group" aria-label={label} className="seg">{options.map((o) => <button key={o.value} type="button" aria-pressed={value === o.value} onClick={() => onChange(o.value)}>{o.label}</button>)}</div>;
 }
 
-export function DoneMark({ on, color = "var(--accent)" }: { on: boolean; color?: string }) {
-  return (
-    <span aria-hidden="true" className="relative inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border-[1.5px]"
-      style={{ borderColor: on ? color : "var(--line-strong)", background: on ? color : "transparent" }}>
-      {on && <svg viewBox="0 0 16 16" width={14} height={14} fill="none"><path d="M3.5 8.5l3 3 6-7" stroke="var(--surface)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="pen-stroke" style={{ ["--len" as string]: 16 }} /></svg>}
-    </span>
-  );
+export function Tick({ on, onChange, children }: { on: boolean; onChange: (v: boolean) => void; children: ReactNode }) {
+  return <button type="button" role="checkbox" aria-checked={on} onClick={() => onChange(!on)} className="flex w-full items-start gap-3 rounded-md py-1.5 text-left"><span className="tick">{on && <Check />}</span><span className="min-w-0 flex-1">{children}</span></button>;
 }
 
-export const Dot = ({ skill, size = 8 }: { skill: string; size?: number }) => <span className="inline-block shrink-0 rounded-full" style={{ width: size, height: size, background: COLOR[skill] }} />;
-
-export function Bar({ value, color = "var(--accent)", className, label }: { value: number; color?: string; className?: string; label?: string }) {
-  const pct = Math.max(0, Math.min(1, value)) * 100;
-  return (
-    <div role="progressbar" aria-label={label} aria-valuenow={Math.round(pct)} aria-valuemin={0} aria-valuemax={100} className={cx("relative h-1.5 w-full overflow-hidden rounded-full bg-hover", className)}>
-      <motion.div className="absolute inset-y-0 left-0 rounded-full" style={{ background: color }} initial={false} animate={{ width: `${pct}%` }} transition={{ duration: sec(0.6), ease: EASE }} />
-    </div>
-  );
+export function Meter({ value, label, className }: { value: number; label: string; className?: string }) {
+  const pct = Math.round(Math.max(0, Math.min(1, value)) * 100);
+  return <div role="progressbar" aria-label={label} aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} className={cx("meter", className)}><i style={{ width: `${pct}%` }} /></div>;
 }
 
-function Wheel({ d, fresh }: { d: number; fresh: boolean }) {
-  const [shown, setShown] = useState(fresh ? 0 : d);
-  useEffect(() => {
-    if (shown === d) return;
-    let b = 0;
-    const a = requestAnimationFrame(() => (b = requestAnimationFrame(() => setShown(d))));
-    return () => { cancelAnimationFrame(a); cancelAnimationFrame(b); };
-  }, [d, shown]);
-  return (
-    <span className="roll-cell"><span className="invisible">{d}</span>
-      <span className="roll-wheel" style={{ transform: `translate3d(0, ${-shown * 10}%, 0)` }}>{"0123456789".split("").map((x) => <span key={x}>{x}</span>)}</span>
-    </span>
-  );
-}
-export function Roll({ text, className }: { text: string | number; className?: string }) {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-  const chars = Array.from(String(text)), n = chars.length;
-  return (
-    <span className={cx("roll num", className)}><span className="sr-only">{text}</span>
-      <span aria-hidden="true">{chars.map((c, i) => (/\d/.test(c) ? <Wheel key={`d${n - i}`} d={+c} fresh={mounted} /> : <span key={`c${n - i}${c}`}>{c}</span>))}</span>
-    </span>
-  );
-}
+export const Empty = ({ children }: { children: ReactNode }) => <div className="empty">{children}</div>;
 
-export function Ledger({ cells }: { cells: { label: string; value: ReactNode; sub?: ReactNode; tone?: "good" | "pen" }[] }) {
-  return (
-    <div className="mb-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line lg:grid-cols-4">
-      {cells.map((c) => (
-        <div key={c.label} className="bg-surface px-4 py-3.5 md:px-5 md:py-4">
-          <div className="label">{c.label}</div>
-          <div className={cx("num mt-1 text-[24px] font-semibold leading-tight md:text-[26px]", c.tone === "good" && "text-good", c.tone === "pen" && "text-pen")}>{c.value}</div>
-          {c.sub && <div className="mt-0.5 text-[11.5px] text-muted">{c.sub}</div>}
-        </div>
-      ))}
-    </div>
-  );
-}
-
-export const Empty = ({ children }: { children: ReactNode }) => <div className="rounded-xl border border-dashed border-line-strong px-4 py-6 text-center text-[13.5px] text-muted">{children}</div>;
-
-export function Confirm({ children, onConfirm, className }: { children: ReactNode; onConfirm: () => void; className?: string }) {
+/** Two taps instead of a pop-up, for things you can't take back. */
+export function Confirm({ children, onConfirm }: { children: ReactNode; onConfirm: () => void }) {
   const [armed, setArmed] = useState(false);
   const t = useRef(0);
   useEffect(() => () => clearTimeout(t.current), []);
   return (
-    <button type="button" className={cx("btn", armed ? "!bg-pen !text-white dark:!text-bg" : "btn-ghost text-pen", className)}
+    <button type="button" className={cx("btn-small", armed && "!border-bad !bg-bad !text-surface")}
       onClick={() => { clearTimeout(t.current); if (armed) { setArmed(false); onConfirm(); } else { setArmed(true); t.current = window.setTimeout(() => setArmed(false), 3500); } }}>
       {armed ? "Tap again to confirm" : children}
     </button>
   );
 }
 
+export function Dialog({ open, title, children, onClose }: { open: boolean; title: string; children: ReactNode; onClose: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => { const d = ref.current; if (open && !d?.open) d?.showModal(); if (!open && d?.open) d.close(); }, [open]);
+  return <dialog ref={ref} aria-label={title} onClose={onClose} onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>{open && <><h2 className="h2 mb-2">{title}</h2>{children}</>}</dialog>;
+}
+
 /** An explanation in English and in French, following the language setting. */
 export function Explain({ en, fr, className }: { en: string; fr: string; className?: string }) {
   const lang = useExplain();
   return (
-    <div className={cx("space-y-1 text-[13.5px] leading-relaxed text-ink-2", className)}>
-      {lang !== "fr" && en && <p><b className="label mr-1.5 !text-[10px]">EN</b>{en}</p>}
-      {lang !== "en" && fr && <p lang="fr"><b className="label mr-1.5 !text-[10px]">FR</b>{fr}</p>}
+    <div className={cx("space-y-1.5", className)}>
+      {(lang !== "en" || !en) && fr && <p lang="fr">{fr}</p>}
+      {(lang !== "fr" || !fr) && en && (en !== fr || lang === "en") && <p lang="en" className={cx(lang === "both" && fr && "text-[.94em] text-muted")}>{en}</p>}
     </div>
   );
 }
+/** The same, from a "French~English" pair. */
+export function Pair({ s, className }: { s: string; className?: string }) { const [fr, en] = both(s); return <Explain fr={fr} en={en} className={className} />; }
 
-export const SkillTag = ({ skill }: { skill: Skill }) => (
-  <span className="inline-flex items-center gap-1.5 text-[12px] text-muted"><Dot skill={skill} size={7} />{SKILL_NAME[skill]}</span>
-);
+export const List = ({ items }: { items: string[] }) => <ul className="space-y-3">{items.map((x) => <li key={x} className="flex gap-3"><span aria-hidden="true" className="mt-[10px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" /><Pair s={x} className="!space-y-0.5" /></li>)}</ul>;
 
-export function Chip({ on, onClick, children }: { on?: boolean; onClick?: () => void; children: ReactNode }) {
-  return <button type="button" aria-pressed={on} onClick={onClick} className={cx("press rounded-full border px-2.5 py-0.5 text-[12.5px]", on ? "border-ink bg-ink text-bg" : "border-line text-ink-2 hover:bg-hover")}>{children}</button>;
-}
-
-// ——— Toasts ———
-type Toast = { id: number; text: string };
 let push: (t: string) => void = () => {};
 export const toast = (t: string) => push(t);
 export function Toasts() {
-  const [list, setList] = useState<Toast[]>([]);
+  const [t, set] = useState<{ id: number; text: string } | null>(null);
   useEffect(() => {
-    let n = 0;
-    push = (text) => { const id = ++n; setList((l) => [...l.slice(-2), { id, text }]); window.setTimeout(() => setList((l) => l.filter((x) => x.id !== id)), 3000); };
-    return () => { push = () => {}; };
+    let n = 0, timer = 0;
+    push = (text) => { clearTimeout(timer); set({ id: ++n, text }); timer = window.setTimeout(() => set(null), 3000); };
+    return () => { push = () => {}; clearTimeout(timer); };
   }, []);
-  return (
-    <div aria-live="polite" className="pointer-events-none fixed bottom-20 left-1/2 z-[60] flex -translate-x-1/2 flex-col items-center gap-2 md:bottom-6">
-      <AnimatePresence>
-        {list.map((t) => (
-          <motion.div key={t.id} layout initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0, transition: { duration: sec(0.34), ease: EASE } }} exit={{ opacity: 0, y: 28, transition: { duration: sec(0.3), ease: EASE } }}
-            className="pointer-events-auto flex items-center gap-3 rounded-full bg-ink/90 py-2 pr-3 pl-4 text-[13.5px] whitespace-nowrap text-bg shadow-pop backdrop-blur-xl">
-            {t.text}<button type="button" aria-label="Dismiss" className="opacity-60 hover:opacity-100" onClick={() => setList((l) => l.filter((x) => x.id !== t.id))}><X size={14} /></button>
-          </motion.div>
-        ))}
-      </AnimatePresence>
-    </div>
-  );
+  return <div aria-live="polite" className="pointer-events-none fixed inset-x-3 bottom-[76px] z-50 flex justify-center">{t && <div key={t.id} className="toast w-full max-w-[420px] rounded-[12px] bg-ink px-5 py-3 text-[.92rem] font-bold text-surface">{t.text}</div>}</div>;
 }
-
-export const OkIcon = ({ size = 14 }: { size?: number }) => <Check size={size} strokeWidth={2.6} />;
-export const later = (f: () => void, millis: number) => window.setTimeout(f, ms(millis));

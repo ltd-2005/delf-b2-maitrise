@@ -1,32 +1,46 @@
-import { Download, Upload } from "lucide-react";
 import { useRef, useState } from "react";
-import { Confirm, Bar, COLOR, Dot, Ledger, Page, PageHeader, Roll, Section, Segmented, toast } from "../components/ui";
+import { AddCourse } from "../components/AddCourse";
+import { num } from "../components/Questions";
+import { To } from "../components/Shell";
+import { Confirm, Empty, Meter, Section, Segmented, toast } from "../components/ui";
+import { CHAPTERS } from "../lib/chapters";
 import { claudeDownloads } from "../lib/claude";
 import { packSource } from "../lib/content";
 import { removeCourse } from "../lib/course";
-import { addDays, daysBetween, hours, longDate, parse } from "../lib/dates";
+import { addDays, daysBetween, hours, iso, longDate, parse, shortDate } from "../lib/dates";
 import { cx } from "../lib/motion";
-import { SKILLS, SKILL_NAME, streak } from "../lib/plan";
-import { fmt } from "../lib/score";
+import { SKILL_NAME, streak } from "../lib/plan";
+import { gridTotal } from "../lib/score";
+import { useOpen } from "../lib/session";
 import { estimate, share } from "../lib/stats";
 import { exportState, importState, setSetting, today, useExplain, useSync, type Explain } from "../lib/store";
-import { usePlan } from "./Today";
+import type { Open, Skill } from "../lib/types";
+import { usePlan } from "../lib/use-plan";
 
 export function Progress() {
   const { pack, state, exam, items, done } = usePlan();
+  const open = useOpen();
   const explain = useExplain();
   const sync = useSync();
   const file = useRef<HTMLInputElement>(null);
   const [err, setErr] = useState("");
+  const [swap, setSwap] = useState(false);
+  const [more, setMore] = useState(false);
   const t = today();
   const total = Object.values(state.days).reduce((n, d) => n + d.v, 0);
-  const run = streak(state.days, t);
-  const est = SKILLS.map((k) => estimate(pack, state, k));
+  const est = CHAPTERS.map((c) => estimate(pack, state, c.skill));
   const sum = est.every((e) => e !== null) ? est.reduce<number>((n, e) => n + (e ?? 0), 0) : null;
   const all = share(items, done);
+  const run = streak(state.days, t);
   const start = String(state.settings.start?.v ?? t);
   const from = addDays(start, -((parse(start).getDay() + 6) % 7));
   const weeks = Math.min(20, Math.ceil((daysBetween(from, exam > t ? exam : t) + 1) / 7));
+
+  const past: { at: number; title: string; skill: Skill; mark: [number, number]; open: Open }[] = [
+    ...pack.units.flatMap((u) => { const r = state.units[u.id]; return r ? [{ at: r.at, title: u.en, skill: u.skill as Skill, mark: [r.right, r.of] as [number, number], open: { k: "unit", id: u.id } as Open }] : []; }),
+    ...(["pe", "po"] as const).flatMap((k) => (k === "pe" ? pack.writing : pack.speaking).flatMap((w) => { const r = state.works[w.id]; return r?.grid && !w.id.startsWith("m") ? [{ at: r.at, title: w.en, skill: k as Skill, mark: [gridTotal(r.grid, pack.grid[k]), 25] as [number, number], open: { k: k === "pe" ? "write" : "speak", id: w.id } as Open }] : []; })),
+    ...Object.entries(state.mocks).map(([id, r]) => ({ at: r.at, title: `Mock exam ${id[0]}`, skill: id.slice(2) as Skill, mark: [r.score, 25] as [number, number], open: { k: "mock", n: +id[0] as 1 | 2, part: id.slice(2) as Skill } as Open })),
+  ].sort((a, b) => b.at - a.at);
 
   const save = async () => {
     const name = `delf-b2-progress-${t}.json`, data = exportState();
@@ -40,47 +54,53 @@ export function Progress() {
   const load = async (f?: File) => { if (!f) return; setErr(""); try { importState(await f.text()); toast("Progress added"); } catch { setErr("That file isn’t a progress copy from this app."); } };
 
   return (
-    <Page>
-      <PageHeader eyebrow="Progress" title="How far you’ve come" lede="Marks are estimated from your latest exercises, so they move with you. A pass is 50 out of 100." />
-      <Ledger cells={[
-        { label: "Course done", value: <><Roll text={Math.round(all.frac * 100)} /><span className="text-[16px] text-muted">%</span></>, sub: `${all.done} of ${all.of} exercises` },
-        { label: "Time studied", value: hours(total), sub: "counted while you work" },
-        { label: "Days in a row", value: <Roll text={run} />, sub: run ? "keep it going" : "today is a good day to start" },
-        { label: "Estimated mark", value: sum === null ? "–" : <><Roll text={fmt(sum)} /><span className="text-[16px] text-muted">/100</span></>, tone: sum === null ? undefined : sum >= 50 && est.every((e) => (e ?? 0) >= 5) ? "good" : "pen", sub: sum === null ? "needs one marked exercise in each skill" : "from your latest work" },
-      ]} />
-      <div className="grid grid-cols-1 gap-x-8 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <>
+      <div className="grid items-center gap-x-14 gap-y-6 md:grid-cols-[auto_minmax(0,1fr)]">
+        <div><div className="tnum text-[clamp(4.6rem,3rem+7vw,8rem)] leading-[.9] font-extrabold tracking-[-.05em]">{sum === null ? `${Math.round(all.frac * 100)}%` : num(sum)}</div><p className="meta mt-3 font-bold">{sum === null ? "of the course done" : "estimated mark out of 100"}</p></div>
         <div>
-          <Section title="By skill">
-            {SKILLS.map((k, i) => { const s = share(items, done, k); return (
-              <div key={k} className="grid grid-cols-[92px_minmax(0,1fr)_74px] items-center gap-3 py-2.5 text-[13.5px]">
-                <span className="flex items-center gap-2"><Dot skill={k} />{SKILL_NAME[k]}</span>
-                <span><Bar value={s.frac} color={COLOR[k]} label={`${SKILL_NAME[k]} done`} /><span className="num mt-1 block text-[11.5px] text-muted">{s.done} of {s.of} done</span></span>
-                <span className="num text-right"><b className={cx("text-[16px] font-semibold", est[i] !== null && est[i]! < 12.5 && "text-pen")}>{est[i] === null ? "–" : fmt(est[i]!)}</b><span className="text-muted">/25</span></span>
-              </div>); })}
-          </Section>
-          <Section title="Study days">
-            <div className="overflow-x-auto pb-1"><div className="flex w-max gap-[3px]" role="img" aria-label={`${Object.keys(state.days).length} days studied so far`}>
-              {Array.from({ length: weeks }, (_, w) => <div key={w} className="flex flex-col gap-[3px]">{Array.from({ length: 7 }, (_, d) => {
-                const day = addDays(from, w * 7 + d), m = state.days[day]?.v ?? 0;
-                return <span key={d} title={`${longDate(day)}${m ? ` · ${hours(m)}` : ""}${day === exam ? " · exam" : ""}`} className="h-[14px] w-[14px] rounded-[3px]"
-                  style={{ background: day === exam ? "var(--pen)" : m ? `color-mix(in oklab, var(--accent) ${Math.min(100, 35 + m)}%, var(--surface))` : "var(--hover)", boxShadow: day === t ? "inset 0 0 0 1.5px var(--ink-2)" : undefined, opacity: day > t && day !== exam ? 0.5 : 1 }} />;
-              })}</div>)}
-            </div></div>
-            <p className="mt-2 text-[12px] text-muted">One column a week, Monday on top. Darker means longer; the red square is your exam.</p>
-          </Section>
-        </div>
-        <div>
-          <Section title="Settings">
-            <div className="mb-4"><div className="label mb-1.5">Explanations in</div><Segmented<Explain> label="Explanations in" value={explain} onChange={(v) => setSetting("explain", v)} options={[{ value: "both", label: "Both" }, { value: "en", label: "English" }, { value: "fr", label: "Français" }]} /><p className="mt-1.5 text-[12px] text-muted">Start with both. Switch to French only when it feels easy.</p></div>
-            <div className="label mb-1.5">Your progress</div>
-            <p className="mb-2 text-[13px] text-ink-2">{{ device: "Kept on this device.", saving: "Saving to your account…", account: "Kept with your Claude account, on every device.", error: "Kept on this device. Your account copy will catch up later." }[sync]}</p>
-            <div className="flex flex-wrap gap-2"><button type="button" className="btn btn-line" onClick={() => void save()}><Download size={15} />Save a copy</button><button type="button" className="btn btn-ghost" onClick={() => file.current?.click()}><Upload size={15} />Add from a copy</button></div>
-            <input ref={file} type="file" accept=".json,application/json" className="hidden" onChange={(e) => { void load(e.target.files?.[0]); e.target.value = ""; }} />
-            {packSource() === "device" && <div className="mt-5"><div className="label mb-1.5">Course file</div><p className="mb-1 text-[13px] text-ink-2">Kept in this browser only. Removing it doesn’t touch your progress.</p><Confirm className="-ml-2" onConfirm={() => void removeCourse().then(() => location.reload())}>Remove it from this browser</Confirm></div>}
-            {err && <p className="mt-2 rounded-md bg-pen-soft px-2.5 py-1.5 text-[13px] text-pen">{err}</p>}
-          </Section>
+          <h1 className="h1 !text-[clamp(1.6rem,1.2rem+1.4vw,2.2rem)]">{sum === null ? "Your mark appears once each skill has one marked exercise." : sum >= 50 && est.every((e) => e! >= 5) ? "You’d pass today." : "Not a pass yet."}</h1>
+          <p className="lede">It comes from your latest exercises, so it moves with you. A pass is 50, with at least 5 in every paper.</p>
+          <dl className="mt-4 flex flex-wrap gap-x-7 gap-y-1">{[...(sum === null ? [] : [["Course done", `${Math.round(all.frac * 100)}%`]]), ["Time studied", hours(total)], ["Days in a row", String(run)]].map(([k, v]) => <div key={k} className="flex gap-2"><dt className="text-muted">{k}</dt><dd className="tnum font-bold">{v}</dd></div>)}</dl>
         </div>
       </div>
-    </Page>
+      <div className="rows mt-9">{CHAPTERS.map((c, i) => { const s = share(items, done, c.skill), e = est[i]; return (
+        <To key={c.skill} to={{ p: "chapter", skill: c.skill }} className="rowbtn"><span className="big">{c.n}</span><span className="min-w-0"><span className="ttl block">{c.en}</span><Meter value={s.frac} label={`${c.en} done`} className="mt-2 mb-1.5 max-w-[420px]" /><span className="meta tnum">{s.done} of {s.of} done</span></span>
+          <span className="tnum text-[1.3rem] font-extrabold whitespace-nowrap">{e === null ? "–" : <span className={e < 12.5 ? "text-bad" : "text-good"}>{num(e)}</span>}<span className="meta text-[.92rem] font-medium"> / 25</span></span></To>); })}
+      </div>
+
+      <Section title="Past attempts">
+        {past.length ? <><div className="rows small">{past.slice(0, more ? undefined : 6).map((x, i) => (
+          <button key={i} type="button" className="rowbtn !grid-cols-[minmax(0,1fr)_auto]" onClick={() => open(x.open)}><span className="min-w-0"><span className="ttl block">{x.title}</span><span className="meta">{SKILL_NAME[x.skill]}, {shortDate(iso(new Date(x.at)))}</span></span><span className={cx("tnum font-bold", x.mark[0] / x.mark[1] >= 0.5 ? "text-good" : "text-bad")}>{num(x.mark[0])}/{x.mark[1]}</span></button>))}</div>
+          {past.length > 6 && <button type="button" className="textbtn mt-4" onClick={() => setMore(!more)}>{more ? "Show fewer" : `Show all ${past.length}`}</button>}</>
+          : <Empty>No attempts yet. Your marks will appear here after your first exam-style exercise.</Empty>}
+      </Section>
+
+      <Section title="Study days" sub="One column a week, Monday on top. Darker means longer. The red square is your exam.">
+        <div className="overflow-x-auto pb-1"><div className="flex w-max gap-1" role="img" aria-label={`${Object.keys(state.days).length} days studied so far`}>
+          {Array.from({ length: weeks }, (_, w) => <div key={w} className="flex flex-col gap-1">{Array.from({ length: 7 }, (_, d) => {
+            const day = addDays(from, w * 7 + d), m = state.days[day]?.v ?? 0;
+            return <span key={d} title={`${longDate(day)}${m ? `, ${hours(m)}` : ""}${day === exam ? ", exam" : ""}`} className="h-[18px] w-[18px] rounded-[4px]"
+              style={{ background: day === exam ? "var(--bad)" : m ? `color-mix(in oklab, var(--accent) ${Math.min(100, 35 + m)}%, var(--surface))` : "var(--sunk)", boxShadow: day === t ? "inset 0 0 0 2px var(--ink)" : undefined, opacity: day > t && day !== exam ? 0.6 : 1 }} />;
+          })}</div>)}
+        </div></div>
+      </Section>
+
+      <Section title="Settings">
+        <div className="rows">
+          <Setting title="Explanations" text="Start with both. Switch to French only when it feels easy."><Segmented<Explain> label="Explanations in" value={explain} onChange={(v) => setSetting("explain", v)} options={[{ value: "both", label: "Both" }, { value: "en", label: "English" }, { value: "fr", label: "Français" }]} /></Setting>
+          <Setting title="Your progress" text={{ device: "Kept in this browser. Save a copy to move it to another device.", saving: "Saving to your account…", account: "Kept with your Claude account, on every device.", error: "Kept in this browser. Your account copy will catch up later." }[sync]}>
+            <button type="button" className="btn-small" onClick={() => void save()}>Save a copy</button><button type="button" className="btn-small" onClick={() => file.current?.click()}>Add from a copy</button>
+          </Setting>
+          {packSource() === "device" && <Setting title="Course file" text="Kept in this browser only. Changing it doesn’t touch your progress."><button type="button" className="btn-small" aria-expanded={swap} onClick={() => setSwap(!swap)}>Replace it</button><Confirm onConfirm={() => void removeCourse().then(() => location.reload())}>Remove it</Confirm></Setting>}
+        </div>
+        {swap && <AddCourse why="swap" />}
+        <input ref={file} type="file" aria-label="Progress copy" accept=".json,application/json" className="hidden" onChange={(e) => { void load(e.target.files?.[0]); e.target.value = ""; }} />
+        {err && <p role="alert" className="mt-3 font-semibold text-bad">{err}</p>}
+      </Section>
+    </>
   );
 }
+
+const Setting = ({ title, text, children }: { title: string; text: string; children: React.ReactNode }) => (
+  <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 px-1 py-4"><div className="min-w-0 flex-1 basis-[260px]"><h3 className="font-bold">{title}</h3><p className="meta">{text}</p></div><div className="flex flex-wrap gap-2">{children}</div></div>
+);

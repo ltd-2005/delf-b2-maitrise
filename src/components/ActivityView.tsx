@@ -1,23 +1,25 @@
-import { ArrowRight, X } from "lucide-react";
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useAudio } from "../lib/audio";
 import { usePack } from "../lib/content";
 import { cx } from "../lib/motion";
+import { go } from "../lib/route";
 import { useOpen } from "../lib/session";
 import { put, today, getState } from "../lib/store";
 import { compare, norm, parseCloze, shuffled } from "../lib/text";
 import type { Activity, Step } from "../lib/types";
 import { FrenchText } from "./FrenchText";
 import { PlayerBar } from "./PlayerBar";
-import { Single, Split } from "./Split";
-import { Chip, Explain, Fold, OkIcon, Reveal, toast } from "./ui";
+import { LETTERS, num, questionId } from "./Questions";
+import { Stage } from "./Stage";
+import { jumpTo } from "./UnitView";
+import { Check as Mark, Cross, Explain, Fold, Reveal, Segmented } from "./ui";
 
 /** Every kind of step answers with how much was right, out of how much. */
 type Done = (ok: number, of: number) => void;
 
 function Check({ ready, shown, onCheck, onRetry, wrong }: { ready: boolean; shown: boolean; onCheck: () => void; onRetry: () => void; wrong?: boolean }) {
-  return shown ? (wrong ? <button type="button" className="btn btn-ghost mt-2 -ml-2" onClick={onRetry}>Try again</button> : null)
-    : <button type="button" className="btn btn-line mt-3" disabled={!ready} onClick={onCheck}>Check</button>;
+  return shown ? (wrong ? <button type="button" className="btn-small mt-3" onClick={onRetry}>Try again</button> : null)
+    : <button type="button" className="btn mt-4" disabled={!ready} onClick={onCheck}>Check</button>;
 }
 
 function Choice({ s, onDone }: { s: Extract<Step, { t: "one" | "many" }>; onDone: Done }) {
@@ -28,15 +30,15 @@ function Choice({ s, onDone }: { s: Extract<Step, { t: "one" | "many" }>; onDone
   const check = (p: number[]) => { setShown(true); onDone(p.length === key.length && p.every((x) => key.includes(x)) ? 1 : 0, 1); };
   return (
     <div>
-      <div className="space-y-1">
+      {many && !shown && <p className="meta mb-2 font-semibold">Choose every answer that fits.</p>}
+      <div className="space-y-1.5">
         {s.o.map((o, i) => {
           const on = pick.includes(i), good = shown && key.includes(i), bad = shown && on && !good;
           return (
-            <button key={i} type="button" role={many ? "checkbox" : "radio"} aria-checked={on} disabled={shown}
-              onClick={() => { const p = many ? (on ? pick.filter((x) => x !== i) : [...pick, i]) : [i]; setPick(p); if (!many) check(p); }}
-              className={cx("press flex w-full items-start gap-2.5 rounded-lg border px-3 py-2 text-left text-[14.5px] leading-snug !opacity-100", good ? "border-good/50 bg-good-soft" : bad ? "border-pen/50 bg-pen-soft" : on ? "border-ink bg-hover" : "border-line enabled:hover:bg-hover")}>
-              <span className={cx("mt-[2px] inline-flex h-4 w-4 shrink-0 items-center justify-center border-[1.5px]", many ? "rounded-[4px]" : "rounded-full", good ? "border-good bg-good text-bg" : bad ? "border-pen bg-pen text-bg" : on ? "border-ink bg-ink text-bg" : "border-line-strong")}>{good || (on && !bad) ? <OkIcon size={11} /> : bad ? <X size={11} strokeWidth={2.6} /> : null}</span>
-              <span lang="fr">{o}</span>
+            <button key={i} type="button" role={many ? "checkbox" : "radio"} aria-checked={on} disabled={shown} className="opt" data-s={good ? "ok" : bad ? "bad" : on ? "on" : undefined}
+              onClick={() => { const p = many ? (on ? pick.filter((x) => x !== i) : [...pick, i]) : [i]; setPick(p); if (!many) check(p); }}>
+              <span className={cx("l", many && "sq")}>{good ? <Mark /> : bad ? <Cross /> : LETTERS[i]}</span>
+              <span lang="fr" className="min-w-0 pt-[1px]">{o}{good && !on && <span lang="en" className="meta ml-2">you missed this one</span>}</span>
             </button>
           );
         })}
@@ -58,16 +60,16 @@ function Match({ s, seed, onDone }: { s: Extract<Step, { t: "match" }>; seed: st
     <div>
       <ol className="divide-y divide-line">
         {s.l.map((l, i) => (
-          <li key={i} className="py-2.5">
-            <div lang="fr" className="mb-1.5 flex gap-2 text-[14.5px] leading-snug"><span className="num w-4 shrink-0 text-[12.5px] leading-[20px] text-muted">{i + 1}</span><span>{/^[a-z]\.$/.test(l) ? `Extrait ${i + 1}` : l}</span></div>
-            <div className="pl-6">
+          <li key={i} className="py-4">
+            <div lang="fr" className="mb-2.5 flex gap-3"><span className="tnum w-4 shrink-0 font-bold text-muted">{i + 1}</span><span>{/^[a-z]\.$/.test(l) ? `Extrait ${i + 1}` : l}</span></div>
+            <div className="pl-7">
               {shown ? (
-                <div lang="fr" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[14px]">
-                  {!same(i) && v[i] !== null && <span className="text-pen line-through">{s.r[v[i]!]}</span>}
-                  <span className="flex items-start gap-1.5 font-medium text-good"><span className="mt-1"><OkIcon /></span>{s.r[s.a[i]]}</span>
+                <div lang="fr" className="flex flex-wrap items-start gap-x-4 gap-y-1">
+                  {!same(i) && v[i] !== null && <span className="flex gap-2 text-bad"><span className="mt-1.5"><Cross /></span><s>{s.r[v[i]!]}</s></span>}
+                  <span className="flex gap-2 font-semibold text-good"><span className="mt-1.5 shrink-0"><Mark /></span>{s.r[s.a[i]]}</span>
                 </div>
               ) : small ? (
-                <div className="flex flex-wrap gap-1.5">{order.map((k) => <Chip key={k} on={v[i] === k} onClick={() => set(i, v[i] === k ? null : k)}>{s.r[k]}</Chip>)}</div>
+                <div lang="fr"><Segmented label={`Answer for ${l}`} value={v[i] ?? -1} onChange={(k) => set(i, v[i] === k ? null : k)} options={order.map((k) => ({ value: k, label: s.r[k] }))} /></div>
               ) : (
                 <select lang="fr" aria-label={`Answer for ${l}`} className="field" value={v[i] ?? ""} onChange={(e) => set(i, e.target.value === "" ? null : +e.target.value)}>
                   <option value="">Choose…</option>{order.map((k) => <option key={k} value={k}>{s.r[k]}</option>)}
@@ -77,7 +79,7 @@ function Match({ s, seed, onDone }: { s: Extract<Step, { t: "match" }>; seed: st
           </li>
         ))}
       </ol>
-      {!shown && !small && s.r.some((r) => r.length > 48) && <Fold title="Read the choices in full" open><ul lang="fr" className="space-y-1.5 text-[13.5px] text-ink-2">{order.map((k) => <li key={k}>· {s.r[k]}</li>)}</ul></Fold>}
+      {!shown && !small && s.r.some((r) => r.length > 48) && <Fold title="Read the choices in full" open className="mt-2"><ul lang="fr" className="list-disc space-y-1.5 pl-5">{order.map((k) => <li key={k}>{s.r[k]}</li>)}</ul></Fold>}
       <Check ready={v.every((x) => x !== null)} shown={shown} onCheck={() => { setShown(true); onDone(ok, s.l.length); }} onRetry={() => { setShown(false); setV(v.map((x, i) => (same(i) ? x : null))); }} wrong={ok < s.l.length} />
     </div>
   );
@@ -90,16 +92,15 @@ function Order({ s, seed, onDone }: { s: Extract<Step, { t: "order" }>; seed: st
   const ok = v.filter((x, i) => x === i || s.items[x] === s.items[i]).length;
   return (
     <div>
-      <p className="mb-2 text-[12px] text-muted">Tap them in the right order. Tap again to take one back.</p>
-      <div className="space-y-1">
+      <p className="meta mb-3">Tap them in the right order. Tap again to take one back.</p>
+      <div className="space-y-1.5">
         {(shown ? s.items.map((_, i) => i) : pool).map((k) => {
           const at = v.indexOf(k), good = shown && at === k;
           return (
-            <button key={k} type="button" disabled={shown} onClick={() => setV(at >= 0 ? v.filter((x) => x !== k) : [...v, k])}
-              className={cx("press flex w-full items-start gap-2.5 rounded-lg border px-3 py-2 text-left text-[14px] leading-snug !opacity-100", shown ? (good ? "border-good/50 bg-good-soft" : "border-pen/50 bg-pen-soft") : at >= 0 ? "border-ink bg-hover" : "border-line hover:bg-hover")}>
-              <span className={cx("num inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11.5px] font-semibold", shown ? "bg-surface" : at >= 0 ? "bg-ink text-bg" : "bg-hover text-muted")}>{shown ? k + 1 : at >= 0 ? at + 1 : ""}</span>
-              <span lang="fr" className="min-w-0 flex-1">{s.items[k]}</span>
-              {shown && !good && <span className="num shrink-0 text-[12px] text-pen">you put {at + 1}</span>}
+            <button key={k} type="button" disabled={shown} aria-pressed={at >= 0} onClick={() => setV(at >= 0 ? v.filter((x) => x !== k) : [...v, k])} className="opt" data-s={shown ? (good ? "ok" : "bad") : at >= 0 ? "on" : undefined}>
+              <span className="l tnum">{shown ? k + 1 : at >= 0 ? at + 1 : ""}</span>
+              <span lang="fr" className="min-w-0 flex-1 pt-[1px]">{s.items[k]}</span>
+              {shown && !good && <span className="meta shrink-0 pt-[1px]">you put {at + 1}</span>}
             </button>
           );
         })}
@@ -123,21 +124,21 @@ function Cloze({ s, seed, onDone }: { s: Extract<Step, { t: "cloze" }>; seed: st
   return (
     <div>
       {bank && !shown && (
-        <div className="mb-3 flex flex-wrap gap-1.5">
-          {bank.map((w, i) => { const uses = bank.slice(0, i + 1).filter((x) => norm(x) === norm(w)).length; const used = v.filter((x) => norm(x) === norm(w)).length >= uses; return <button key={i} type="button" lang="fr" onClick={() => fill(w)} className={cx("press rounded-full border border-line px-2.5 py-0.5 text-[13px] hover:bg-hover", used && "opacity-40")}>{w}</button>; })}
+        <div className="mb-4 flex flex-wrap gap-1.5">
+          {bank.map((w, i) => { const uses = bank.slice(0, i + 1).filter((x) => norm(x) === norm(w)).length; const used = v.filter((x) => norm(x) === norm(w)).length >= uses; return <button key={i} type="button" lang="fr" onClick={() => fill(w)} className={cx("btn-small !min-h-9 !font-semibold", used && "opacity-40")}>{w}</button>; })}
         </div>
       )}
-      <p lang="fr" className="fr !leading-[2.2] whitespace-pre-line">
+      <p lang="fr" className="fr !leading-[2.3] whitespace-pre-line">
         {parts.map((p, k) => "text" in p ? <span key={k}>{p.text}</span> : shown ? (
-          <span key={k} className={cx("rounded px-1 font-medium", res[p.gap] === "no" ? "bg-pen-soft" : "bg-good-soft text-good")}>
-            {res[p.gap] === "no" && v[p.gap] && <s className="mr-1 font-normal text-pen">{v[p.gap]}</s>}{p.accepted[0]}
+          <span key={k} className={cx("rounded px-1.5 py-0.5 font-semibold", res[p.gap] === "no" ? "bg-bad-soft" : "bg-good-soft text-good")}>
+            {res[p.gap] === "no" && v[p.gap] && <s className="mr-1.5 font-normal text-bad">{v[p.gap]}</s>}{p.accepted[0]}
           </span>
         ) : (
           <input key={k} aria-label={`Gap ${p.gap + 1}`} autoCapitalize="off" autoCorrect="off" spellCheck={false} value={v[p.gap]} onFocus={() => setAt(p.gap)} onChange={(e) => set(p.gap, e.target.value)}
-            style={{ width: `${Math.max(5, Math.min(22, p.accepted[0].length + 2))}ch` }} className={cx("mx-0.5 rounded-md border bg-surface px-1.5 py-0 text-center leading-[28px] outline-none focus:border-ink-2", at === p.gap ? "border-ink-2" : "border-line-strong")} />
+            style={{ width: `${Math.max(5, Math.min(22, p.accepted[0].length + 2))}ch` }} className="gap" />
         ))}
       </p>
-      {shown && res.includes("accent") && <p className="mt-2 text-[12.5px] text-muted">Counted as right, but look at the accents: {gaps.filter((_, i) => res[i] === "accent").map((g) => g.accepted[0]).join(", ")}.</p>}
+      {shown && res.includes("accent") && <p className="meta mt-2">Counted as right, but look at the accents: {gaps.filter((_, i) => res[i] === "accent").map((g) => g.accepted[0]).join(", ")}.</p>}
       <Check ready={v.some((x) => x.trim())} shown={shown} onCheck={() => { setShown(true); onDone(ok, gaps.length); }} onRetry={() => { setShown(false); setV(v.map((x, i) => (res[i] === "no" ? "" : x))); }} wrong={ok < gaps.length} />
     </div>
   );
@@ -149,13 +150,12 @@ function OpenAnswer({ s, onDone }: { s: Extract<Step, { t: "open" }>; onDone: Do
   const [mark, setMark] = useState<number | null>(null);
   return (
     <div>
-      <textarea lang="fr" aria-label="Your answer" rows={3} value={text} onChange={(e) => setText(e.target.value)} placeholder="Votre réponse, même en quelques mots…" className="field resize-y text-[15px] leading-relaxed" />
-      {!shown ? <button type="button" className="btn btn-line mt-2" onClick={() => setShown(true)}>{text.trim() ? "Compare with the answer" : "Show the answer"}</button> : (
-        <div className="rise mt-3">
-          <div className="label mb-1">Possible answer</div>
-          <p lang="fr" className="text-[14.5px] leading-relaxed whitespace-pre-line">{s.model}</p>
-          <div className="mt-3 flex flex-wrap items-center gap-1.5 text-[13px] text-ink-2">How close were you?
-            {[["Got it", 1], ["Partly", 0.5], ["Not yet", 0]].map(([l, n]) => <Chip key={l} on={mark === n} onClick={() => { setMark(n as number); onDone(n as number, 1); }}>{l}</Chip>)}
+      <textarea lang="fr" aria-label="Your answer" rows={3} value={text} onChange={(e) => setText(e.target.value)} placeholder="Votre réponse, même en quelques mots…" className="field resize-y leading-relaxed" />
+      {!shown ? <button type="button" className="btn mt-3" onClick={() => setShown(true)}>{text.trim() ? "Compare with the answer" : "Show the answer"}</button> : (
+        <div className="rise mt-4">
+          <div className="note !border-good"><p className="meta mb-1 font-bold">Possible answer</p><p lang="fr" className="whitespace-pre-line">{s.model}</p></div>
+          <div className="mt-4 flex flex-wrap items-center gap-3"><span className="font-semibold">How close were you?</span>
+            <Segmented label="How close were you?" value={mark ?? -1} onChange={(n) => { setMark(n); onDone(n, 1); }} options={[{ value: 0, label: "Not yet" }, { value: 0.5, label: "Partly" }, { value: 1, label: "Got it" }]} />
           </div>
         </div>
       )}
@@ -173,74 +173,76 @@ function Stepper({ s, seed, n, total, onDone }: { s: Step; seed: string; n: numb
   else if (s.t === "cloze") body = <Cloze s={s} seed={seed} onDone={done} />;
   else body = <OpenAnswer s={s} onDone={done} />;
   return (
-    <div className="border-b border-line py-5 last:border-0">
-      <p lang="fr" className="mb-3 text-[15px] leading-snug font-medium">{total > 1 && <span className="num mr-2 text-muted">{n}.</span>}{s.q}</p>
+    <div className="mb-10" id={questionId(n)}>
+      <div className="mb-3 flex gap-3">{total > 1 && <span className="qnum">{n}</span>}<p lang="fr" className="min-w-0 flex-1 font-semibold">{s.q}</p></div>
       {body}
-      <Reveal show={shown && !!(s.en || s.fr)}><div className="mt-3 rounded-lg bg-hover px-3 py-2.5"><Explain en={s.en} fr={s.fr} /></div></Reveal>
+      <Reveal show={shown && !!(s.en || s.fr)}><div className="note mt-3"><Explain en={s.en} fr={s.fr} /></div></Reveal>
     </div>
   );
 }
 
 export function ActivityView({ a }: { a: Activity }) {
+  const [round, setRound] = useState(0);
+  return <Work key={round} a={a} onAgain={() => setRound(round + 1)} />;
+}
+
+function Work({ a, onAgain }: { a: Activity; onAgain: () => void }) {
   const pack = usePack();
   const open = useOpen();
   const [ti, setTi] = useState(0);
   const [score, setScore] = useState<Record<number, [number, number]>>({});
+  const [script, setScript] = useState(false);
   const track = a.tracks[ti];
   const p = useAudio(track);
-  const saved = useRef(false);
   const finished = Object.keys(score).length === a.steps.length;
   const siblings = pack.acts.filter((x) => x.skill === a.skill);
   const next = siblings[siblings.findIndex((x) => x.id === a.id) + 1];
-  const firstUnit = pack.units.find((u) => u.skill === a.skill && !u.mock);
+  const sum = Object.values(score).reduce((m, x) => [m[0] + x[0], m[1] + x[1]], [0, 0]);
 
   useEffect(() => {
     if (!finished) return;
-    const v = Object.values(score);
     const old = getState().acts[a.id];
-    put("acts", a.id, { at: Date.now(), ok: v.reduce((n, x) => n + x[0], 0), of: v.reduce((n, x) => n + x[1], 0), on: old?.on ?? today() });
-    if (!saved.current) { saved.current = true; toast(`Done: ${a.en}`); }
-  }, [score, finished, a]);
+    put("acts", a.id, { at: Date.now(), ok: sum[0], of: sum[1], on: old?.on ?? today() });
+  }, [score, finished, a]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  const onward = () => (next ? open({ k: "act", id: next.id }) : go({ p: "chapter", skill: a.skill, step: "practise" }));
   const texts = a.docs.filter((d) => d.p.length > 0);
   const titles = a.docs.filter((d) => !d.p.length);
+  const t = track ? pack.tracks[track] : undefined;
   const steps = (
-    <div>
-      {titles.map((d) => <div key={d.title} className="mb-4"><h3 lang="fr" className="display text-[17px] leading-snug font-semibold">{d.title}</h3><p lang="fr" className="text-[12px] text-muted">{d.src}</p></div>)}
-      <p lang="fr" className="text-[13px] text-muted">{a.fr}</p>
+    <>
+      <p lang="fr" className="meta mb-1 font-semibold">{a.stage}</p>
+      <h2 className="h1 !text-[clamp(1.5rem,1.2rem+1.4vw,2.1rem)]">{a.en}</h2>
+      <p lang="fr" className="mt-2 mb-8 text-ink-2">{a.fr}</p>
+      {titles.map((d) => <div key={d.title} className="prompt mb-7"><h3 lang="fr" className="font-bold">{d.title}</h3><p lang="fr" className="meta">{d.src}</p></div>)}
       {a.steps.map((s, i) => <Stepper key={i} s={s} n={i + 1} total={a.steps.length} seed={`${a.id}.${i}`} onDone={(x, y) => setScore((m) => ({ ...m, [i]: [x, y] }))} />)}
       <Reveal show={finished}>
-        <div className="card mt-4 flex flex-wrap items-center justify-between gap-3 p-4">
-          <span className="text-[14px]">That’s this one done.</span>
-          {next ? <button type="button" className="btn btn-primary" onClick={() => open({ k: "act", id: next.id })}>{next.en}<ArrowRight size={15} /></button>
-            : firstUnit && <button type="button" className="btn btn-primary" onClick={() => open({ k: "unit", id: firstUnit.id })}>On to exam practice<ArrowRight size={15} /></button>}
+        <div className="border-t-[1.5px] border-ink pt-6">
+          <p className="tnum text-[2.6rem] leading-none font-extrabold tracking-tight">{num(sum[0])}<span className="meta text-[1.1rem]"> / {num(sum[1])}</span></p>
+          <p className="mt-2 text-ink-2">{sum[0] === sum[1] ? "All right. On to the next one." : "Done. Reread the explanations before you move on."}</p>
+          <div className="mt-5 flex flex-wrap gap-3 pb-1"><button type="button" className="btn btn-main" onClick={onward}>{next ? `Next: ${next.en}` : "Next: exam tasks"}</button><button type="button" className="btn" onClick={onAgain}>Do it again</button></div>
         </div>
       </Reveal>
-    </div>
+    </>
   );
-  if (!a.tracks.length && !texts.length) return <Single>{steps}</Single>;
-  const t = track ? pack.tracks[track] : undefined;
-  const top = track ? (
-    <div>
-          {a.tracks.length > 1 && <div className="mb-2 flex flex-wrap gap-1.5">{a.tracks.map((x, i) => <Chip key={x} on={i === ti} onClick={() => setTi(i)}>Extract {i + 1}</Chip>)}</div>}
-          <PlayerBar p={p} times={t?.t} label="the recording" />
-    </div>
-  ) : undefined;
-  const left = (
-    <div>
-      {track && (
-        <div className="mb-5">
-          {t && <div><Fold key={track} title="Transcript" note="listen first"><FrenchText paras={t.p} player={p} times={t.t} /></Fold></div>}
-        </div>
-      )}
+  const pages = a.tracks.length > 1 ? <div className="mb-2.5"><Segmented label="Recording" value={ti} onChange={setTi} options={a.tracks.map((_, i) => ({ value: i, label: `Extract ${i + 1}` }))} /></div> : null;
+  const strip = track && <>{pages}<PlayerBar p={p} times={t?.t} extra={t && <button type="button" className="btn-small" aria-pressed={script} onClick={() => setScript(!script)}>Transcript</button>} /></>;
+  const left = (texts.length > 0 || (script && t)) && (
+    <>
+      {script && t && <FrenchText key={track} paras={t.p} player={p} times={t.t} />}
       {texts.map((d, i) => (
-        <article key={i} className="mb-7">
-          {d.title && <h3 lang="fr" className="display mb-2 text-[17px] leading-snug font-semibold">{d.title}</h3>}
+        <article key={i} className="mb-12 last:mb-0">
+          {d.title && <h2 lang="fr" className="h1 mb-5 !text-[clamp(1.4rem,1.2rem+1.2vw,1.9rem)]">{d.title}</h2>}
           <FrenchText paras={d.p} />
-          {d.src && <p lang="fr" className="mt-2 text-[12px] text-muted">{d.src}</p>}
+          {d.src && <p lang="fr" className="meta mt-4">{d.src}</p>}
         </article>
       ))}
-    </div>
+    </>
   );
-  return <Split left={left} right={steps} names={[texts.length ? "Text" : "Recording", "Exercise"]} top={top} />;
+  const n = Object.keys(score).length;
+  return (
+    <Stage title={a.en} strip={strip} left={left || undefined} right={steps} names={[texts.length ? "Text" : "Transcript", "Activity"]} jump={script ? 1 : undefined}
+      bubbles={a.steps.length > 1 ? a.steps.map((_, i) => ({ n: i + 1, s: score[i] ? (score[i][0] === score[i][1] ? "ok" : score[i][0] ? "done" : "bad") : undefined, go: () => jumpTo(i + 1) })) : undefined} status={`${n} of ${a.steps.length} done`}
+      next={finished ? <button type="button" className="btn btn-main" onClick={onward}>Next</button> : undefined} />
+  );
 }

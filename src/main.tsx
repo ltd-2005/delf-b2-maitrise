@@ -4,21 +4,20 @@ import { App } from "./App";
 import { hot } from "./lib/claude";
 import { loadPack } from "./lib/content";
 import { connect } from "./lib/store";
-import type { Open } from "./lib/types";
 
 const root = createRoot(document.getElementById("root")!);
-const Note = ({ children }: { children: React.ReactNode }) => <div className="flex min-h-dvh items-center justify-center px-6 text-center text-[14.5px] text-muted"><div>{children}</div></div>;
+const Note = ({ children }: { children: React.ReactNode }) => <div className="flex min-h-dvh items-center justify-center px-6 text-center text-muted"><div>{children}</div></div>;
 
-async function start(data: unknown) {
+async function start() {
   root.render(<Note>Opening your course…</Note>);
   try {
     const pack = await loadPack();
-    root.render(<App pack={pack} kept={data as { open?: Open | null }} />);
+    root.render(<App pack={pack} />);
     void connect();
   } catch {
-    root.render(<Note><p>The course didn’t load. Check your connection.</p><button type="button" className="btn btn-line mt-4" onClick={() => void start(data)}>Try again</button></Note>);
+    root.render(<Note><p>The course didn’t load. Check your connection.</p><button type="button" className="btn mt-4" onClick={() => void start()}>Try again</button></Note>);
   }
 }
 const h = hot();
-if (h?.ready) h.ready((d) => void start(d));
-else void start(h?.data ?? {});
+if (h?.ready) h.ready(() => void start());
+else void start();

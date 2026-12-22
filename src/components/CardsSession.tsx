@@ -1,16 +1,13 @@
-import { motion } from "motion/react";
-import { Volume2 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { usePack } from "../lib/content";
 import { daysBetween } from "../lib/dates";
 import { deal, decks } from "../lib/decks";
-import { EASE, cx, sec } from "../lib/motion";
 import { useOpen } from "../lib/session";
 import { queue, review, type Grade } from "../lib/srs";
 import { examDate, getState, put, setSetting, today } from "../lib/store";
 import { useSay } from "../lib/voice";
-import { Single } from "./Split";
-import { Bar, Dot, Segmented } from "./ui";
+import { Stage } from "./Stage";
+import { Meter, Segmented } from "./ui";
 
 const KEYS: Grade[] = ["again", "hard", "good", "easy"];
 
@@ -56,34 +53,32 @@ export function CardsSession({ deck }: { deck?: string }) {
     return () => removeEventListener("keydown", on);
   });
 
+  const title = deck ? decks(pack, getState().units).find((d) => d.id === deck)?.title ?? "Cards" : "Cards";
   if (!card)
-    return <Single><div className="py-14 text-center"><h3 className="display text-[24px] font-semibold">{total ? "That’s the deck for now." : "Nothing due. Nice."}</h3><p className="mx-auto mt-2 max-w-[380px] text-[14px] text-ink-2">{total ? `${good} card${good === 1 ? "" : "s"} put away. They come back just before you’d forget them.` : "New cards arrive tomorrow. Words from an exercise join the deck once you’ve done it."}</p><button type="button" className="btn btn-primary mt-5" onClick={() => open(null)}>Close</button></div></Single>;
+    return <Stage title={title} right={<div className="py-16 text-center"><h2 className="h1">{total ? "That’s all for now." : "Nothing due."}</h2><p className="lede mx-auto">{total ? `${good} card${good === 1 ? "" : "s"} put away. They come back just before you’d forget them.` : "New cards arrive tomorrow. Words from an exercise join the deck once you’ve done it."}</p><button type="button" className="btn btn-main mt-7" onClick={() => open(null)}>Back to Review</button></div>} />;
 
   const when = (g: Grade) => { const n = daysBetween(today(), review(getState().cards[card.id], g, today(), examDate(), 0).due); return n <= 0 ? "soon" : n === 1 ? "1 day" : `${n} days`; };
   const front = side === "fr" ? card.fr : card.en;
   const back = side === "fr" ? card.en : card.fr;
-  return (
-    <Single>
-      <div className="mb-5 flex items-center gap-4"><Bar value={total ? good / total : 0} label="Cards done" /><span className="num shrink-0 text-[12px] text-muted">{good} / {total}</span></div>
-      <motion.div key={`${card.id}${list.length}`} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: sec(0.3), ease: EASE }}
-        onClick={() => setFlip(true)} className={cx("card flex min-h-[280px] flex-col items-center justify-center px-6 py-10 text-center", !flip && "cursor-pointer")}>
-        <div className="mb-4 flex items-center gap-1.5 text-[12px] text-muted"><Dot skill={card.skill} size={7} />{card.from}</div>
-        <p lang={side} className="display max-w-[520px] text-[26px] leading-snug font-semibold text-balance">{front}</p>
+  const body = (
+    <>
+      <div className="mb-6 flex items-center gap-4"><Meter value={total ? good / total : 0} label="Cards done" className="flex-1" /><span className="tnum meta shrink-0 font-bold">{good} of {total}</span></div>
+      <div key={`${card.id}${list.length}`} className="panel rise flex min-h-[320px] flex-col items-center justify-center px-6 py-10 text-center">
+        <p className="meta mb-5">{card.from}</p>
+        <p lang={side} className="max-w-[24ch] text-[clamp(1.5rem,1.2rem+1.6vw,2.2rem)] leading-tight font-extrabold tracking-tight text-balance">{front}</p>
         {flip && (
-          <div className="rise mt-5 w-full max-w-[520px] border-t border-line pt-5">
-            <p lang={side === "fr" ? "en" : "fr"} className="text-[18px] leading-snug">{back}</p>
-            {card.def && <p lang="fr" className="mt-1.5 text-[14px] text-muted">{card.def}</p>}
-            {say && <button type="button" aria-label="Hear it in French" className="btn btn-ghost mt-3" onClick={(e) => { e.stopPropagation(); say(card.fr.replace(/\s*\/.*$/, "").replace(/…/g, "")); }}><Volume2 size={15} />Hear it</button>}
+          <div className="rise mt-7 w-full max-w-[520px] border-t-[1.5px] border-ink pt-6">
+            <p lang={side === "fr" ? "en" : "fr"} className="text-[1.25rem] leading-snug font-semibold">{back}</p>
+            {card.def && <p lang="fr" className="mt-2 text-ink-2">{card.def}</p>}
+            {say && <button type="button" className="btn-small mt-5" onClick={() => say(card.fr.replace(/\s*\/.*$/, "").replace(/…/g, ""))}>Hear it in French</button>}
           </div>
         )}
-      </motion.div>
+      </div>
       {flip ? (
-        <div className="mt-4 grid grid-cols-4 gap-2">
-          {KEYS.map((g, i) => <button key={g} type="button" onClick={() => grade(g)} className={cx("press rounded-lg border border-line-strong px-1 py-2.5 text-center hover:bg-hover", g === "again" && "text-pen")}><div className="text-[14px] font-medium">{["Again", "Hard", "Good", "Easy"][i]}</div><div className="num text-[11.5px] text-muted">{when(g)}</div></button>)}
-        </div>
-      ) : <button type="button" className="btn btn-primary mt-4 w-full justify-center" onClick={() => setFlip(true)}>Show the answer</button>}
-      <div className="mt-6 flex justify-center"><Segmented label="Card front" value={side} onChange={(v) => { setSide(v); setFlip(false); }} options={[{ value: "fr", label: "French first" }, { value: "en", label: "English first" }]} /></div>
-      <p className="mt-2 text-center text-[12px] text-muted">English first is harder, and it is what writing and speaking need.</p>
-    </Single>
+        <div className="mt-4 grid grid-cols-4 gap-2">{KEYS.map((g, i) => <button key={g} type="button" onClick={() => grade(g)} className="btn !flex-col !gap-0 !px-1"><span>{["Again", "Hard", "Good", "Easy"][i]}</span><span className="tnum text-[.8rem] font-medium opacity-75">{when(g)}</span></button>)}</div>
+      ) : <button type="button" className="btn btn-main mt-4 w-full" onClick={() => setFlip(true)}>Show the answer</button>}
+      <div className="mt-9 flex flex-col items-center gap-2 text-center"><Segmented label="Card front" value={side} onChange={(v) => { setSide(v); setFlip(false); }} options={[{ value: "fr", label: "French first" }, { value: "en", label: "English first" }]} /><p className="meta">English first is harder, and it is what writing and speaking need.</p></div>
+    </>
   );
+  return <Stage title={title} right={body} />;
 }

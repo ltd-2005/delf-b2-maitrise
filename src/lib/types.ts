@@ -74,6 +74,12 @@ export interface SpeakingTopic {
 export type GridRow = [name: string, max: number, fr: string, en: string];
 export interface PhraseDeck { skill: Skill | "abr"; fr: string; en: string; items: [fr: string, en: string][] }
 
+/** Every string is a "French~English" pair. */
+export interface Guide {
+  intro: string; facts: [string, string][]; ex: [string, string][]; can: string[]; task: string; tips: string[];
+  gram: string[]; culture: string[]; ready: string[]; before: string[]; day: string[];
+}
+
 export interface Pack {
   units: Unit[];
   acts: Activity[];
@@ -86,6 +92,10 @@ export interface Pack {
   strat: Record<Skill, string[]>;
   day: string[];
   phrases: PhraseDeck[];
+  /** The opening and closing pages of each chapter. Missing from older course files. */
+  guide?: Partial<Record<Skill, Guide>>;
+  /** English names of the preparation stages. */
+  stages?: Record<string, string>;
 }
 
 /** What is open on top of the page. */

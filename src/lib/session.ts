@@ -1,10 +1,10 @@
-import { createContext, useContext } from "react";
+import { openWork } from "./route";
 import { put, today, getState, examDate } from "./store";
 import { review } from "./srs";
 import type { Open, Unit } from "./types";
 
-export const OpenContext = createContext<(o: Open | null) => void>(() => {});
-export const useOpen = () => useContext(OpenContext);
+/** Opens an exercise as its own page, or goes back to its chapter with null. */
+export const useOpen = (): ((o: Open | null) => void) => openWork;
 
 export const redoId = (unit: string, q: number) => `${unit}:${q}`;
 

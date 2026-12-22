@@ -8,7 +8,7 @@ import type { Pack, Unit } from "../lib/types";
 import { FrenchText } from "./FrenchText";
 import { PlayerBar } from "./PlayerBar";
 import { QuestionCard } from "./Questions";
-import { Single, Split } from "./Split";
+import { Stage } from "./Stage";
 
 /** A missed question leaves the queue after three right answers, spread over about ten days. */
 export const REDO_DONE = 4;
@@ -24,7 +24,7 @@ export function RedoSession() {
   const [list] = useState(() => dueRedo(pack, getState().redo));
   const [n, setN] = useState(0);
   const cur = list[n];
-  if (!cur) return <Single><div className="py-14 text-center"><h3 className="display text-[24px] font-semibold">{list.length ? "All caught up." : "Nothing to redo today."}</h3><p className="mt-2 text-[14px] text-ink-2">Questions you miss come back here a day later.</p><button type="button" className="btn btn-primary mt-5" onClick={() => open(null)}>Close</button></div></Single>;
+  if (!cur) return <Stage title="Second chances" right={<div className="py-16 text-center"><h2 className="h1">{list.length ? "All caught up." : "Nothing to redo today."}</h2><p className="lede mx-auto">Questions you miss come back here a day later, then again after a few days.</p><button type="button" className="btn btn-main mt-7" onClick={() => open(null)}>Back to Review</button></div>} />;
   return <One key={redoId(cur.u.id, cur.i)} u={cur.u} i={cur.i} n={n + 1} of={list.length} onNext={() => setN(n + 1)} />;
 }
 
@@ -42,20 +42,16 @@ function One({ u, i, n, of, onNext }: { u: Unit; i: number; n: number; of: numbe
     put("redo", id, review(getState().redo[id], v === q.a ? "good" : "again", today(), examDate(), Date.now()));
   };
   const paras = u.p ?? track?.p ?? [];
-  const top = track && <div><PlayerBar p={p} times={track.t} />{clip && <button type="button" className="btn btn-line mt-2" disabled={!p.ready} onClick={() => p.playRange(clip[0], clip[1])}>Play the part that matters</button>}</div>;
+  const strip = track && <PlayerBar p={p} times={track.t} extra={clip && <button type="button" className="btn-small" disabled={!p.ready} onClick={() => p.playRange(clip[0], clip[1])}>Play the key part</button>} />;
   const left = (
-    <div>
-      <div className="label mb-1.5">{u.skill === "co" ? "Recording" : "Text"}</div>
-      <h3 lang="fr" className="display mb-3 text-[19px] leading-snug font-semibold">{u.title}</h3>
-      {(!track || a !== null) && <FrenchText paras={paras} player={track ? p : undefined} times={track?.t} ev={a !== null ? q.ev : undefined} focus={focus} />}
-    </div>
+    <>
+      <h2 lang="fr" className="h1 mb-6 !text-[clamp(1.5rem,1.2rem+1.4vw,2.1rem)]">{u.title}</h2>
+      <FrenchText paras={paras} player={track ? p : undefined} times={track?.t} ev={a !== null ? q.ev : undefined} focus={focus} />
+    </>
   );
-  const right = (
-    <div>
-      <p className="num mb-4 text-[12.5px] text-muted">{n} of {of} to revisit today</p>
-      <QuestionCard q={q} n={i + 1} value={a} shown={a !== null} hint onPick={pick} onEvidence={() => setFocus({ i: q.ev[0], key: Date.now() })} />
-      {a !== null && <button type="button" className="btn btn-primary mt-3 w-full justify-center" onClick={onNext}>{n < of ? "Next question" : "Finish"}</button>}
-    </div>
+  const onward = <button type="button" className="btn btn-main" onClick={onNext}>{n < of ? "Next question" : "Finish"}</button>;
+  return (
+    <Stage title={u.en} strip={strip} left={!track || a !== null ? left : undefined} names={[track ? "Transcript" : "Text", "Question"]} start={1} jump={focus?.key} status={`${n} of ${of} to revisit`} next={a !== null ? onward : undefined}
+      right={<QuestionCard q={q} n={i + 1} value={a} shown={a !== null} hint onPick={pick} onEvidence={() => setFocus({ i: q.ev[0], key: Date.now() })} />} />
   );
-  return <Split left={left} right={right} names={[u.skill === "co" ? "Recording" : "Text", "Question"]} start={1} jump={focus?.key} top={top || undefined} />;
 }
