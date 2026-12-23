@@ -1,5 +1,7 @@
 # Maîtrise DELF B2
 
+**Open the app: https://ltd-2005.github.io/delf-b2-maitrise/**
+
 A study app for the DELF B2 exam, organised chapter by chapter like a textbook, for desktop and phone: a plan that reshapes itself around your exam date, listening and reading practice with explanations in English and French, a writing studio, a speaking studio, spaced-repetition cards and timed mock exams.
 
 It opens on an original course written for this app: four chapters (listening, reading, writing, speaking), two mock exams, flashcards, quick exercises and a random quiz of 10 to 75 questions. The source texts are in `course/`, and [course/README.md](course/README.md) explains their format.
